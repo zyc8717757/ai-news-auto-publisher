@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "issue": "2026-11-29-pm",
+  "revision": 1,
+  "created_at": "2026-11-29T12:31:39.160271Z",
+  "cutoff": "2026-11-29T12:30:00Z",
+  "window_start": "2026-11-27T12:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "2cf79d319a627e88ffc4",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
+      "impact": "",
+      "category": "来源原文",
+      "score": 52.6,
+      "sources": [
+        {
+          "id": "2cf79d319a627e88ffc4",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "published_at": "2026-11-29T11:12:57Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
