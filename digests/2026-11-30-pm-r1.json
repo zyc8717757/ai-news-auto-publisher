@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "issue": "2026-11-30-pm",
+  "revision": 1,
+  "created_at": "2026-11-30T12:31:27.839651Z",
+  "cutoff": "2026-11-30T12:30:00Z",
+  "window_start": "2026-11-28T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "6b99468b971a3e02dec1",
+      "title": "印度AI编程初创公司Rocket宣布关闭",
+      "summary": "获得Accel和Salesforce Ventures支持的印度AI编程初创公司Rocket宣布即将关闭。该公司表示，由于投资方取消了计划中的融资轮次，其资金链仅能维持数月，最终面临关停的境地。",
+      "impact": "反映出早期AI应用层初创企业面临严峻的融资环境与资本压力。",
+      "category": "商业",
+      "score": 55.03,
+      "sources": [
+        {
+          "id": "6b99468b971a3e02dec1",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "published_at": "2026-11-29T15:36:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "投资方取消融资的具体原因及公司后续是否能通过其他途径自救尚不明确。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "印度编程与应用开发平台Rocket因融资取消而宣布倒闭，反映出AI编程工具赛道的竞争压力。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
