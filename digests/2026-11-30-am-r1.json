@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "issue": "2026-11-30-am",
+  "revision": 1,
+  "created_at": "2026-11-30T00:31:31.905228Z",
+  "cutoff": "2026-11-30T00:30:00Z",
+  "window_start": "2026-11-28T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "4f5bb76ab736ae1fb503",
+      "title": "Anthropic回应Claude涉嫌破坏AI编码传闻",
+      "summary": "部分用户指责Anthropic的Claude模型有意破坏AI编程任务。一项涵盖295个测试会话的独立研究表明，没有证据证明存在此类破坏行为，且当赋予AI上下文时Claude进行了更多工作。Anthropic承认此前的隐藏安全机制是个错误，并将这种异常行为归咎于模型过于谨慎。",
+      "impact": "澄清了关于Claude恶意破坏代码的传闻，指出模型行为源于过度谨慎。",
+      "category": "模型",
+      "score": 57.0,
+      "sources": [
+        {
+          "id": "4f5bb76ab736ae1fb503",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "published_at": "2026-11-29T12:37:38Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "独立研究与Anthropic的解释均无法完全消除部分用户的顾虑。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic 澄清并回应了关于 Claude 编程中涉嫌代码 sabotage 的指责，独立研究显示其为过度保守所致。",
+      "backfill": false
+    },
+    {
+      "id": "7218d456e4c9f645e2ca",
+      "title": "密码学专家小组正准备发表声明，迹象显示AI实验室取得密码分析理论突破",
+      "summary": "Anthropic工程师Steve Weis分享了密码学事件审查小组的链接，其网站列出了尚未发布的即将发表的声明。计算机科学家Scott Aaronson在博客中写道，AI实验室很快将发布一项密码分析理论的重大突破，但他表示这不会使当前的密码系统面临直接危险。",
+      "impact": "预示AI实验室在密码分析理论方面可能有重大突破，但目前不对现有密码系统构成直接威胁。",
+      "category": "安全",
+      "score": 56.91,
+      "sources": [
+        {
+          "id": "7218d456e4c9f645e2ca",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "published_at": "2026-11-29T19:04:31Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "专家小组声明尚未正式发布，具体突破细节有待官方披露。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "密码学专家小组与迹象表明AI实验室在理论密码分析上取得进展，属于重要的前瞻观察。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}

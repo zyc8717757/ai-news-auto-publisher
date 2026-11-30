@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-11-29T12:30:00Z",
+  "last_covered_at": "2026-11-30T00:30:00Z",
   "ai_attempts": [
     "2026-11-28T12:32:01.554034Z",
     "2026-11-28T12:32:06.662323Z",
@@ -1153,7 +1153,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"6mpFkg\"",
+      "etag": "\"TZnvkw\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1175,25 +1175,7 @@
       "modified": "",
       "status": "unchanged",
       "error_code": "",
-      "items": [
-        {
-          "id": "c2bd7953104652e48b06",
-          "source_id": "huggingface",
-          "source_name": "Hugging Face",
-          "group": "huggingface",
-          "trust": "official",
-          "url": "https://huggingface.co/blog/video-trainium3",
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "published_at": "2026-11-27T00:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-27T12:31:38.694483Z",
-          "excerpt": "",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 50,
       "verified": 50
     },
@@ -1211,25 +1193,7 @@
       "modified": "Thu, 26 Nov 2026 14:00:22 GMT",
       "status": "unchanged",
       "error_code": "",
-      "items": [
-        {
-          "id": "bfa1ad995803f938bdb5",
-          "source_id": "nvidia",
-          "source_name": "NVIDIA",
-          "group": "nvidia",
-          "trust": "official",
-          "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-          "title": "Come for the Games, Stay for the Community With GeForce NOW",
-          "published_at": "2026-11-26T14:00:22Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-27T00:31:27.315598Z",
-          "excerpt": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own […]",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 18,
       "verified": 18
     },
@@ -1252,7 +1216,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"6c8b92a3a73864983c0bd8c08fc1c88f250d1a7baebbbe9060d11a73062d6700\"",
+      "etag": "W/\"392a418d1f56f99da367f910e354c37d19eb98ec659c7b07427082f164e790e5\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1279,7 +1243,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"97b940377b064b68efc222acda3b69721945cd93b6461962dc9887e703518e6a\"",
+      "etag": "W/\"7314d1937ab5f0993e7b90150897ad5fc15d738ba5affafa4bb0a483bfb15aa1\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1288,29 +1252,11 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"1833ef0a7701f242d5d92d595bcbbf3f20b681e028b42237bdb9227853e009fc\"",
+      "etag": "W/\"33af956127664a5e0a98c5ee21ac973b264a808822a5f2ff8a6801048046ae89\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [
-        {
-          "id": "5e7004317a04e455b2d7",
-          "source_id": "ollama",
-          "source_name": "Ollama Releases",
-          "group": "ollama",
-          "trust": "official",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-          "title": "Ollama Releases: v0.40.19",
-          "published_at": "2026-11-26T17:52:02Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "## What's Changed * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881 * mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913 * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 29,
       "verified": 29
     },
@@ -1324,7 +1270,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"3d9e867cda6745138ff81ec4bdf847928249186a33902926cd7c247f91a15088\"",
+      "etag": "W/\"5333ef8abfa9706c0e621c5dc73841e7405ba52b40caa942816696718e5f29bb\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1344,7 +1290,7 @@
     "litellm": {
       "etag": "W/\"5dc68ec12e02be62cb294b1b1a0471b4721768ded66fab265fa3272c06c037ce\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1397,40 +1343,6 @@
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
-        },
-        {
-          "id": "1a9fa9ea3375fe611a5a",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.19",
-          "title": "LiteLLM Releases: 1.108.19 (LTS)",
-          "published_at": "2026-11-26T19:05:42Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c26bdc217845572f3613",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.18",
-          "title": "LiteLLM Releases: 1.108.18 (LTS)",
-          "published_at": "2026-11-26T17:06:13Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
-          "event_at": null,
-          "supporting": []
         }
       ],
       "discovered": 22,
@@ -1473,8 +1385,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1795955072\"",
-      "modified": "Sun, 29 Nov 2026 12:24:32 GMT",
+      "etag": "\"1795997240\"",
+      "modified": "Mon, 30 Nov 2026 00:07:20 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1482,11 +1394,62 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"f32ef1889de84d236a675f3fb582ff1e\"",
-      "modified": "Sat, 28 Nov 2026 22:28:10 GMT",
-      "status": "unchanged",
+      "etag": "W/\"034ee093f4fefb515665de0cd9fed204\"",
+      "modified": "Mon, 30 Nov 2026 00:00:03 GMT",
+      "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "ae1e2b094076044ef85e",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "published_at": "2026-11-29T21:54:57Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "112d25bcea387f34c2a0",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "published_at": "2026-11-29T21:29:31Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "6b99468b971a3e02dec1",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "published_at": "2026-11-29T15:36:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "61ee60a9181a882f7878",
           "source_id": "techcrunch-ai",
@@ -1499,7 +1462,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T00:31:38.939442Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
           "event_at": null,
           "supporting": []
@@ -1516,7 +1479,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T00:31:38.939442Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
           "event_at": null,
           "supporting": []
@@ -1533,42 +1496,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T00:31:38.939442Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "979e22972f743c1451fe",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "published_at": "2026-11-26T20:03:54Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T00:31:38.939442Z",
-          "excerpt": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "b81da0547893b26212f1",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "published_at": "2026-11-26T16:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T00:31:38.939442Z",
-          "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
           "event_at": null,
           "supporting": []
         }
@@ -1586,11 +1515,28 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"5f480693c1658a40c29f5340e3654213\"",
-      "modified": "Sun, 29 Nov 2026 01:04:53 GMT",
+      "etag": "\"b28a633befe6eb70a62131a4c4f5d358\"",
+      "modified": "Sun, 29 Nov 2026 18:23:27 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "3a0384b0c40edf597e56",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "published_at": "2026-11-29T18:23:27Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "abea36543caa503afae7",
           "source_id": "ars",
@@ -1603,7 +1549,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Kindles are getting costlier faster than they're getting better.",
           "event_at": null,
           "supporting": []
@@ -1620,7 +1566,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
           "event_at": null,
           "supporting": []
@@ -1637,7 +1583,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
           "event_at": null,
           "supporting": []
@@ -1654,7 +1600,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "We polled the Ars staff about their favorite pickups this year; here's the list.",
           "event_at": null,
           "supporting": []
@@ -1671,25 +1617,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "There’s just one thing we still don’t know: How much will they cost?",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "cd2ffd2be57f1654c1e8",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-          "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-          "published_at": "2026-11-26T18:00:29Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
           "event_at": null,
           "supporting": []
         }
@@ -1698,11 +1627,28 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"b8d3cd53a83806360d182c1205f7f884\"",
+      "etag": "W/\"57b9fb75673a3ee4c1a46bd1a4591d24\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "512e6210ed674ab4cd62",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "published_at": "2026-11-29T21:43:48Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "bac1777f48c1ef94d615",
           "source_id": "theverge-ai",
@@ -1715,7 +1661,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
           "event_at": null,
           "supporting": []
@@ -1732,7 +1678,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
           "event_at": null,
           "supporting": []
@@ -1759,7 +1705,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
           "event_at": null,
           "supporting": []
@@ -1780,8 +1726,8 @@
     "hackernews": {
       "etag": "",
       "modified": "Sun, 29 Nov 2026 12:01:02 GMT",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_502",
       "items": [
         {
           "id": "0454fab5ed80af633b7c",
@@ -1994,27 +1940,9 @@
     "juya-discovery": {
       "etag": "W/\"29c7052a74afb967f7d355dce5025515\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
-      "items": [
-        {
-          "id": "013dbdf70321d85071d9",
-          "source_id": "primary-moonshot",
-          "source_name": "Kimi",
-          "group": "moonshot",
-          "trust": "official",
-          "url": "https://www.kimi.com/news/kimi-for-science-program",
-          "title": "Kimi for Science 让更多科学想法成为可能",
-          "published_at": "2026-11-26T13:05:36.017000Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "Kimi for Science 科研支持计划正式开放申请。面向自然科学、工程学及相关交叉学科，提供最高 15 万元 Kimi API 额度（约合 70 亿 tokens）、专属技术资源与长期合作机会。 让探索拥有更多资源 入选申请者将获得最高 15 万元 Kimi API 额度（约合 70 亿 tokens），具体额度根据研究需求与评审结果确定",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 1,
       "verified": 1
     },
@@ -2046,11 +1974,62 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"f5f13720ecd5a8a371fc6df086637193\"",
-      "modified": "Sun, 29 Nov 2026 11:13:58 GMT",
+      "etag": "\"53b0fb897cfd8dc40f76bdff0b4fef92\"",
+      "modified": "Sun, 29 Nov 2026 19:07:30 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "7218d456e4c9f645e2ca",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "published_at": "2026-11-29T19:04:31Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography ",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "77dc8b5b90817f11daa9",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+          "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+          "published_at": "2026-11-29T14:00:22Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas N",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4f5bb76ab736ae1fb503",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "published_at": "2026-11-29T12:37:38Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
+          "excerpt": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages c",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "2cf79d319a627e88ffc4",
           "source_id": "decoder",
@@ -2063,7 +2042,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -2080,7 +2059,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether",
           "event_at": null,
           "supporting": []
@@ -2097,7 +2076,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -2114,7 +2093,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the stu",
           "event_at": null,
           "supporting": []
@@ -2131,7 +2110,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. T",
           "event_at": null,
           "supporting": []
@@ -2148,7 +2127,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. T",
           "event_at": null,
           "supporting": []
@@ -2165,59 +2144,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
+          "collected_at": "2026-11-30T00:31:31.905228Z",
           "excerpt": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows to",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "1988b1d8f85e11478449",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-          "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-          "published_at": "2026-11-28T10:48:18Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates. The article Robotics startup Embo raises $110 million in seed funding to build ",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "0af379395f0e91baf47b",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-          "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-          "published_at": "2026-11-27T19:38:37Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged co",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "d7049ca0a5b3654f0894",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-          "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-          "published_at": "2026-11-27T18:27:02Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-11-29T12:31:39.160271Z",
-          "excerpt": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg report",
           "event_at": null,
           "supporting": []
         }
@@ -2865,6 +2793,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-11-30-am-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -8400,6 +8333,32 @@
       "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
       "urls": [
         "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      ],
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "4f5bb76ab736ae1fb503",
+      "issue": "2026-11-30-am",
+      "cutoff": "2026-11-30T00:30:00Z",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "urls": [
+        "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+      ],
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "7218d456e4c9f645e2ca",
+      "issue": "2026-11-30-am",
+      "cutoff": "2026-11-30T00:30:00Z",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "urls": [
+        "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
       ],
       "entities": [],
       "versions": [],
