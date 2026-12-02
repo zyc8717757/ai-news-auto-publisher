@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-02-pm",
+  "revision": 2,
+  "created_at": "2026-12-02T13:06:30.928165Z",
+  "cutoff": "2026-12-02T12:30:00Z",
+  "window_start": "2026-11-30T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "1f282b975e7eca9219ac",
+      "title": "英伟达宣布将Vera Rubin超级计算机送入轨道",
+      "summary": "英伟达高管Ian Buck在GTC华盛顿特区大会上宣布，英伟达计划于明年将Vera Rubin超级计算机送入轨道，并推出与SpaceX重新设计的Vera Rubin NVL72系统“Kyber Galaxy”，计划于2027年发射。同时宣布富士康将在休斯顿生产DSX POD容器等合作。",
+      "impact": "展示超级计算从地面走向轨道的最新尝试与硬件合作伙伴进展。",
+      "category": "产品",
+      "score": 74.38,
+      "sources": [
+        {
+          "id": "1f282b975e7eca9219ac",
+          "source_id": "nvidia",
+          "source_name": "NVIDIA",
+          "group": "nvidia",
+          "trust": "official",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+          "published_at": "2026-12-01T22:12:59Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 发射及投产计划存在时间表变更的可能。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "c83deeb8166843d2f58f",
+      "title": "谷歌发布开源基础模型CellGemma用于预测细胞反应",
+      "summary": "谷歌深度思维（Google DeepMind）推出了新一代开源基础模型CellGemma，用于预测人类细胞对候选治疗药物的反应。该模型旨在帮助研究人员虚拟筛查数千种药物和基因靶标，且在学术合作伙伴协助下，已在实验室中通过寻找使耐药肿瘤细胞对CAR T免疫疗法敏感的药物得到了初步验证。",
+      "impact": "为癌症研究及药物靶标筛选提供新的开源虚拟预测工具。",
+      "category": "开源",
+      "score": 73.84,
+      "sources": [
+        {
+          "id": "055d22012f22f68eac1f",
+          "source_id": "primary-google",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "published_at": "2026-12-01T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 其实际临床转化效果尚需更多实验室与临床验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "4429878c784dc5cc2cd1",
+      "title": "AllenAI发布开源深度研究智能体DR Tulu 2",
+      "summary": "AllenAI发布了DR Tulu 2，这是一个在多样化模拟环境中训练的开源深度研究智能体，并推出了用于自动构建和扩展模拟训练环境的框架DR-Anything。该模型拥有40亿参数且未进行蒸馏，在10个具有挑战性的基准测试中的9个上创下了开源深度研究智能体的新水平。这是其“超越模型”系列四次开源发布中的第二次。",
+      "impact": "提升了开源深度研究智能体的性能，降低了依赖商业API的训练瓶颈。",
+      "category": "开源",
+      "score": 73.61,
+      "sources": [
+        {
+          "id": "4429878c784dc5cc2cd1",
+          "source_id": "huggingface",
+          "source_name": "Hugging Face",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "published_at": "2026-12-01T15:56:55Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 各项基准测试表现为机构自行声明，实际应用效果需进一步验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "8865f1872d6a4d13141e",
+      "title": "谷歌Antigravity引入科学文献定制化功能",
+      "summary": "谷歌在其科学代理工作台Antigravity中引入了名为Dataset Curator和Citation Checker的新科学文献定制化功能。官方表示，其中的Gemini 4 Carbon模型在特定科学数据任务中实现了0.65的F1准确率，平均每篇论文成本约为1.05美元，而Neon模型则提供了经济版性能。",
+      "impact": "提升科研人员处理科学数据集与引用验证的自动化水平。",
+      "category": "开发",
+      "score": 71.44,
+      "sources": [
+        {
+          "id": "8865f1872d6a4d13141e",
+          "source_id": "primary-google",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "published_at": "2026-12-01T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 API成本和性能表现基于特定公开列表价格及评测标准。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "208b3a1dea49e9e64901",
+      "title": "NVIDIA高管讨论超级智能基础设施发展与制造业机遇",
+      "summary": "NVIDIA副总裁Rev Lebaredian在GTC大会上宣布推出人形机器人与导航领域的开放架构模型及安全认证机器人芯片。他指出，过去一年美国在超级智能基础设施领域的投资额超过6000亿美元，该基础设施建设对2025年美国GDP增长贡献度达到25%，并支撑了550万个新增就业岗位。他表示，超级智能正在从知识工作向制造业转型，需通过半导体晶圆厂及系统组装工厂共同构建物理基础设施。",
+      "impact": "推动超级智能由数字向物理世界延伸，促进美制造业与就业增长。",
+      "category": "商业",
+      "score": 71.16,
+      "sources": [
+        {
+          "id": "208b3a1dea49e9e64901",
+          "source_id": "nvidia",
+          "source_name": "NVIDIA",
+          "group": "nvidia",
+          "trust": "official",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "published_at": "2026-12-02T01:19:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 文中提及的GDP增长贡献及就业数据为NVIDIA高管援引观点，未提供权威第三方统计来源。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "f0ce5b4c1fa8f945731f",
+      "title": "OpenAI高管撰文强调人类应在AI未来中保持控制权",
+      "summary": "OpenAI的Sam Altman、Greg Brockman等人发表文章称，核心信念在于AI应最大化人类赋权并确保人类掌控未来。他们从商业、国家和人类三个视角审视AI发展，认为在迈向超级智能的过程中，必须在保持商业和国家竞争的同时，建立共同标准以维护个体代理权与自由。",
+      "impact": "表达了OpenAI官方对于超级智能治理与人类控制权的宏观立场。",
+      "category": "政策",
+      "score": 69.22,
+      "sources": [
+        {
+          "id": "f0ce5b4c1fa8f945731f",
+          "source_id": "primary-openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "title": "People must remain in control of the future",
+          "published_at": "2026-12-01T16:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 属于行业领袖的公开声明与理念阐述，不具强制政策效力。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "074a733185032597e71e",
+      "title": "媒体报道称OpenAI在完成200亿美元融资时遭遇困难",
+      "summary": "据媒体报道，在竞争对手Anthropic完成创纪录的1000亿美元融资后，OpenAI在关闭其200亿美元的融资轮次时遇到阻力。由于投资者对公司估值和资金需求存有顾虑，其最初的目标估值从1.4万亿美元下调至1.25万亿美元，并延长了融资截止日期。",
+      "impact": "反映出当前AI行业巨头在资本市场上对高额估值的投资者情绪变化。",
+      "category": "商业",
+      "score": 65.67,
+      "sources": [
+        {
+          "id": "074a733185032597e71e",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "published_at": "2026-12-01T13:29:36Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "消息来源于媒体报道及知情人士，公司官方未直接证实全部细节。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "13.5"
+      ],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "0f0a03a9cc046df39c59",
+      "title": "Anthropic推出适用于Apple Watch的Claude应用",
+      "summary": "Anthropic为Apple Watch推出了一款专用的Claude应用，允许用户通过语音与该聊天机器人进行交互。该应用适用于所有计划（包括免费层），并支持调整语速、语言和模型等设置，同时可访问用户的提醒事项、位置和日历信息。",
+      "impact": "拓宽了Claude在智能穿戴设备上的应用场景和交互方式。",
+      "category": "产品",
+      "score": 58.24,
+      "sources": [
+        {
+          "id": "0f0a03a9cc046df39c59",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "published_at": "2026-12-01T23:25:16Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "功能运行需要匹配特定版本的watchOS系统及已配对的iPhone。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
