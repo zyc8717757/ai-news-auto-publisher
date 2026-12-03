@@ -225,15 +225,6 @@
   },
   "ai_audit": [
     {
-      "at": "2026-11-28T00:31:50.430706Z",
-      "issue": "2026-11-28-am",
-      "model": "gemini-3.5-flash-lite",
-      "stage": "accepted",
-      "reason": "editorial_rank",
-      "extra_test": false,
-      "validation_only": false
-    },
-    {
       "at": "2026-11-28T00:31:54.163955Z",
       "issue": "2026-11-28-am",
       "model": "gemini-3.5-flash-lite",
@@ -1121,6 +1112,15 @@
       "model": "gemini-3.5-flash-lite",
       "stage": "output_rejected",
       "reason": "ai_numeric_claim_unsupported",
+      "extra_test": false,
+      "validation_only": false
+    },
+    {
+      "at": "2026-12-03T00:32:19.073289Z",
+      "issue": "2026-12-03-am",
+      "model": "gemini-3.5-flash-lite",
+      "stage": "accepted",
+      "reason": "summary_partial",
       "extra_test": false,
       "validation_only": false
     }
