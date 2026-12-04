@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-04-am",
+  "revision": 1,
+  "created_at": "2026-12-04T00:33:00.226651Z",
+  "cutoff": "2026-12-04T00:30:00Z",
+  "window_start": "2026-12-02T00:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "c86dc9c84cf7f4909bc1",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "来源未提供可用摘要，请阅读原文。",
+      "impact": "",
+      "category": "来源原文",
+      "score": 82.32,
+      "sources": [
+        {
+          "id": "c86dc9c84cf7f4909bc1",
+          "source_id": "huggingface",
+          "source_name": "Hugging Face",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "published_at": "2026-12-03T15:55:32Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "75e5dd0c4a7c72c11966",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.97,
+      "sources": [
+        {
+          "id": "75e5dd0c4a7c72c11966",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "published_at": "2026-12-03T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "ec78dea2980176a137be",
+      "title": "LangChain Releases: langchain-anthropic==1.8.0",
+      "summary": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) fix(core,langchain,langchain-classic,anthropic,openrouter): replace retiring Claude 4.5 models (#42053)",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.67,
+      "sources": [
+        {
+          "id": "ec78dea2980176a137be",
+          "source_id": "langchain",
+          "source_name": "LangChain Releases",
+          "group": "langchain",
+          "trust": "official",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+          "title": "LangChain Releases: langchain-anthropic==1.8.0",
+          "published_at": "2026-12-03T17:02:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "anthropic",
+        "langchain"
+      ],
+      "versions": [
+        "1.8.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "4cb875fa8c036c79f5f0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 69.72,
+      "sources": [
+        {
+          "id": "4cb875fa8c036c79f5f0",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "published_at": "2026-12-03T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "945434b71ed25cba0649",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 69.09,
+      "sources": [
+        {
+          "id": "945434b71ed25cba0649",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title": "How we measure alignment",
+          "published_at": "2026-12-03T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "2bab11a7f2b9c17d3550",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language model architecture to vehicle crash physics appeared first on The Decoder .",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.72,
+      "sources": [
+        {
+          "id": "2bab11a7f2b9c17d3550",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+          "title": "Mistral AI applies language model architecture to vehicle crash physics",
+          "published_at": "2026-12-03T14:00:08Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "mistral"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "ba70fe8a3d568fa4530b",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
+      "impact": "",
+      "category": "来源原文",
+      "score": 50.12,
+      "sources": [
+        {
+          "id": "ba70fe8a3d568fa4530b",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+          "published_at": "2026-12-03T15:16:24Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
