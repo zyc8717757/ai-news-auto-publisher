@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-04-am",
+  "revision": 2,
+  "created_at": "2026-12-04T01:02:16.966007Z",
+  "cutoff": "2026-12-04T00:30:00Z",
+  "window_start": "2026-12-02T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "c86dc9c84cf7f4909bc1",
+      "title": "AllenAI推出Molmo 3视觉语言模型家族",
+      "summary": "AllenAI推出了Molmo 3视觉语言模型家族，其权重、数据和代码均开源。该模型在保留Molmo 2图像和视频理解能力的基础上，融入了场景几何理解、3D基础定位、空间和具身推理能力，可进行物体距离估计、表面方向识别及跨视角点定位，旨在解决传统视觉语言模型在3D几何理解上的不足。",
+      "impact": "提升视觉语言模型在3D几何理解与空间推理方面的应用性能。",
+      "category": "开源",
+      "score": 83.12,
+      "sources": [
+        {
+          "id": "c86dc9c84cf7f4909bc1",
+          "source_id": "huggingface",
+          "source_name": "Hugging Face",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "published_at": "2026-12-03T15:55:32Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 部分性能与应用效果基于官方技术报告声称，尚需广泛的实际验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "4cb875fa8c036c79f5f0",
+      "title": "Intuit与OpenAI合作推出NightFalcon安全审查系统",
+      "summary": "Intuit和OpenAI共同构建了NightFalcon，这是一个基于AI的安全审查系统，结合了Intuit的业务上下文与OpenAI的底层能力，用于自动化漏洞调查并引导修复。Intuit报告称，该系统发现的漏洞中有87%已被确认并修复，其余则被评估为良性。",
+      "impact": "帮助企业跨服务与代码库自动检测和修复复杂的业务工作流安全漏洞。",
+      "category": "商业",
+      "score": 74.3,
+      "sources": [
+        {
+          "id": "4cb875fa8c036c79f5f0",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "published_at": "2026-12-03T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "75e5dd0c4a7c72c11966",
+      "title": "Gemini API推出会话中期指令与工具更新功能",
+      "summary": "开发者现在可以在Gemini API的Interactions API中，在对话进行中更新系统指令或工具，同时保持提示词缓存处于完好状态。该功能目前处于预览阶段，可使长期运行的智能体在多轮对话中动态适应新规则，而无需重新加载全部对话历史。",
+      "impact": "显著降低了长期运行智能体中途调整规则的成本和延迟。",
+      "category": "产品",
+      "score": 73.68,
+      "sources": [
+        {
+          "id": "75e5dd0c4a7c72c11966",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "published_at": "2026-12-03T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "945434b71ed25cba0649",
+      "title": "OpenAI探讨大模型对齐的测量方法与挑战",
+      "summary": "OpenAI发布文章探讨了如何测量人工智能模型的对齐程度。文章指出，无法穷举测试所有环境，因此需要依赖静态评测、生产环境行为观察以及AI代理对抗性激发等三种方法，并分析了各自的优势与局限性。",
+      "impact": "为评估大模型在复杂和未见情境下的行为及对齐进展提供了研究框架。",
+      "category": "科研",
+      "score": 70.86,
+      "sources": [
+        {
+          "id": "945434b71ed25cba0649",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title": "How we measure alignment",
+          "published_at": "2026-12-03T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "ec78dea2980176a137be",
+      "title": "LangChain发布langchain-anthropic 1.8.0版本",
+      "summary": "LangChain发布了langchain-anthropic的1.8.0版本更新。此次更新主要包括在模型配置文件中移除了旧版模型、添加了用于完成暂停轮次的AnthropicPauseTurnMiddleware中间件，以及在模型配置文件中公开了提示词缓存策略并替换了退役的Claude 4.5相关模型。",
+      "impact": "优化了LangChain与Anthropic模型的集成及缓存策略。",
+      "category": "开发",
+      "score": 70.47,
+      "sources": [
+        {
+          "id": "ec78dea2980176a137be",
+          "source_id": "langchain",
+          "source_name": "LangChain Releases",
+          "group": "langchain",
+          "trust": "official",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+          "title": "LangChain Releases: langchain-anthropic==1.8.0",
+          "published_at": "2026-12-03T17:02:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "anthropic",
+        "langchain"
+      ],
+      "versions": [
+        "1.8.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "2bab11a7f2b9c17d3550",
+      "title": "Mistral AI发布Crashtral模型，将语言模型架构应用于车辆碰撞物理学",
+      "summary": "Mistral AI推出了名为“Crashtral”的物理基础模型，利用Transformer架构在几秒钟内计算前向车辆碰撞变形。该模型基于超过40,000次全车仿真训练，参数规模从2900万到15亿不等，展现出与语言模型类似的缩放定律。",
+      "impact": "大幅缩短了汽车碰撞物理仿真的计算时间，提升了研发效率。",
+      "category": "模型",
+      "score": 70.2,
+      "sources": [
+        {
+          "id": "2bab11a7f2b9c17d3550",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+          "title": "Mistral AI applies language model architecture to vehicle crash physics",
+          "published_at": "2026-12-03T14:00:08Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "媒体报道中的模型效果与缩放规律有待更多独立同行评审验证。",
+      "entities": [
+        "mistral"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "ba70fe8a3d568fa4530b",
+      "title": "比特币价格因AI密码学风险警告及技术变动而下跌",
+      "summary": "在科技巨头宣布支持政府过渡到后量子密码系统的指导方针后，比特币价格跌至两年来的低点约52,000美元。同时，2009年以来一直未活动的钱包转移了总计200枚比特币（约合1100万美元），引发市场对AI密码学风险的讨论与关注。",
+      "impact": "引发了加密货币市场对未来量子计算及AI技术可能对现有密码学安全带来潜在影响的担忧。",
+      "category": "安全",
+      "score": 57.58,
+      "sources": [
+        {
+          "id": "ba70fe8a3d568fa4530b",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+          "published_at": "2026-12-03T15:16:24Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "行业高管表示当前量子计算机尚不构成即时威胁，具体风险与影响仍存在不确定性。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
