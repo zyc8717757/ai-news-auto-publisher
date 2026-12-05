@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-05T00:30:00Z",
+  "last_covered_at": "2026-12-05T12:30:00Z",
   "ai_attempts": [
     "2026-12-03T12:32:41.580580Z",
     "2026-12-03T12:32:46.800318Z",
@@ -1163,7 +1163,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
           "event_at": null,
           "supporting": []
@@ -1180,7 +1180,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
           "event_at": null,
           "supporting": []
@@ -1197,7 +1197,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
           "event_at": null,
           "supporting": []
@@ -1214,7 +1214,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
           "event_at": null,
           "supporting": []
@@ -1231,7 +1231,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
           "event_at": null,
           "supporting": []
@@ -1248,7 +1248,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
           "event_at": null,
           "supporting": []
@@ -1265,42 +1265,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "5bd1befd09e03063d77c",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "published_at": "2026-12-02T08:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "1e64b36b869d8d72f4a2",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "published_at": "2026-12-02T01:05:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
           "event_at": null,
           "supporting": []
         }
@@ -1318,7 +1284,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"oebspA\"",
+      "etag": "\"sB0TJg\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1344,7 +1310,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Mid-conversation instruction and tool changes preview",
           "event_at": null,
           "supporting": []
@@ -1361,7 +1327,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "iframe showing a hero asset moving through image cards depicting different AI news updates",
           "event_at": null,
           "supporting": []
@@ -1378,7 +1344,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
           "event_at": null,
           "supporting": []
@@ -1390,7 +1356,7 @@
     "huggingface": {
       "etag": "W/\"430e4-vG2SBhQE5uJ3a8bpagxU+kSTGQo\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1483,8 +1449,8 @@
       "verified": 50
     },
     "microsoft-research": {
-      "etag": "\"f6eb8e7d1f1af61f6d0e8c8690763bad\"",
-      "modified": "Fri, 04 Dec 2026 22:28:18 GMT",
+      "etag": "\"081f263e2aa3b582e4193a63d95ad254\"",
+      "modified": "Sat, 05 Dec 2026 04:11:36 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1492,8 +1458,8 @@
       "verified": 10
     },
     "nvidia": {
-      "etag": "\"31232761be769d349ed4768a75edd903-gzip\"",
-      "modified": "Fri, 04 Dec 2026 23:14:50 GMT",
+      "etag": "\"2d9f3ed841bd1defdef46cf69889d31d-gzip\"",
+      "modified": "Sat, 05 Dec 2026 01:05:33 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1509,7 +1475,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
           "event_at": null,
           "supporting": []
@@ -1526,7 +1492,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
           "event_at": null,
           "supporting": []
@@ -1543,7 +1509,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
           "event_at": null,
           "supporting": []
@@ -1560,7 +1526,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
           "event_at": null,
           "supporting": []
@@ -1577,25 +1543,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "208b3a1dea49e9e64901",
-          "source_id": "nvidia",
-          "source_name": "NVIDIA",
-          "group": "nvidia",
-          "trust": "official",
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-          "published_at": "2026-12-02T01:19:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
           "event_at": null,
           "supporting": []
         }
@@ -1622,7 +1571,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"06d7a2e8da20daf4789a8a50464f9a97e927c7f63dc13e6a15b605b323e72230\"",
+      "etag": "W/\"d159094c5ac8ede0e32a83657ab0f1a0f7f1b41e73b65c1c882e3264f20877a6\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1633,7 +1582,7 @@
     "transformers": {
       "etag": "W/\"dea07dd876d887067e07fc2c05078d05100e13e74ce5eb0ea32e2b832d175c21\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1684,7 +1633,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"fe7a98e99b50cc60ce727b310ef767e0d49b4cfdec51119367b9ac7223cb3a48\"",
+      "etag": "W/\"af5fed566dd4a15f202cb5e1e2a934f021b642c0b4614bb79497d7fb9dc9658f\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1693,7 +1642,7 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"038bad066fe638670e0de87829dd5047f9d090374339609626e2e740dfec6bb0\"",
+      "etag": "W/\"f46d3e0c2b04b3d7c75612cfc6726c9742a1fc92a7ad033726f6cd4728b7d834\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1710,7 +1659,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125 ## New Contributo",
           "event_at": null,
           "supporting": []
@@ -1729,7 +1678,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"965e654415bc6654bb14acac6f65c961c86e6acd6128a73a82bf8cc5c00247c0\"",
+      "etag": "W/\"46de7a9de455813b54d9cbcaea1b18806e392794a7330b8bac7141afcbd05033\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1746,7 +1695,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools Merge byhow/langchain/tool-search-3-dispatch into byhow/lang",
           "event_at": null,
           "supporting": []
@@ -1763,7 +1712,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Changes since langchain-openai==1.8.6 release(openai): 1.8.7 (#42275) fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252) refactor: cleanups after Python 3.10 removal (#41860)",
           "event_at": null,
           "supporting": []
@@ -1780,7 +1729,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Changes since langchain-anthropic==1.8.0 release(anthropic): 1.9.0 (#42276) feat(anthropic): add `stream_chunk_timeout` to `ChatAnthropic` (#42254) fix(anthropic): respect custom http client timeout and accept `anthropic.Timeout` (#42253) feat(anthropic): forward credentials and auth_token to the anthropic client (#40338)",
           "event_at": null,
           "supporting": []
@@ -1797,7 +1746,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Changes since langchain-core==1.9.0 release(core): 1.9.1 (#42274) fix(core): compare `RemoveMessage` target ids (#42273) refactor: cleanups after Python 3.10 removal (#41860) feat(core): send explicit cancelled/interrupted run status from tracer (#41785)",
           "event_at": null,
           "supporting": []
@@ -1814,7 +1763,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) fix(core,la",
           "event_at": null,
           "supporting": []
@@ -1831,7 +1780,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 (#42244) fix(openai): keep structured output refusal check in the parser step (#42224) chore(model-profiles): refresh model profile data (#42230) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) chore(model-profiles): refresh model profile data (#42107) chore(m",
           "event_at": null,
           "supporting": []
@@ -1848,7 +1797,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "## ⚠️ Behavior change: messages get an id by default Every `BaseMessage` now gets an `lc_ ` id when it's created, instead of `id=None` (#42073). The type of `id` is unchanged (`str | None`); only the default value changed. This keeps message ids stable when a LangGraph run is replayed, so `RemoveMessage`, edits and forks still find their message. **What you might notice** - `repr`, `str`, `model_d",
           "event_at": null,
           "supporting": []
@@ -1860,14 +1809,14 @@
     "langgraph": {
       "etag": "W/\"e5eac50cac8394fee80bf0e28988e4a9c1220e2188275cdd2310f001749c0812\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [],
       "discovered": 30,
       "verified": 30
     },
     "litellm": {
-      "etag": "W/\"de40094090e0d74985890c5422833f1f91296a2c3e8006cb9f34cd99e7aaab7f\"",
+      "etag": "W/\"9933b2eeb79a364fd8ddf7183f5b7cccfe1e9f82cd74de4bcc49ef4fb440b1f2\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1884,8 +1833,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.2 ``` Same command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images ## What's new in 1.112.2 5 PRs. 2 fi",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.2 ``` Same command for the `docker.io/litellm/litellm` image ## What's new in 1.112.2 5 PRs. 2 fixed, 1 changed. 1 needs action ### Act",
           "event_at": null,
           "supporting": []
         },
@@ -1901,7 +1850,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
@@ -1918,7 +1867,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
@@ -1935,7 +1884,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.1 ``` Same command for the `docker.io/litellm/litellm` image ## What's new in 1.112.1 2 PRs. 1 fixed. No action needed to upgrade ### C",
           "event_at": null,
           "supporting": []
@@ -1952,14 +1901,14 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
         }
       ],
-      "discovered": 22,
-      "verified": 22
+      "discovered": 21,
+      "verified": 21
     },
     "arxiv-ai": {
       "etag": "f21fc5f04cec1e3e72f6460833ef71297d534333549866f6d61221d851362d41",
@@ -1989,25 +1938,59 @@
       "verified": 0
     },
     "berkeley-bair": {
-      "etag": "\"58b85-6619f741cc200-gzip\"",
-      "modified": "Wed, 02 Dec 2026 04:55:36 GMT",
+      "etag": "\"91934-661ddf1d22546-gzip\"",
+      "modified": "Sat, 05 Dec 2026 07:28:53 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
         {
-          "id": "d7a8a5d007e07653f068",
+          "id": "e3da7edc78ad1d02686a",
           "source_id": "berkeley-bair",
           "source_name": "Berkeley BAIR",
           "group": "berkeley",
           "trust": "research",
-          "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-          "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-          "published_at": "2026-12-02T09:00:00Z",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+          "title": "Fantastic ML Discoveries and Where to Find Them",
+          "published_at": "2026-12-05T09:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built fr",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a l",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "449d84f70bd001f1b8b3",
+          "source_id": "berkeley-bair",
+          "source_name": "Berkeley BAIR",
+          "group": "berkeley",
+          "trust": "research",
+          "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+          "title": "BAIR at NeurIPS 2026",
+          "published_at": "2026-12-04T09:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, includi",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "519edb7577475dd8d7ea",
+          "source_id": "berkeley-bair",
+          "source_name": "Berkeley BAIR",
+          "group": "berkeley",
+          "trust": "research",
+          "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+          "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+          "published_at": "2026-12-03T09:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48 publ",
           "event_at": null,
           "supporting": []
         }
@@ -2016,8 +1999,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1796430202\"",
-      "modified": "Sat, 05 Dec 2026 00:23:22 GMT",
+      "etag": "\"1796473475\"",
+      "modified": "Sat, 05 Dec 2026 12:24:35 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -2033,7 +2016,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
           "event_at": null,
           "supporting": []
@@ -2050,7 +2033,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
           "event_at": null,
           "supporting": []
@@ -2060,11 +2043,28 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"8fa78a657ab801c6dc276e3475f19618\"",
-      "modified": "Sat, 05 Dec 2026 00:14:57 GMT",
+      "etag": "W/\"a8ff8b06ccc4bb71b36aa5b402eb8d48\"",
+      "modified": "Sat, 05 Dec 2026 06:51:14 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "39c310c23ba3fb012435",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "published_at": "2026-12-05T01:29:08Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "8070e13f8298167de8bf",
           "source_id": "techcrunch-ai",
@@ -2077,7 +2077,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
           "event_at": null,
           "supporting": []
@@ -2094,7 +2094,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
           "event_at": null,
           "supporting": []
@@ -2111,7 +2111,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
           "event_at": null,
           "supporting": []
@@ -2128,7 +2128,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
           "event_at": null,
           "supporting": []
@@ -2145,7 +2145,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
           "event_at": null,
           "supporting": []
@@ -2162,7 +2162,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
           "event_at": null,
           "supporting": []
@@ -2179,7 +2179,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
           "event_at": null,
           "supporting": []
@@ -2196,7 +2196,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
           "event_at": null,
           "supporting": []
@@ -2213,7 +2213,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
           "event_at": null,
           "supporting": []
@@ -2230,7 +2230,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
           "event_at": null,
           "supporting": []
@@ -2247,25 +2247,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "a874373c84227709238a",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-          "published_at": "2026-12-03T16:40:08Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
           "event_at": null,
           "supporting": []
         }
@@ -2283,11 +2266,28 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"40eeb32a36f069a6480085c169d4260a\"",
-      "modified": "Fri, 04 Dec 2026 22:53:15 GMT",
+      "etag": "\"d6df4de2ad5d95b173ac843787379c73\"",
+      "modified": "Sat, 05 Dec 2026 12:00:40 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "202fd79d315ecc842758",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+          "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+          "published_at": "2026-12-05T12:00:40Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "3e76b76587b91522adad",
           "source_id": "ars",
@@ -2300,7 +2300,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Large companies must offer a real person within 15 minutes or schedule a call.",
           "event_at": null,
           "supporting": []
@@ -2317,7 +2317,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "LA used 100+ people and 2 helicopters in search for man.",
           "event_at": null,
           "supporting": []
@@ -2334,7 +2334,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Jensen Huang wants to believe Nvidia did nothing wrong.",
           "event_at": null,
           "supporting": []
@@ -2351,7 +2351,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
           "event_at": null,
           "supporting": []
@@ -2368,7 +2368,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Google is suddenly hitting the gas on post-quantum HTTPS.",
           "event_at": null,
           "supporting": []
@@ -2385,7 +2385,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
           "event_at": null,
           "supporting": []
@@ -2402,7 +2402,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
           "event_at": null,
           "supporting": []
@@ -2419,7 +2419,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
           "event_at": null,
           "supporting": []
@@ -2436,7 +2436,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "How a university team mixed people and tech to decide who needs treatment fast.",
           "event_at": null,
           "supporting": []
@@ -2453,7 +2453,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
           "event_at": null,
           "supporting": []
@@ -2470,25 +2470,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "08d8e5f8e69a683d189a",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-          "title": "An unprecedented El Niño is making a bad climate situation worse",
-          "published_at": "2026-12-04T14:59:01Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "The weather pattern could push nearly 50 million more people into food insecurity.",
           "event_at": null,
           "supporting": []
         }
@@ -2497,7 +2480,7 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"321027650536d53c0afb424230067bec\"",
+      "etag": "W/\"b6360483683c715d2242acec05cff9db\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -2514,7 +2497,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
           "event_at": null,
           "supporting": []
@@ -2531,7 +2514,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
           "event_at": null,
           "supporting": []
@@ -2548,7 +2531,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
           "event_at": null,
           "supporting": []
@@ -2565,7 +2548,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
           "event_at": null,
           "supporting": []
@@ -2582,7 +2565,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
           "event_at": null,
           "supporting": []
@@ -2599,7 +2582,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
           "event_at": null,
           "supporting": []
@@ -2616,7 +2599,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
           "event_at": null,
           "supporting": []
@@ -2633,7 +2616,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
           "event_at": null,
           "supporting": []
@@ -2650,7 +2633,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
           "event_at": null,
           "supporting": []
@@ -2667,7 +2650,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
           "event_at": null,
           "supporting": []
@@ -2694,7 +2677,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
           "event_at": null,
           "supporting": []
@@ -2711,7 +2694,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
           "event_at": null,
           "supporting": []
@@ -2728,7 +2711,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
           "event_at": null,
           "supporting": []
@@ -2745,7 +2728,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
           "event_at": null,
           "supporting": []
@@ -2762,7 +2745,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
           "event_at": null,
           "supporting": []
@@ -2779,7 +2762,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
           "event_at": null,
           "supporting": []
@@ -2796,7 +2779,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
           "event_at": null,
           "supporting": []
@@ -2813,25 +2796,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "07996c4d4446582d4e2c",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-          "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-          "published_at": "2026-12-02T11:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
           "event_at": null,
           "supporting": []
         }
@@ -3063,11 +3029,45 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"90e4aac895449e4ad1059e2e2e4e2daa\"",
+      "etag": "W/\"bb181563305531e4380c36403ca0e611\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "2fe52e3f2f3be0d85f92",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+          "title": "Use Personal Finance in Claude",
+          "published_at": "2026-12-04T23:11:49Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Personal Finance lets you link your bank, credit card, loan, and investment accounts to Claude, so you can see your balances and spending on one page and ask Claude questions about your own money. This article shows you how to set up Personal Finance, link and unlink banks, and see what Claude can access. This feature is in beta on Pro, Max, and Ultra plans in the US only. It’s available on Claude",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "a01aee818330be8c2154",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "published_at": "2026-12-04T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. 01 Loss and ECI trends over time Measuring model capabilities for pacing the frontier 01 Loss and ECI trends over time 02 Advantages of loss as a pacing measure 03 Disadvantages of loss as a pacing measure 04 Our proposal Published Dec 4, 2026 Topics Scaling laws Bench",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "b6f5b4ce5edccfb2b033",
           "source_id": "primary-google",
@@ -3080,7 +3080,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-04T12:31:44.934923Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Google Labs introduces Pillowfort, an experimental canvas for building and remixing playable 2D and 3D games. Get the details and try it now. Breadcrumb Home Innovation & AI Models & research Google Labs Try Pillowfort, an experimental game creation tool built with game creators Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Pillowfort is an experimental canvas from Google Labs for building",
           "event_at": null,
           "supporting": []
@@ -3097,7 +3097,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-04T12:31:44.934923Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache. Breadcrumb Home Innovation & AI Technology Developer tools Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen",
           "event_at": null,
           "supporting": []
@@ -3114,48 +3114,48 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-04T12:31:44.934923Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "$3B to help companies build durable intelligence $3B to help companies build durable intelligence Today we're thrilled to announce our $3B Series G, bringing Baseten to a $30B valuation. This round was led by Sands Capital and Altimeter Capital. Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partner",
           "event_at": null,
           "supporting": []
         },
         {
-          "id": "7f006054e4be77694029",
-          "source_id": "primary-google",
-          "source_name": "Google",
-          "group": "google",
+          "id": "1df8c4ddfaf2f3734955",
+          "source_id": "primary-openai",
+          "source_name": "OpenAI",
+          "group": "openai",
           "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-          "published_at": "2026-12-02T17:00:00Z",
+          "url": "https://openai.com/index/perplexity-and-intelligence/",
+          "title": "Perplexity and Intelligence",
+          "published_at": "2026-12-03T12:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-04T12:31:44.934923Z",
-          "excerpt": "Gemini 4 Live and Gemini 4 Live Translate offer faster, natural audio Breadcrumb Home Innovation & AI Models & research Gemini Models Introducing Gemini 4 Live and Gemini 4 Live Translate Dec 02, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ lan",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities. November 22, 2026 Research Safety and Alignment Perplexity and Intelligence By Jakub Pachocki, Chief Scientist at OpenAI Share From afar, it might seem like modern AI is built similarly to how software has been built in previous decades: with a diverse se",
           "event_at": null,
           "supporting": []
         },
         {
-          "id": "2fe52e3f2f3be0d85f92",
-          "source_id": "primary-anthropic",
-          "source_name": "Anthropic",
-          "group": "anthropic",
+          "id": "479aad624a0c93775df3",
+          "source_id": "hf-qwen",
+          "source_name": "Qwen 官方模型仓库",
+          "group": "qwen",
           "trust": "official",
-          "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
-          "title": "Use Personal Finance in Claude",
-          "published_at": "2026-12-02T00:57:51Z",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "title": "Qwen/Qwen4-35B-A3B 官方模型仓库新建记录",
+          "published_at": "2026-12-03T02:45:46Z",
           "time_precision": "exact",
           "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-04T12:31:44.934923Z",
-          "excerpt": "Personal Finance lets you link your bank, credit card, loan, and investment accounts to Claude, so you can see your balances and spending on one page and ask Claude questions about your own money. This article shows you how to set up Personal Finance, link and unlink banks, and see what Claude can access. This feature is in beta on Pro, Max, and Ultra plans in the US only. It’s available on Claude",
+          "time_basis": "repository_created",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "--- library_name: transformers license: apache-2.0 pipeline_tag: image-text-to-text --- # Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. > [!Tip] > For users seeking managed, scalable inferenc",
           "event_at": null,
           "supporting": []
         }
       ],
-      "discovered": 13,
-      "verified": 13
+      "discovered": 10,
+      "verified": 10
     },
     "openai-community": {
       "etag": "",
@@ -3175,7 +3175,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life your dot could catch a higher internet bill, find better deals or request a pr",
           "event_at": null,
           "supporting": []
@@ -3202,7 +3202,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. 01 Loss and ECI trends over time Measuring model capabilities for pacing the frontier 01 Loss and ECI trends over time 02 Advantages of loss as a pacing measure 03 Disadvantages of loss as a pacing measure 04 Our proposal Published Dec 4, 2026 Topics Scaling laws Bench",
           "event_at": null,
           "supporting": []
@@ -3219,7 +3219,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information. To understand how people used Claude during the midterm elections, we used Anthropic Insights , a privacy-preserving analysis method, to study random samples of US Claude.ai consumer conversa",
           "event_at": null,
           "supporting": []
@@ -3238,11 +3238,62 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"6ec5226aa8af842e242bee5a352fda31\"",
-      "modified": "Fri, 04 Dec 2026 19:13:09 GMT",
+      "etag": "\"6a01b16d47bade9cf3b6e5712f701b25\"",
+      "modified": "Sat, 05 Dec 2026 10:51:15 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "d264352b1299ff45ffa5",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+          "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+          "published_at": "2026-12-05T10:50:03Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported ",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "2e7a1bd958e3fc7b3451",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+          "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+          "published_at": "2026-12-05T10:29:04Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network w",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "141aa6c387e92dc7e145",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+          "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+          "published_at": "2026-12-05T10:12:38Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "excerpt": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety re",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "d039be4cca6ba59a7540",
           "source_id": "decoder",
@@ -3255,7 +3306,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest ",
           "event_at": null,
           "supporting": []
@@ -3272,7 +3323,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at",
           "event_at": null,
           "supporting": []
@@ -3289,7 +3340,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Huggin",
           "event_at": null,
           "supporting": []
@@ -3306,7 +3357,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and ",
           "event_at": null,
           "supporting": []
@@ -3323,7 +3374,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -3340,7 +3391,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including",
           "event_at": null,
           "supporting": []
@@ -3357,59 +3408,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic in",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e7d731f299f067f65532",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-          "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-          "published_at": "2026-12-04T11:27:36Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential An",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e54700302a570e82c33a",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-          "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-          "published_at": "2026-12-04T11:23:35Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "356674b27cbe991ee37b",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-          "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-          "published_at": "2026-12-04T10:17:36Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alib",
           "event_at": null,
           "supporting": []
         }
@@ -3435,7 +3435,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
           "event_at": null,
           "supporting": []
@@ -3452,7 +3452,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
+          "collected_at": "2026-12-05T12:31:30.774030Z",
           "excerpt": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
           "event_at": null,
           "supporting": []
@@ -4157,6 +4157,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-05-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -10500,6 +10505,48 @@
         "3.1"
       ],
       "event_type": "release"
+    },
+    {
+      "id": "2fe52e3f2f3be0d85f92",
+      "issue": "2026-12-05-pm",
+      "cutoff": "2026-12-05T12:30:00Z",
+      "title": "Use Personal Finance in Claude",
+      "urls": [
+        "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
+      ],
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "2e7a1bd958e3fc7b3451",
+      "issue": "2026-12-05-pm",
+      "cutoff": "2026-12-05T12:30:00Z",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "urls": [
+        "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+      ],
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "8070e13f8298167de8bf",
+      "issue": "2026-12-05-pm",
+      "cutoff": "2026-12-05T12:30:00Z",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      ],
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement"
     }
   ]
 }
