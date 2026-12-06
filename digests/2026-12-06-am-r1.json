@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-06-am",
+  "revision": 1,
+  "created_at": "2026-12-06T00:31:29.331451Z",
+  "cutoff": "2026-12-06T00:30:00Z",
+  "window_start": "2026-12-04T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "e3ba155d077117635ca2",
+      "title": "OpenAI与Anthropic联合声明称发现网络密码学底层数学弱点",
+      "summary": "OpenAI和Anthropic两家公司在测试未发布模型期间，独立发现了保护互联网的某些密码学底层数学弱点。两家公司表示这些弱点一直存在，但并不影响NIST的后量子标准，也不是对公众的即时威胁，目前已及时向美国政府报告并展开合作。",
+      "impact": "揭示网络密码学底层存在长期数学弱点，引发对数字安全底层架构的关注。",
+      "category": "安全",
+      "score": 78.46,
+      "sources": [
+        {
+          "id": "4f74d0be62886077cb1d",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "published_at": "2026-12-05T09:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "4dc1b7a8c0508de0bbda",
+          "source_id": "anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "published_at": "2026-12-05T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 弱点由测试未发布模型时发现，具体细节及对特定加密协议的实际影响尚待进一步评估。",
+      "entities": [
+        "anthropic",
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI与Anthropic联合发表声明，确认其未发布模型在测试中发现现有网络加密底层数学存在的弱点，并支持转向NIST后量子标准。",
+      "backfill": false
+    },
+    {
+      "id": "e3da7edc78ad1d02686a",
+      "title": "研究推出FantasticML基准以验证机器学习前沿进展",
+      "summary": "研究人员指出大模型在可可靠验证的数学和理论计算机科学领域进展迅速，但在经验机器学习领域缺乏突破主要由于缺乏可信验证。为此推出了包含48个任务的专家验证基准FantasticML，结果显示前沿智能体在几乎所有任务上超越人类最新水平，但多数方法仍主要利用现有技术。",
+      "impact": "为机器学习前沿研究提供了权威的可信验证基准，有助于客观评估AI科研能力。",
+      "category": "评测",
+      "score": 68.21,
+      "sources": [
+        {
+          "id": "e3da7edc78ad1d02686a",
+          "source_id": "berkeley-bair",
+          "source_name": "Berkeley BAIR",
+          "group": "berkeley",
+          "trust": "research",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+          "title": "Fantastic ML Discoveries and Where to Find Them",
+          "published_at": "2026-12-05T09:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "研究机构提供的信息；研究结论需独立验证。 基准任务的设计仍基于特定前沿设置，智能体在实际复杂场景中的泛化能力尚需观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Berkeley BAIR推出FantasticML基准测试，评估前沿AI代理在机器学习研究前沿任务中的表现。",
+      "backfill": false
+    },
+    {
+      "id": "99834c28bdbd841bddf8",
+      "title": "MiniMax发布M4模型在基准测试中比肩Kimi K3.1 Pro且成本减半",
+      "summary": "中国AI公司MiniMax发布了用于文本和图像的新AI模型M4，在基准测试中表现可与Kimi K3.1 Pro相媲美，同时将任务成本降低了一半以上，并可在华为芯片上运行。",
+      "impact": "为国产开源AI模型提供高性价比选择，加剧了中文大模型市场的竞争格局。",
+      "category": "模型",
+      "score": 69.42,
+      "sources": [
+        {
+          "id": "99834c28bdbd841bddf8",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+          "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+          "published_at": "2026-12-05T13:10:04Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "关于具体基准测试的对比细节及实际运行表现主要依据媒体报道。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "MiniMax发布M4模型对标Kimi K3.1 Pro并适配华为芯片。",
+      "backfill": false
+    },
+    {
+      "id": "65da37fe7f233d6cfcaf",
+      "title": "YouTube将纯AI生成歌曲排除在音乐订阅收益分成之外",
+      "summary": "YouTube宣布将完全由AI生成的歌曲排除在未来的音乐订阅收益分成之外，以确保资金流向人类艺术家，并为参与的艺术家推出声音模仿检测工具，此举获得了环球音乐高管的欢迎。",
+      "impact": "保护了人类音乐人的版权与经济利益，明确了AI生成内容在流媒体平台的商业规则。",
+      "category": "商业",
+      "score": 59.41,
+      "sources": [
+        {
+          "id": "65da37fe7f233d6cfcaf",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+          "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+          "published_at": "2026-12-05T14:01:59Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "声音模仿检测工具的实际识别准确率及政策覆盖范围有待平台后续落实。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "YouTube宣布将完全由AI生成的歌曲排除在音乐订阅分红之外，并推出歌手声音模仿检测工具，保护人类艺术家权益。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
