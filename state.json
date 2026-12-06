@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-06T00:30:00Z",
+  "last_covered_at": "2026-12-06T12:30:00Z",
   "ai_attempts": [
     "2026-12-04T12:32:36.795626Z",
     "2026-12-04T12:32:43.368439Z",
@@ -1154,7 +1154,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
           "event_at": null,
           "supporting": []
@@ -1171,7 +1171,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
           "event_at": null,
           "supporting": []
@@ -1188,7 +1188,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
           "event_at": null,
           "supporting": []
@@ -1205,42 +1205,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "945434b71ed25cba0649",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "title": "How we measure alignment",
-          "published_at": "2026-12-03T12:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "3e66faa090f5761e701a",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/business/customer-stories/pillsbury",
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "published_at": "2026-12-03T08:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
           "event_at": null,
           "supporting": []
         }
@@ -1266,7 +1232,7 @@
           "time_precision": "day",
           "source_date": "2026-12-05",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,",
           "event_at": null,
           "supporting": []
@@ -1283,7 +1249,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. Joint statement from Anthropic and OpenAI on recent advances in cryptography Published Dec 5, 2026 Category Announcements Topics Cybersecurity Partnerships National security Safety evaluations Safeguards See more... Related articles Models Jun 30, 2026 Redeploying Fable 5 View ",
           "event_at": null,
           "supporting": []
@@ -1293,7 +1259,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"QkiA4A\"",
+      "etag": "\"tnlx2w\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1319,7 +1285,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Mid-conversation instruction and tool changes preview",
           "event_at": null,
           "supporting": []
@@ -1336,7 +1302,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "iframe showing a hero asset moving through image cards depicting different AI news updates",
           "event_at": null,
           "supporting": []
@@ -1353,7 +1319,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
           "event_at": null,
           "supporting": []
@@ -1411,23 +1377,6 @@
           "url": "https://huggingface.co/blog/allenai/molmo3",
           "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "published_at": "2026-12-03T15:55:32Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T00:31:29.678964Z",
-          "excerpt": "",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "cbe7fe7c43bf2c4248c7",
-          "source_id": "huggingface",
-          "source_name": "Hugging Face",
-          "group": "huggingface",
-          "trust": "official",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "published_at": "2026-12-03T05:01:31Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
@@ -1546,7 +1495,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"450f168a782be1dd7aa312b13251b19f497bd85d0fff8fc37d08b7bd724feaa8\"",
+      "etag": "W/\"e1e92a3033ab475d9b58e5dd0bb120db259950a525d94820daf30f6bffadd7a6\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1591,7 +1540,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"4b7dad360b614442c8057638a49440ba2af09a187ebb6e3c64f508506ed189c7\"",
+      "etag": "W/\"9d66697148781c2e7310275ec8d371697b723bb2f8eb81e2ea4b2c08df8d633a\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1600,7 +1549,7 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"dfd2b580f0932f0e6644bc70111d4b05033c3bb78082515193d9ca7c2de8d621\"",
+      "etag": "W/\"d9fc75edfbb8d1c5710d1d6420b52096b96c803887d940c9e241102055c355f5\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1617,7 +1566,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125 ## New Contributo",
           "event_at": null,
           "supporting": []
@@ -1636,7 +1585,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"3138d54b91b34ca06dd22d4a50c78326359cbb0bd87ae51898bde1dd4069cb91\"",
+      "etag": "W/\"9695b2d84c8ab9100c90846d51e9658735788d08e957edc524010ba95d48fd7b\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1653,7 +1602,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Changes since langchain==1.5.2 release(langchain): 1.5.3.dev1 release(langchain): 1.6.0a1 refactor(langchain): drop loading=\"auto\" from tool search Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools Merge byhow/langchain/tool-search-3-dispatch into byhow/lang",
           "event_at": null,
           "supporting": []
@@ -1670,7 +1619,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Changes since langchain-openai==1.8.6 release(openai): 1.8.7 (#42275) fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252) refactor: cleanups after Python 3.10 removal (#41860)",
           "event_at": null,
           "supporting": []
@@ -1687,7 +1636,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Changes since langchain-anthropic==1.8.0 release(anthropic): 1.9.0 (#42276) feat(anthropic): add `stream_chunk_timeout` to `ChatAnthropic` (#42254) fix(anthropic): respect custom http client timeout and accept `anthropic.Timeout` (#42253) feat(anthropic): forward credentials and auth_token to the anthropic client (#40338)",
           "event_at": null,
           "supporting": []
@@ -1704,7 +1653,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Changes since langchain-core==1.9.0 release(core): 1.9.1 (#42274) fix(core): compare `RemoveMessage` target ids (#42273) refactor: cleanups after Python 3.10 removal (#41860) feat(core): send explicit cancelled/interrupted run status from tracer (#41785)",
           "event_at": null,
           "supporting": []
@@ -1721,7 +1670,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245) release(anthropic): 1.8.0 (#42243) feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) fix(core,la",
           "event_at": null,
           "supporting": []
@@ -1738,7 +1687,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 (#42244) fix(openai): keep structured output refusal check in the parser step (#42224) chore(model-profiles): refresh model profile data (#42230) chore(model-profiles): refresh model profile data (#42214) feat(core): expose prompt-cache policies in model profiles (#42204) chore(model-profiles): refresh model profile data (#42107) chore(m",
           "event_at": null,
           "supporting": []
@@ -1755,7 +1704,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "## ⚠️ Behavior change: messages get an id by default Every `BaseMessage` now gets an `lc_ ` id when it's created, instead of `id=None` (#42073). The type of `id` is unchanged (`str | None`); only the default value changed. This keeps message ids stable when a LangGraph run is replayed, so `RemoveMessage`, edits and forks still find their message. **What you might notice** - `repr`, `str`, `model_d",
           "event_at": null,
           "supporting": []
@@ -1774,7 +1723,7 @@
       "verified": 30
     },
     "litellm": {
-      "etag": "W/\"dcde051014061a96ad6df8b4df938f92e68484d2e85440228da50fe1c664e06c\"",
+      "etag": "W/\"d27b9bf7c5deaf4338d07b81ed1a8dc45e5c5a3c5aabb5c7b7b1b74a20d6720c\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1791,7 +1740,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
@@ -1808,7 +1757,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.2 ``` Same command for the `docker.io/litellm/litellm` image ## What's new in 1.112.2 5 PRs. 2 fixed, 1 changed. 1 needs action ### Act",
           "event_at": null,
           "supporting": []
@@ -1825,7 +1774,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
@@ -1842,7 +1791,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
           "event_at": null,
           "supporting": []
@@ -1896,7 +1845,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a l",
           "event_at": null,
           "supporting": []
@@ -1913,25 +1862,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, includi",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "519edb7577475dd8d7ea",
-          "source_id": "berkeley-bair",
-          "source_name": "Berkeley BAIR",
-          "group": "berkeley",
-          "trust": "research",
-          "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-          "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-          "published_at": "2026-12-03T09:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48 publ",
           "event_at": null,
           "supporting": []
         }
@@ -1940,8 +1872,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1796515834\"",
-      "modified": "Sun, 06 Dec 2026 00:10:34 GMT",
+      "etag": "\"1796558814\"",
+      "modified": "Sun, 06 Dec 2026 12:06:54 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1957,7 +1889,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
           "event_at": null,
           "supporting": []
@@ -1974,7 +1906,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
           "event_at": null,
           "supporting": []
@@ -1986,7 +1918,7 @@
     "techcrunch-ai": {
       "etag": "W/\"1312e472493b5fa04a6480b11217bce8\"",
       "modified": "Sat, 05 Dec 2026 23:10:24 GMT",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -2207,11 +2139,28 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"5ab01e9065f5e1eee5b8f781c5eb0841\"",
-      "modified": "Sat, 05 Dec 2026 20:56:18 GMT",
+      "etag": "\"ba4bdd7c082cb14ba667fe9500b6fbd7\"",
+      "modified": "Sun, 06 Dec 2026 12:15:42 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "5211b32952c28a8174f8",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+          "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+          "published_at": "2026-12-06T12:15:42Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "f26e82e70007adcc1515",
           "source_id": "ars",
@@ -2224,7 +2173,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "\"China appears to have done something the United States has not done.\"",
           "event_at": null,
           "supporting": []
@@ -2241,7 +2190,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
           "event_at": null,
           "supporting": []
@@ -2258,7 +2207,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Large companies must offer a real person within 15 minutes or schedule a call.",
           "event_at": null,
           "supporting": []
@@ -2275,7 +2224,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "LA used 100+ people and 2 helicopters in search for man.",
           "event_at": null,
           "supporting": []
@@ -2292,7 +2241,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Jensen Huang wants to believe Nvidia did nothing wrong.",
           "event_at": null,
           "supporting": []
@@ -2309,7 +2258,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
           "event_at": null,
           "supporting": []
@@ -2326,7 +2275,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Google is suddenly hitting the gas on post-quantum HTTPS.",
           "event_at": null,
           "supporting": []
@@ -2343,7 +2292,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
           "event_at": null,
           "supporting": []
@@ -2360,7 +2309,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
           "event_at": null,
           "supporting": []
@@ -2377,7 +2326,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
           "event_at": null,
           "supporting": []
@@ -2394,25 +2343,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "How a university team mixed people and tech to decide who needs treatment fast.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "acd8f455efb8717f9b4d",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-          "title": "Research roundup: 6 cool science stories we almost missed",
-          "published_at": "2026-12-04T17:10:18Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
           "event_at": null,
           "supporting": []
         }
@@ -2423,7 +2355,7 @@
     "theverge-ai": {
       "etag": "W/\"f9cfc1b3fcc45b8258f907b9733bd5bd\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -2607,6 +2539,23 @@
       "error_code": "",
       "items": [
         {
+          "id": "626d042f44d3444952f8",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+          "published_at": "2026-12-06T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "e4e12795eeefb3a2536c",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -2618,7 +2567,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
           "event_at": null,
           "supporting": []
@@ -2635,7 +2584,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
           "event_at": null,
           "supporting": []
@@ -2652,7 +2601,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
           "event_at": null,
           "supporting": []
@@ -2669,7 +2618,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
           "event_at": null,
           "supporting": []
@@ -2686,25 +2635,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "4b75b5fc9371746e14c8",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-          "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-          "published_at": "2026-12-03T10:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
           "event_at": null,
           "supporting": []
         }
@@ -2936,25 +2868,42 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"bb181563305531e4380c36403ca0e611\"",
+      "etag": "W/\"5f3313c67632201fa4101a9c82ef1c25\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
         {
-          "id": "2fe52e3f2f3be0d85f92",
+          "id": "c56678d58b5fbbb51e27",
+          "source_id": "primary-minimax",
+          "source_name": "MiniMax",
+          "group": "minimax",
+          "trust": "official",
+          "url": "https://www.minimax.io/blog/finance-last-exam",
+          "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
+          "published_at": "2026-12-05T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Co-created with ~40 senior financial practitioners, Finance Last Exam (FLE) v1.0 evaluates 8 frontier models across 5 institutional verticals, 28 long-horizon workflows, 1,335 atomic checks, and 89 hard red-line gates. MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off? 2026-12-05 by MiniMax Financial Research Team Financial Agents Benchmark Evaluation Finance Las",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4dc1b7a8c0508de0bbda",
           "source_id": "primary-anthropic",
           "source_name": "Anthropic",
           "group": "anthropic",
           "trust": "official",
-          "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
-          "title": "Use Personal Finance in Claude",
-          "published_at": "2026-12-04T23:11:49Z",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "published_at": "2026-12-05T00:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
-          "excerpt": "Personal Finance lets you link your bank, credit card, loan, and investment accounts to Claude, so you can see your balances and spending on one page and ask Claude questions about your own money. This article shows you how to set up Personal Finance, link and unlink banks, and see what Claude can access. This feature is in beta on Pro, Max, and Ultra plans in the US only. It’s available on Claude",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. Joint statement from Anthropic and OpenAI on recent advances in cryptography Published Dec 5, 2026 Category Announcements Topics Cybersecurity Partnerships National security Safety evaluations Safeguards See more... Related articles Models Jun 30, 2026 Redeploying Fable 5 View ",
           "event_at": null,
           "supporting": []
         },
@@ -2970,99 +2919,14 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. 01 Loss and ECI trends over time Measuring model capabilities for pacing the frontier 01 Loss and ECI trends over time 02 Advantages of loss as a pacing measure 03 Disadvantages of loss as a pacing measure 04 Our proposal Published Dec 4, 2026 Topics Scaling laws Bench",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "b6f5b4ce5edccfb2b033",
-          "source_id": "primary-google",
-          "source_name": "Google",
-          "group": "google",
-          "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-          "title": "Try Pillowfort, an experimental game creation tool built with game creators",
-          "published_at": "2026-12-03T18:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
-          "excerpt": "Google Labs introduces Pillowfort, an experimental canvas for building and remixing playable 2D and 3D games. Get the details and try it now. Breadcrumb Home Innovation & AI Models & research Google Labs Try Pillowfort, an experimental game creation tool built with game creators Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Pillowfort is an experimental canvas from Google Labs for building",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "75e5dd0c4a7c72c11966",
-          "source_id": "primary-google",
-          "source_name": "Google",
-          "group": "google",
-          "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "published_at": "2026-12-03T18:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
-          "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache. Breadcrumb Home Innovation & AI Technology Developer tools Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "18835ddb21edf0880b94",
-          "source_id": "primary-baseten",
-          "source_name": "Baseten",
-          "group": "baseten",
-          "trust": "official",
-          "url": "https://www.baseten.co/blog/announcing-our-series-g/",
-          "title": "Announcing our Series G",
-          "published_at": "2026-12-03T16:01:55Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
-          "excerpt": "$3B to help companies build durable intelligence $3B to help companies build durable intelligence Today we're thrilled to announce our $3B Series G, bringing Baseten to a $30B valuation. This round was led by Sands Capital and Altimeter Capital. Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partner",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "1df8c4ddfaf2f3734955",
-          "source_id": "primary-openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/perplexity-and-intelligence/",
-          "title": "Perplexity and Intelligence",
-          "published_at": "2026-12-03T12:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
-          "excerpt": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities. November 22, 2026 Research Safety and Alignment Perplexity and Intelligence By Jakub Pachocki, Chief Scientist at OpenAI Share From afar, it might seem like modern AI is built similarly to how software has been built in previous decades: with a diverse se",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "479aad624a0c93775df3",
-          "source_id": "hf-qwen",
-          "source_name": "Qwen 官方模型仓库",
-          "group": "qwen",
-          "trust": "official",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "title": "Qwen/Qwen4-35B-A3B 官方模型仓库新建记录",
-          "published_at": "2026-12-03T02:45:46Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "repository_created",
-          "collected_at": "2026-12-05T12:31:30.774030Z",
-          "excerpt": "--- library_name: transformers license: apache-2.0 pipeline_tag: image-text-to-text --- # Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. > [!Tip] > For users seeking managed, scalable inferenc",
           "event_at": null,
           "supporting": []
         }
       ],
-      "discovered": 10,
-      "verified": 10
+      "discovered": 6,
+      "verified": 6
     },
     "openai-community": {
       "etag": "",
@@ -3091,7 +2955,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. 01 Loss and ECI trends over time Measuring model capabilities for pacing the frontier 01 Loss and ECI trends over time 02 Advantages of loss as a pacing measure 03 Disadvantages of loss as a pacing measure 04 Our proposal Published Dec 4, 2026 Topics Scaling laws Bench",
           "event_at": null,
           "supporting": []
@@ -3110,11 +2974,79 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"aaa45b0d0c72a419e751b114573b50ce\"",
-      "modified": "Sat, 05 Dec 2026 20:05:48 GMT",
+      "etag": "\"79a94ce0ffa5b29572fef17b165f3c8d\"",
+      "modified": "Sun, 06 Dec 2026 11:45:47 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "27c39af346a168e8d1de",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+          "title": "Pangram's own CEO says people trust the AI detector more than they should",
+          "published_at": "2026-12-06T11:44:43Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "5f9917b93a1b7d536ec6",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+          "title": "AI models may be building Plato's vision of one shared factual world",
+          "published_at": "2026-12-06T11:10:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "f087e7a1b3883ec74784",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+          "published_at": "2026-12-06T09:57:43Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first ",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d054344946dc9b0b6aea",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+          "published_at": "2026-12-06T09:47:05Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
+          "excerpt": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trai",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "3092cde4127a435668b6",
           "source_id": "decoder",
@@ -3127,7 +3059,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models",
           "event_at": null,
           "supporting": []
@@ -3144,7 +3076,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first",
           "event_at": null,
           "supporting": []
@@ -3161,7 +3093,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -3178,7 +3110,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response. The article Doordash confirms hackers used AI tools to breach customer data",
           "event_at": null,
           "supporting": []
@@ -3195,7 +3127,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for AI. The article YouTube cuts \"fully AI\" songs from music subscription payouts and",
           "event_at": null,
           "supporting": []
@@ -3212,76 +3144,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
+          "collected_at": "2026-12-06T12:31:46.345726Z",
           "excerpt": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "99834c28bdbd841bddf8",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-          "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-          "published_at": "2026-12-05T13:10:04Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "d264352b1299ff45ffa5",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-          "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-          "published_at": "2026-12-05T10:50:03Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported ",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "2e7a1bd958e3fc7b3451",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-          "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-          "published_at": "2026-12-05T10:29:04Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network w",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "141aa6c387e92dc7e145",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-          "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-          "published_at": "2026-12-05T10:12:38Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety re",
           "event_at": null,
           "supporting": []
         }
@@ -3294,25 +3158,7 @@
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [
-        {
-          "id": "ec7310aae10d9a16fd44",
-          "source_id": "cloudflare-ai",
-          "source_name": "Cloudflare",
-          "group": "cloudflare",
-          "trust": "official",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/",
-          "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-          "published_at": "2026-12-03T12:13:29Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-06T00:31:29.331451Z",
-          "excerpt": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 20,
       "verified": 20
     },
@@ -4022,6 +3868,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-06-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -10459,6 +10310,21 @@
       "entities": [],
       "versions": [],
       "event_type": "announcement"
+    },
+    {
+      "id": "3092cde4127a435668b6",
+      "issue": "2026-12-06-pm",
+      "cutoff": "2026-12-06T12:30:00Z",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "urls": [
+        "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+      ],
+      "entities": [
+        "anthropic",
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "release"
     }
   ]
 }
