@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-08-am",
+  "revision": 1,
+  "created_at": "2026-12-08T00:31:32.927007Z",
+  "cutoff": "2026-12-08T00:30:00Z",
+  "window_start": "2026-12-06T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "1db277e961ee58c48959",
+      "title": "英伟达在NeurIPS大会上向研究人员提供开放模型",
+      "summary": "在机器学习会议NeurIPS上，英伟达向研究人员提供了一系列开放模型，旨在赋能研究人员自主掌控并进行调整，从而解决各自领域的长期难题。该会议在悉尼举行，并设有亚特兰大等卫星活动。",
+      "impact": "英伟达通过提供开放模型支持研究人员攻克领域难题。",
+      "category": "模型",
+      "score": 81.49,
+      "sources": [
+        {
+          "id": "1db277e961ee58c48959",
+          "source_id": "nvidia",
+          "source_name": "NVIDIA",
+          "group": "nvidia",
+          "trust": "official",
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "published_at": "2026-12-07T22:09:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "NVIDIA 在 NeurIPS 大会上发布面向研究人员的开源模型，推动各领域技术创新。",
+      "backfill": false
+    },
+    {
+      "id": "d8e657b2dcb0d0d273a3",
+      "title": "Transformers v5.27.0发布并新增Cohere ASR v2模型",
+      "summary": "Transformers发布了v5.27.0版本，主要新增了语音识别模型Cohere ASR v2。该模型提供2.15B参数和0.45B参数的nano版本，支持14种语言转录，并引入了多项架构改进及内核修复。",
+      "impact": "Transformers更新丰富了模型库并修复了多项内核问题。",
+      "category": "模型",
+      "score": 73.48,
+      "sources": [
+        {
+          "id": "d8e657b2dcb0d0d273a3",
+          "source_id": "transformers",
+          "source_name": "Transformers Releases",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+          "title": "Transformers Releases: Release v5.27.0",
+          "published_at": "2026-12-07T17:05:26Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "huggingface"
+      ],
+      "versions": [
+        "v5.27.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Transformers v5.27.0 正式发布，包含 Cohere ASR v2 语音识别模型及多项架构更新。",
+      "backfill": false
+    },
+    {
+      "id": "bc74c95d74d2bc90312d",
+      "title": "LangGraph CLI发布0.5.0版本",
+      "summary": "LangGraph发布了langgraph-cli==0.5.0版本，包含了一系列依赖项更新与修复，移除了过时的Python 3.10兼容路径并正式放弃对Python 3.10的支持。",
+      "impact": "LangGraph CLI 0.5.0版本调整了依赖并终止对Python 3.10的支持。",
+      "category": "开发",
+      "score": 70.01,
+      "sources": [
+        {
+          "id": "bc74c95d74d2bc90312d",
+          "source_id": "langgraph",
+          "source_name": "LangGraph Releases",
+          "group": "langchain",
+          "trust": "official",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+          "title": "LangGraph Releases: langgraph-cli==0.5.0",
+          "published_at": "2026-12-07T14:57:46Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "langchain"
+      ],
+      "versions": [
+        "0.5.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "LangGraph CLI 0.5.0 版本发布，更新了部分依赖并调整了 Python 版本支持。",
+      "backfill": false
+    },
+    {
+      "id": "c0c67f66913a85490e78",
+      "title": "美国情报机构考虑对可能破解加密的AI研究实施新限制",
+      "summary": "在Anthropic、OpenAI和谷歌报告数学方法取得超预期进展后，美国国家安全局（NSA）正考虑对AI辅助密码学研究实施限制。OpenAI和Anthropic联合声明称目前尚无直接威胁，但美国政府已要求实验室暂停相关工作。",
+      "impact": "美国情报机构因加密研究进展考虑施加限制并要求实验室暂停工作。",
+      "category": "安全",
+      "score": 60.85,
+      "sources": [
+        {
+          "id": "c0c67f66913a85490e78",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+          "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+          "published_at": "2026-12-07T09:37:20Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "报道中提及的数学方法进展目前尚未对量子抗性标准造成影响。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "美国国家安全局（NSA）考虑对可能破解加密的AI辅助密码学研究实施限制，OpenAI、Anthropic等大模型厂商卷入，具有重大安全政策和行业影响。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
