@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-08-pm",
+  "revision": 1,
+  "created_at": "2026-12-08T12:31:26.722727Z",
+  "cutoff": "2026-12-08T12:30:00Z",
+  "window_start": "2026-12-06T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "63cc90e121952431e31d",
+      "title": "vLLM发布v0.35.0版本，增强多模型支持与算力优化",
+      "summary": "vLLM v0.35.0版本正式发布，引入对Kimi K3.1 Pro、Tencent HY4、Thinking Machines Inkling 2等多种新模型的支持。该版本全面升级至Python 3.14、CUDA 13.2.1及ROCm 10.1环境，并优化了NVIDIA平台的解码与预填充性能，其中GLM-5.3-Flash在GB300芯片上的端到端吞吐量提升了27.0%。",
+      "impact": "显著提升了对前沿多模态及推理模型的兼容性，通过软硬件深度适配优化了大模型在主流加速卡上的推理效率。",
+      "category": "模型",
+      "score": 76.3,
+      "sources": [
+        {
+          "id": "63cc90e121952431e31d",
+          "source_id": "vllm",
+          "source_name": "vLLM Releases",
+          "group": "vllm",
+          "trust": "official",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+          "title": "vLLM Releases: v0.35.0",
+          "published_at": "2026-12-08T11:07:57Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 无。",
+      "entities": [
+        "vllm"
+      ],
+      "versions": [
+        "v0.35.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "vLLM发布v0.35.0，大幅扩展模型适配范围，新增对Kimi K3.1 Pro、腾讯HY4及DeepSeek-V4.1等重要模型支持，显著提升推理效率。",
+      "backfill": false
+    },
+    {
+      "id": "a394222af432e9a5baec",
+      "title": "研究显示AI编程助手可提升社科研究启动率",
+      "summary": "一项针对400名社会科学研究者的随机对照试验显示，使用Claude Code辅助的研究组在六个月内启动的实证研究项目数量比对照组增加了14%。论文指出，尽管AI工具提升了研究启动效率，但目前尚未观察到论文提交或发表数量的显著增加，表明AI在科研中的转化潜力仍需结合工作流变革。",
+      "impact": "表明AI编程工具在提升科研工作活跃度方面有效，但若要转化为学术产出，科研范式可能需要配套转型。",
+      "category": "评测",
+      "score": 65.62,
+      "sources": [
+        {
+          "id": "a394222af432e9a5baec",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "title": "Can coding agents accelerate social science?",
+          "published_at": "2026-12-07T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "首个关于Claude Code编程代理对科学产出影响的随机对照试验，对理解Agent在专业工作流中的价值有重要实证意义。",
+      "backfill": true
+    },
+    {
+      "id": "7c77d1e6424f6ad894e6",
+      "title": "Google Labs更新Pomelli，支持多形式营销视频生成",
+      "summary": "Google Labs宣布实验性AI营销工具Pomelli新增三项视频生成功能。用户现可利用照片和手机剪辑片段，自动合成包含音乐、品牌配色及字体的垂直多场景宣传视频或高光剪辑。该工具旨在降低中小企业制作营销内容的门槛，通过自动化处理提升内容创作效率。",
+      "impact": "降低了商业营销内容的制作难度，为品牌推广提供了自动化与智能化的视频创作方案。",
+      "category": "产品",
+      "score": 68.05,
+      "sources": [
+        {
+          "id": "7c77d1e6424f6ad894e6",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+          "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+          "published_at": "2026-12-07T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google Labs推出的Pomelli新功能降低了营销视频制作门槛，直接赋能中小企业，具备极强的用户实用性。",
+      "backfill": false
+    },
+    {
+      "id": "f3ce020785b14be694de",
+      "title": "OpenAI与行业巨头联手推动AI代理互联标准",
+      "summary": "Nvidia、Microsoft、OpenAI及Notion共同启动一项新倡议，旨在建立“互操作上下文”标准。该计划通过统一不同平台间的技能、插件和指令格式，致力于打破AI代理间的隔阂，实现跨平台的协同能力，提升AI代理在复杂任务中的交互效率。",
+      "impact": "若标准落地，有望打破当前AI生态的孤岛效应，促进不同厂商AI智能体间的互联互通。",
+      "category": "开发",
+      "score": 57.15,
+      "sources": [
+        {
+          "id": "f3ce020785b14be694de",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "published_at": "2026-12-07T18:26:12Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "microsoft",
+        "nvidia",
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI、Nvidia、Microsoft与Notion宣布合作建立AI Agent互操作标准，旨在跨平台共享技能与插件，对行业生态具有重大意义。",
+      "backfill": false
+    },
+    {
+      "id": "c600d248489b5dcecec3",
+      "title": "Tidal计划清理平台内大量无人收听的AI歌曲",
+      "summary": "据媒体报道，流媒体平台Tidal正采取措施处理平台内海量的低质量AI音乐内容。目前每天约有85,000首AI歌曲上传至平台，且其中96%的歌曲从未获得过任何播放记录。为此，Tidal计划清理约2900万首无人收听的AI音频，以净化平台内容环境。",
+      "impact": "反映了流媒体平台应对AI生成内容滥用问题的紧迫性，旨在优化用户体验并缓解版权与存储负担。",
+      "category": "产品",
+      "score": 51.78,
+      "sources": [
+        {
+          "id": "c600d248489b5dcecec3",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+          "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+          "published_at": "2026-12-07T14:27:44Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Tidal宣布清理数千万AI生成音乐，反映了流媒体平台应对海量低质量生成内容及其版权/商业模式的重大转向。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
