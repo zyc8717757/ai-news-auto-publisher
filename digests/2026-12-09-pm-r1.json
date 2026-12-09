@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-09-pm",
+  "revision": 1,
+  "created_at": "2026-12-09T12:31:35.030593Z",
+  "cutoff": "2026-12-09T12:30:00Z",
+  "window_start": "2026-12-07T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "8c4624a1aa86de91ed2f",
+      "title": "谷歌发布 Nano Banana 3 图像模型，带来精准创意编辑控制",
+      "summary": "谷歌推出了全新的 Nano Banana 3 图像模型，该模型支持精准的图像编辑，具备透明背景和多轮编辑一致性等功能。据谷歌介绍，该模型能让用户挑选图像中的任意对象进行编辑，同时保持其余场景不变，在多轮对话编辑中表现更为稳定。",
+      "impact": "为图像创作者提供更精准的多轮编辑和局部修改能力，增强图像生成与处理的实用性。",
+      "category": "模型",
+      "score": 72.33,
+      "sources": [
+        {
+          "id": "27ce1697ffd873f2adb6",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "published_at": "2026-12-08T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "bc6025967d0f52e622b2",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "published_at": "2026-12-08T14:20:38Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "8fefdde18e271abd6480",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "published_at": "2026-12-08T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 实际编辑效果与复杂场景下的长对话表现仍有待广泛用户验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google发布了全新图片生成与编辑模型Nano Banana 3，带来精确编辑和透明背景支持。",
+      "backfill": false
+    },
+    {
+      "id": "621fb7e7fc19b6089b37",
+      "title": "Anthropic 发布 AI 代理落地指南，建议企业优先评估简单代码",
+      "summary": "Anthropic 基于与客户合作的经验发布了一份将 AI 代理投入生产的实用指南。指南指出，构建原型仅需几天时间，但大部分工作涉及系统访问权限、安全审查和审批流程。该公司建议企业在构建 AI 代理之前，首先检查简单的代码是否能够胜任工作。",
+      "impact": "帮助企业开发团队更理性地评估 AI 代理项目，减少不必要的复杂性投入。",
+      "category": "开发",
+      "score": 54.5,
+      "sources": [
+        {
+          "id": "621fb7e7fc19b6089b37",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+          "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+          "published_at": "2026-12-08T13:11:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "指南中建议的五阶段流程在不同规模企业中的实际落地效果可能存在差异。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic发布关于AI Agent落地生产的实用指南，建议企业在构建Agent前先检查简单代码是否足够。",
+      "backfill": false
+    },
+    {
+      "id": "0984068ac1884449b268",
+      "title": "Canva 推出全新 AI 代理 Cora，支持全平台设计生成",
+      "summary": "Canva 宣布升级其平台，推出名为 Cora 的全新 AI 代理。该代理对 Canva 的格式和工具具备更深层的理解，能够利用其创意套件高效生成演示文稿、文档、表格、网站、社交媒体帖子以及视频等多种内容。",
+      "impact": "提升 Canva 平台在多格式设计创作上的自动化与智能化效率。",
+      "category": "产品",
+      "score": 57.05,
+      "sources": [
+        {
+          "id": "0984068ac1884449b268",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "published_at": "2026-12-08T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 代理 Cora 在复杂跨格式创作中的准确率与用户体验尚需进一步观察。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Canva发布覆盖全平台的Cora AI Agent，属于重要实用AI产品发布。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
