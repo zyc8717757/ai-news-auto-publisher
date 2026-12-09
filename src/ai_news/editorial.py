@@ -812,7 +812,7 @@ ordered_ids最多15个，不需凑满。merges用keep_id和other_ids表示同一
             summarizer = Enhancer(self.settings, self.store, client=client, budget=self.budget)
             summarizer.used_model = self.used_model
             try:
-                response = summarizer.enhance(chosen[offset : offset + 5], allow_partial=True, max_repairs=0)
+                response = summarizer.enhance(chosen[offset : offset + 5], allow_partial=True, max_repairs=1)
             except AIUnavailable as exc:
                 if str(exc) != "ai_output_invalid":
                     raise
@@ -837,7 +837,7 @@ ordered_ids最多15个，不需凑满。merges用keep_id和other_ids表示同一
                 summarizer = Enhancer(self.settings, self.store, client=client, budget=self.budget)
                 summarizer.used_model = self.used_model
                 try:
-                    repaired = summarizer.enhance([event], max_repairs=1)
+                    repaired = summarizer.enhance([event], max_repairs=1, conservative=True)
                     summaries.extend(repaired.stories)
                 finally:
                     self.used_model = summarizer.used_model

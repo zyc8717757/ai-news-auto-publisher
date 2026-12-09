@@ -40,12 +40,14 @@ function recoverableProductionFailure(state, issue, now) {
     && AI_RUN_LIMIT - used >= AUTO_RECOVERY_MIN_REQUESTS;
 }
 
-async function latestDigestIsRules(read, issue, key) {
+async function latestDigestCanRecover(read, issue, key) {
   const match = /^(\d{4}-\d{2}-\d{2}-(?:am|pm))-r([1-9]\d*)$/.exec(key || "");
   if (!match || match[1] !== issue) return false;
   const digest = await read(`news-data/digests/${encodeURIComponent(key)}.json`, true);
   return digest?.issue === issue && digest.revision === Number(match[2])
-    && digest.mode === "rules" && Array.isArray(digest.stories) && digest.stories.length > 0;
+    && digest.mode === "rules" && Array.isArray(digest.stories)
+    && (digest.stories.length > 0
+      || (Array.isArray(digest.warnings) && digest.warnings.includes("ai_unavailable")));
 }
 
 async function dispatch(env, request, inputs) {
@@ -99,7 +101,7 @@ export async function check(env, now = new Date(), request = (url, options) => g
   const completed = current?.deployment === "ready" && ["sent", "disabled"].includes(current.email);
   if (completed) {
     if (!recoverableProductionFailure(state, issue, now)
-        || !(await latestDigestIsRules(read, issue, latestKey))) return "completed";
+        || !(await latestDigestCanRecover(read, issue, latestKey))) return "completed";
   }
   if (["sending", "unknown"].includes(current?.email)) return "mail_needs_review";
   if (!completed && (current?.email_attempts || 0) >= 3) return "mail_attempt_limit";

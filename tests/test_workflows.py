@@ -216,6 +216,13 @@ def test_scheduled_recovery_resolves_the_same_issue_as_cli(settings, now):
     assert recovery_issue_for_run("", "17 * * * *", settings, now) == "2026-10-10-am"
 
 
+def test_automatic_recovery_accepts_empty_digest_after_provider_outage(digest, now):
+    store, rules = rules_store(digest, now)
+    empty = rules.model_copy(update={"revision": 2, "stories": [], "warnings": ["ai_unavailable"]})
+    store.save_digest(empty)
+    assert automatic_recovery_base_key("run", rules.issue, store, now, 20) == empty.key
+
+
 def test_cli_ai_unavailable_fallback_only_keeps_exact_nonempty_rules(digest, now, settings, monkeypatch):
     store, rules = rules_store(digest, now)
     result = {}

@@ -46,11 +46,15 @@ def recovery_issue_for_run(issue: str, schedule: str, settings, now: datetime) -
 
 
 def automatic_recovery_base_key(mode: str, issue: str, store: Store, now: datetime, ai_run_limit: int):
-    """Select only a delayed retry of the same nonempty rules digest after a transient provider failure."""
+    """Select a degraded revision for delayed retry after a transient provider failure."""
     if mode != "run" or not issue:
         return None
     digest = store.latest(issue)
-    if digest is None or digest.mode != "rules" or not digest.stories:
+    if (
+        digest is None
+        or digest.mode != "rules"
+        or (not digest.stories and "ai_unavailable" not in digest.warnings)
+    ):
         return None
 
     attempts = store.state.ai_issue_attempts.get(issue, 0)
@@ -135,17 +139,22 @@ def main():
                 and os.environ.get("PUBLISHER_PAUSED", "").lower() != "true"
                 and os.environ.get("AI_FREE_TIER_CONFIRMED", "").lower() == "true"
             ):
+                store = Store(Path(".runtime/data"))
                 recovery_key = automatic_recovery_base_key(
                     mode,
                     recovery_issue,
-                    Store(Path(".runtime/data")),
+                    store,
                     decision_time,
                     settings.ai_run_limit,
                 )
 
         if recovery_key:
-            command = build_command("enhance-issue", recovery_issue, "", recovery_key)
-            command.append("--fallback-to-existing-rules")
+            if store.latest(recovery_issue).stories:
+                command = build_command("enhance-issue", recovery_issue, "", recovery_key)
+                command.append("--fallback-to-existing-rules")
+            else:
+                command = build_command("run", recovery_issue, "", "")
+                command.append("--recover-empty-rules")
             subprocess.run(command, check=True)
         else:
             command = build_command(

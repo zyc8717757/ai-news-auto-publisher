@@ -375,13 +375,21 @@ def generate(
     collector=None,
     enhancer=None,
     validate_only: bool = False,
+    recover_empty_rules: bool = False,
 ) -> tuple[Digest, bool]:
     now = now or datetime.now(UTC)
     cutoff = cutoff_for(issue, settings.morning_time, settings.evening_time)
     if cutoff > now:
         raise ValueError("Cannot generate an unfinished future period")
     existing = store.latest(issue)
-    if existing and not regenerate and not validate_only:
+    if recover_empty_rules and (
+        existing is None
+        or existing.mode != "rules"
+        or existing.stories
+        or "ai_unavailable" not in existing.warnings
+    ):
+        raise ValueError("An empty degraded rules digest is required")
+    if existing and not regenerate and not validate_only and not recover_empty_rules:
         return existing, False
     if settings.paused:
         raise ValueError("publisher_paused")
@@ -389,11 +397,13 @@ def generate(
     # authoritative for already-published events; a coverage watermark is not rejection.
     start = cutoff - timedelta(hours=48)
     backfill = bool(store.state.last_covered_at and cutoff < store.state.last_covered_at)
-    cache = {} if regenerate or backfill or validate_only else store.state.source_cache
+    cache = {} if regenerate or backfill or validate_only or recover_empty_rules else store.state.source_cache
     items, caches = asyncio.run(
         (collector or Collector(settings, cutoff=cutoff)).collect(sources, cache, now)
     )
     if not caches or all(cache.status == "error" for cache in caches.values()):
+        if recover_empty_rules:
+            return existing, False
         raise RuntimeError("all_sources_unavailable")
     public = published_digests(store)
     known_issues = {d.issue for d in store.digests()}
@@ -468,6 +478,8 @@ def generate(
                 events = editor.selected_events
                 frozen_selection = True
                 warnings.append("ai_coverage_incomplete")
+    if recover_empty_rules and mode != "ai":
+        return existing, False
     if mode == "rules":
         observers = 0
         for event in events:

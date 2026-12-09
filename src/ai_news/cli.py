@@ -66,6 +66,7 @@ def parser() -> argparse.ArgumentParser:
     gen.add_argument("--issue")
     gen.add_argument("--schedule", help="Cron matching one of the configured Beijing report times")
     gen.add_argument("--regenerate", action="store_true")
+    gen.add_argument("--recover-empty-rules", action="store_true", help=argparse.SUPPRESS)
     gen.add_argument("--validate-only", action="store_true", help=argparse.SUPPRESS)
     gen.add_argument("--result", type=Path, default=Path(".runtime/result.json"))
     site = sub.add_parser("build-site")
@@ -224,7 +225,13 @@ def execute(args) -> int:
                 print('{"status":"already_completed"}')
                 return 0
         digest, created = generate(
-            settings, sources, store, issue, args.regenerate, validate_only=args.validate_only
+            settings,
+            sources,
+            store,
+            issue,
+            args.regenerate,
+            validate_only=args.validate_only,
+            recover_empty_rules=args.recover_empty_rules,
         )
         result = {
             "status": "validated" if args.validate_only else "ready",

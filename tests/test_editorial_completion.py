@@ -120,13 +120,17 @@ def test_complete_editorial_flow_repairs_only_failed_events(
             data = json.JSONDecoder().raw_decode(prompt.split("\n输入数据：\n")[1])[0]
             keys = [x["event_id"] for x in data]
             summary_batches.append(keys)
+            has_numeric_feedback = all(
+                hint in prompt
+                for hint in ("ai_numeric_claim_unsupported", '"field": "summary"', "省略可选的日期")
+            )
             result = {
                 "stories": [
                     {
                         "event_id": key,
                         "title": "公司更新产品",
                         "summary": "公司宣布更新产品，实际效果仍需独立验证。"
-                        + ("性能提升999倍。" if key == "b" and len(keys) > 1 else ""),
+                        + ("性能提升999倍。" if key == "b" and not has_numeric_feedback else ""),
                         "impact": "可能为开发者提供更多选择。",
                         "category": "产品",
                         "value_score": 90,
@@ -213,6 +217,59 @@ def test_failed_completion_preserves_all_selected_sources_in_frozen_digest(
     audit_site(output)
     public = json.loads((output / "data" / f"{digest.key}.json").read_text("utf-8"))
     assert {s["id"] for s in public["stories"]} == {e.id for e in selected}
+
+
+@pytest.mark.parametrize("provider_available", [False, True])
+def test_retry_empty_degradation_only_replaces_it_after_ai_success(
+    settings, official, source_item, now, tmp_path, monkeypatch, provider_available
+):
+    settings.ai_enabled = True
+    issue = "2026-10-10-am"
+    store = Store(tmp_path)
+    event = NewsEvent(id="recovered", evidence=[source_item], rule_score=40)
+    monkeypatch.setattr("ai_news.pipeline.select_events", lambda *a, **kw: [event])
+
+    class Collector:
+        async def collect(self, sources, cache, now):
+            assert not cache
+            return [source_item], {official.id: SourceCache()}
+
+    def unavailable(self, *args):
+        raise AIUnavailable("ai_provider_http_503")
+
+    monkeypatch.setattr(EditorialEnhancer, "edit", unavailable)
+    original, _ = generate(settings, [official], store, issue, now=now, collector=Collector())
+    assert original.mode == "rules" and not original.stories
+    store.state.issues[original.key].email = "sent"
+    store.state.issues[original.key].deployment = "ready"
+    store.save_state()
+
+    if provider_available:
+        from ai_news.models import AIResponse, AIStory
+
+        def recovered(self, *args):
+            story = AIStory(
+                event_id=event.id,
+                title="产品更新",
+                summary="公司宣布更新产品，实际效果仍需验证。",
+                impact="可能提供更多产品选择。",
+                category="产品",
+                value_score=90,
+                evidence_ids=[source_item.id],
+            )
+            return AIResponse(stories=[story]), {}, [event]
+
+        monkeypatch.setattr(EditorialEnhancer, "edit", recovered)
+    result, created = generate(
+        settings, [official], store, issue, now=now, collector=Collector(), recover_empty_rules=True
+    )
+    assert created is provider_available
+    assert store.state.issues[original.key].email == "sent"
+    if provider_available:
+        assert result.mode == "ai" and result.revision == 2
+        assert [story.id for story in result.stories] == [event.id]
+    else:
+        assert result == original and store.digests() == [original]
 
 
 @pytest.mark.parametrize("limit,mode,ids", [(15, "rules", {"a", "b"}), (1, "ai", {"a"})])

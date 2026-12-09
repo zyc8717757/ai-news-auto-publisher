@@ -132,7 +132,7 @@ function recoveryState(now, { email = "sent", emailAttempts = 1, used = 18 } = {
   };
 }
 
-async function watchdogResult(state, digestMode, now) {
+async function watchdogResult(state, digestMode, now, digestFields = {}) {
   const dispatches = [], writes = [];
   const env = {
     ENABLED: "true",
@@ -151,7 +151,7 @@ async function watchdogResult(state, digestMode, now) {
     if (url.includes("settings.yaml")) return new Response("morning_time: '08:30'\nevening_time: '20:30'\n");
     if (url.includes("news-data/state.json")) return Response.json(state);
     if (url.includes("news-data/digests/2026-10-11-am-r1.json")) {
-      return Response.json({ issue: "2026-10-11-am", revision: 1, mode: digestMode, stories: [{}] });
+      return Response.json({ issue: "2026-10-11-am", revision: 1, mode: digestMode, stories: [{}], ...digestFields });
     }
     throw new Error("unexpected_public_read");
   };
@@ -193,6 +193,20 @@ test("validation-only audit does not hide a delayed production provider failure"
   const result = await watchdogResult(state, "rules", now);
   assert.equal(result.status, "dispatched");
   assert.deepEqual(result.dispatches, [{ mode: "run", issue: "2026-10-11-am" }]);
+});
+
+test("empty rules editions recover only if AI was unavailable", async () => {
+  const now = new Date("2026-10-11T05:00:00Z");
+  const state = recoveryState(now);
+  const empty = { stories: [], warnings: ["no_new_items"] };
+  const ordinary = await watchdogResult(state, "rules", now, empty);
+  assert.equal(ordinary.status, "completed");
+  assert.deepEqual(ordinary.dispatches, []);
+  const degraded = await watchdogResult(state, "rules", now, {
+    ...empty, warnings: [...empty.warnings, "ai_unavailable"],
+  });
+  assert.equal(degraded.status, "dispatched");
+  assert.deepEqual(degraded.dispatches, [{ mode: "run", issue: "2026-10-11-am" }]);
 });
 
 test("legacy budget uses the surviving global attempt count conservatively", async () => {

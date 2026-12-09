@@ -40,6 +40,11 @@ time_basis=repository_created仅表示平台仓库创建记录，不等于正式
 PROMPT += "\n只输出JSON，不要Markdown代码围栏。JSON结构：\n" + json.dumps(
     AIResponse.model_json_schema(), ensure_ascii=False
 )
+CONSERVATIVE_SUMMARY = (
+    "\n从原始证据重新起草，优先写可核验的定性事实，省略可选的日期、统计、金额和性能数字。"
+    "保留识别事件所必需的产品名与版本，按原文准确书写。"
+    "没有证据支持的方向、大小、比较和因果关系也一并删除。"
+)
 
 
 class AIUnavailable(RuntimeError):
@@ -503,6 +508,7 @@ class Enhancer:
         max_repairs: int = 2,
         max_provider_retries: int = 1,
         allow_model_fallback: bool = True,
+        conservative: bool = False,
     ) -> AIResponse:
         if not self.settings.ai_enabled or os.environ.get("AI_FREE_TIER_CONFIRMED") != "true":
             raise AIUnavailable("ai_disabled_or_free_tier_unconfirmed")
@@ -558,6 +564,12 @@ class Enhancer:
                 request_schema = batch_output_schema(base_output_schema, request_events)
                 event_ids = [event.id for event in request_events]
                 prompt = PROMPT
+                numeric_failure = failures and any(
+                    reason.startswith(("ai_numeric_", "ai_currency_", "ai_money_"))
+                    for reason in failures.values()
+                )
+                if conservative or numeric_failure:
+                    prompt += CONSERVATIVE_SUMMARY
                 prompt += f"\n本次必须且只能输出{len(event_ids)}条story，event_id只能来自："
                 prompt += json.dumps(event_ids, ensure_ascii=False)
                 if failures:
