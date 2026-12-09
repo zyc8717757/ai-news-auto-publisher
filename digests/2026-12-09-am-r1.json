@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-09-am",
+  "revision": 1,
+  "created_at": "2026-12-09T00:31:42.738226Z",
+  "cutoff": "2026-12-09T00:30:00Z",
+  "window_start": "2026-12-07T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "8930167b62139fb93b1e",
+      "title": "Google推出Nano Banana 3图像模型",
+      "summary": "Google宣布推出全新的Nano Banana 3图像模型，并更新了Google Search与Gemini应用中的图像生成体验。用户现在可以借助该模型在Google Search中直接创建和编辑图像，支持精确的分步编辑和透明背景，并能够构建自定义风格来满足个性化创作需求。",
+      "impact": "丰富了AI图像生成与编辑功能，提升了用户的创作灵活性。",
+      "category": "模型",
+      "score": 83.36,
+      "sources": [
+        {
+          "id": "8930167b62139fb93b1e",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "published_at": "2026-12-08T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "2d309876da951494a3ac",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "published_at": "2026-12-08T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google官方发布全新图像模型Nano Banana 3，支持分层编辑与透明背景，影响实际用户",
+      "backfill": false
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "title": "Millennium扩大OpenAI模型与技术服务访问权限",
+      "summary": "投资公司Millennium在一项多年期协议下，进一步扩大了对ChatGPT和Codex的使用权限。根据合作内容，OpenAI的工程师团队将继续与该投资公司的各个团队紧密合作，推进相关技术应用。",
+      "impact": "深化了机构客户与OpenAI的合作，推动AI在投资领域的应用。",
+      "category": "商业",
+      "score": 77.73,
+      "sources": [
+        {
+          "id": "9d9823e93f22dcd61429",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "published_at": "2026-12-08T05:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Millennium与OpenAI达成多年期协议，扩展ChatGPT与Codex访问权限",
+      "backfill": false
+    },
+    {
+      "id": "f4b28f3b4b82a0852124",
+      "title": "LiteLLM发布v1.113.0版本",
+      "summary": "LiteLLM发布了v1.113.0版本，包含682个PR，其中78个新增、230个修复、24个更改、20个改进以及2个移除。新版本针对Messages API、密钥管理与认证、守护栏等模块进行了调整，并修复了数据库启动崩溃及连接池丢失请求的问题，同时新增了输入输出令牌限制与LDAP群组同步功能。",
+      "impact": "提升了代理服务器的稳定性、安全性和管理功能。",
+      "category": "开发",
+      "score": 74.61,
+      "sources": [
+        {
+          "id": "f4b28f3b4b82a0852124",
+          "source_id": "litellm",
+          "source_name": "LiteLLM Releases",
+          "group": "berriai",
+          "trust": "official",
+          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0",
+          "title": "LiteLLM Releases: v1.113.0",
+          "published_at": "2026-12-08T22:15:58Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "litellm"
+      ],
+      "versions": [
+        "v1.113.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "LiteLLM发布v1.113.0重要版本，包含多项鉴权、限流与API调整",
+      "backfill": false
+    },
+    {
+      "id": "4816f202c85eefc0393d",
+      "title": "SPECTER3发布用于科学搜索与专利检索的嵌入模型",
+      "summary": "相关官方渠道发布了SPECTER3，这是一款专注于科学搜索和专利检索的嵌入（Embeddings）模型，旨在为学术研究和专利检索提供更好的向量表示和支持。",
+      "impact": "优化了学术研究和专利检索的底层搜索与匹配能力。",
+      "category": "模型",
+      "score": 71.14,
+      "sources": [
+        {
+          "id": "4816f202c85eefc0393d",
+          "source_id": "huggingface",
+          "source_name": "Hugging Face",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "published_at": "2026-12-08T20:06:21Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Hugging Face发布用于科学搜索和专利检索的SPECTER3嵌入模型",
+      "backfill": false
+    },
+    {
+      "id": "ed1489c8631c87b39cf4",
+      "title": "OpenAI介绍使用Codex协同应对关键漏洞的方案",
+      "summary": "OpenAI介绍了如何利用Codex来协调漏洞响应、评估各个软件产品的风险，并在官方补丁发布之前对系统防御能力进行测试，从而扩展和提升针对关键漏洞的协同响应能力。",
+      "impact": "展示了AI在软件安全漏洞应对与风险评估中的应用。",
+      "category": "安全",
+      "score": 73.08,
+      "sources": [
+        {
+          "id": "ed1489c8631c87b39cf4",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "published_at": "2026-12-08T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI发布使用Codex协调漏洞响应和评估风险的官方安全实践说明",
+      "backfill": false
+    },
+    {
+      "id": "c876d96cc3a8eb732c3c",
+      "title": "Google Analytics推出Ask Advisor功能",
+      "summary": "Google Analytics推出了名为Ask Advisor的新功能，允许用户通过对话式的Gemini洞察来回顾业务表现并诊断成效，协助用户规划未来的业务。",
+      "impact": "帮助用户更直观地分析数据并优化决策。",
+      "category": "产品",
+      "score": 70.46,
+      "sources": [
+        {
+          "id": "c876d96cc3a8eb732c3c",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "published_at": "2026-12-08T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google Analytics推出基于Gemini的Ask Advisor功能，辅助用户诊断业务性能",
+      "backfill": false
+    },
+    {
+      "id": "f63e5d0156b150804154",
+      "title": "Perplexity推出Perplexity Computer",
+      "summary": "Perplexity推出Perplexity Computer，将智能体从云端扩展到用户本地机器，运行NVIDIA加速计算和NVIDIA Nemotron开源模型。该平台在NVIDIA内部帮助团队提升工作效率和准确性。",
+      "impact": "推动智能体技术在本地终端的落地应用。",
+      "category": "产品",
+      "score": 71.78,
+      "sources": [
+        {
+          "id": "f63e5d0156b150804154",
+          "source_id": "nvidia",
+          "source_name": "NVIDIA",
+          "group": "nvidia",
+          "trust": "official",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "published_at": "2026-12-08T16:12:03Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Perplexity推出扩展至本地机器的Perplexity Computer，并运行NVIDIA加速计算",
+      "backfill": false
+    },
+    {
+      "id": "d52ecee2b6c8055ac266",
+      "title": "Anthropic限制Claude用于加密漏洞研究",
+      "summary": "Anthropic更新了使用政策并引入安全防护栏，旨在阻止Claude用户利用AI研究攻破或寻找广泛使用的加密算法与密码学弱点的方法。",
+      "impact": "减少AI在网络安全敏感领域的潜在风险。",
+      "category": "安全",
+      "score": 68.85,
+      "sources": [
+        {
+          "id": "7538cc8cd7e3f0a06a4e",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "published_at": "2026-12-08T19:45:07Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "d52ecee2b6c8055ac266",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "published_at": "2026-12-08T21:31:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic因模型在密码学研究中的进展而更新使用政策，限制Claude进行密码破解研究",
+      "backfill": false
+    },
+    {
+      "id": "0f00f103776920d10175",
+      "title": "初创公司Concept融资1800万美元",
+      "summary": "初创公司Concept在融资中筹集了1800万美元，旨在教导AI智能体如何更好地成为人类的优秀同事，解决当前智能体缺乏对公司使命和角色理解的痛点。",
+      "impact": "为AI智能体的协作能力研发注入资金。",
+      "category": "商业",
+      "score": 55.73,
+      "sources": [
+        {
+          "id": "0f00f103776920d10175",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "published_at": "2026-12-08T20:32:13Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Concept获1800万美元融资以打造面向AI Agent的职场协作训练产品。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
