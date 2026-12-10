@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-10-am",
+  "revision": 1,
+  "created_at": "2026-12-10T00:31:34.651735Z",
+  "cutoff": "2026-12-10T00:30:00Z",
+  "window_start": "2026-12-08T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "title": "OpenAI与Moonshot合作推出ChatGPT暴力风险早期干预措施",
+      "summary": "OpenAI与Moonshot合作加强ChatGPT的安全防护，针对显示出对暴力有持续和关注兴趣的对话引入早期干预措施。新功能包括自动聊天内警告、结束对话以及暂停用户账户访问权限。该公司称，在测试中启用该保护措施的账户发送的表明存在对他人潜在危害风险的信息减少了百分之四十三。",
+      "impact": "有助于防范暴力相关危害，提升对话安全性。",
+      "category": "安全",
+      "score": 75.18,
+      "sources": [
+        {
+          "id": "9aaa3714ce73d7126d38",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "published_at": "2026-12-09T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "55fc62274a1356a0525e",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "published_at": "2026-12-09T23:19:04Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 效果基于公司内部测试数据。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI 与 Moonshot 合作推出早期干预措施，在 ChatGPT 中加强防暴力危害的安全防护与警告。",
+      "backfill": false
+    },
+    {
+      "id": "24af17d4f6e9c01a9376",
+      "title": "Google AI Ultra计划支持多种参与的编程智能体",
+      "summary": "Google推出Google AI Ultra计划，用户可以在参与的编程智能体中直接使用Gemini 4。支持的智能体和工具包括Amp Code、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode和Pi，为开发者在不同编程环境中提供了更多选择。",
+      "impact": "扩展了Gemini 4在编程智能体中的应用范围。",
+      "category": "产品",
+      "score": 73.16,
+      "sources": [
+        {
+          "id": "24af17d4f6e9c01a9376",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "published_at": "2026-12-09T22:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google 宣布用户可在符合条件的编程 Agent 中使用 Google AI Ultra 计划，涉及主流大厂产品生态互通。",
+      "backfill": false
+    },
+    {
+      "id": "8e6b1c07d0ac437b5810",
+      "title": "马自达与OpenAI合作探索汽车设计的Astra人工智能智能体",
+      "summary": "马自达与OpenAI展开合作，探索将AI智能体应用于汽车设计领域。双方利用模拟技术来测试碰撞组件、改善空气动力学，并为未来的相关研究提供参考和支持，以革新传统的汽车设计流程。",
+      "impact": "推动AI智能体在汽车工程和设计领域的深度应用。",
+      "category": "产品",
+      "score": 73.24,
+      "sources": [
+        {
+          "id": "8e6b1c07d0ac437b5810",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "published_at": "2026-12-09T16:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Mazda 与 OpenAI 合作探索利用 Astra 开展汽车设计仿真与空气动力学优化。",
+      "backfill": false
+    },
+    {
+      "id": "4016d3819469a581b07d",
+      "title": "谷歌面向工作场景在全球推出Gemini智能体",
+      "summary": "谷歌正面向全球推出Gemini智能体，这是一个专注于工作场景的AI智能体，能够在谷歌Workspace产品以及Slack等其他连接服务内部完成任务。此外，谷歌还宣布用户将能够为个人或团队使用创建专门的Minis人工智能智能体。",
+      "impact": "提升办公协作效率，丰富个性化AI智能体生态。",
+      "category": "产品",
+      "score": 61.31,
+      "sources": [
+        {
+          "id": "4016d3819469a581b07d",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "published_at": "2026-12-09T14:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "e4763cf45753e0467eec",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "published_at": "2026-12-09T17:50:19Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google 全球推出面向工作的 Gemini 代理，支持在 Workspace 和 Slack 中执行任务，并支持创建专属 Minis 代理。",
+      "backfill": false
+    },
+    {
+      "id": "335fe107707ad4006dfe",
+      "title": "谷歌发布Nano Banana 3图像模型支持多达六个图层导出",
+      "summary": "谷歌发布了名为Nano Banana 3的新图像模型，该模型可将完成的图像拆分多达六个图层并导出可编辑的SVG文件。它支持原生透明度和高达8K的分辨率，目前正全球上线并应用于各项谷歌服务以及Adobe Firefly等工具中，价格保持不变。",
+      "impact": "为图像编辑工具带来更强的图层处理和导出能力。",
+      "category": "模型",
+      "score": 63.71,
+      "sources": [
+        {
+          "id": "335fe107707ad4006dfe",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+          "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+          "published_at": "2026-12-08T19:18:26Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google发布Nano Banana 3图像模型，支持多层导出、透明度及8K分辨率，生态合作广泛。",
+      "backfill": true
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
