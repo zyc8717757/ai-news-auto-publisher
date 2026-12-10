@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-10-pm",
+  "revision": 1,
+  "created_at": "2026-12-10T12:31:54.052442Z",
+  "cutoff": "2026-12-10T12:30:00Z",
+  "window_start": "2026-12-08T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "1a2a92bbf660a1d8173d",
+      "title": "谷歌 Gemini Notebook 升级至 Gemini 4 模型",
+      "summary": "谷歌宣布为其 Gemini Notebook 升级最新的 Gemini 4 推理模型，旨在提供更快的回复速度、减少93%的幻觉现象，并引入了全新的源控制功能，帮助用户在处理多文件等复杂主题时获得更可靠且易读的答案。",
+      "impact": "提升了复杂文档处理的准确性并大幅降低幻觉。",
+      "category": "产品",
+      "score": 73.65,
+      "sources": [
+        {
+          "id": "1a2a92bbf660a1d8173d",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+          "title": "Raising the bar on quality in Gemini Notebook",
+          "published_at": "2026-12-09T23:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 声称的性能提升基于该公司公告。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google官方宣布Gemini Notebook升级采用Gemini 4推理模型，大幅降低幻觉并提升响应速度。",
+      "backfill": false
+    },
+    {
+      "id": "db9f3e34b6a28288fac2",
+      "title": "谷歌将在麻省理工学院部署首台商用量子计算机",
+      "summary": "麻省理工学院将在其全新的量子系统实验室中部署谷歌的首台本地商用量子计算机。根据谷歌 Quantum AI 与麻省理工学院达成的首个本地商用量子计算多年期协议，研究人员将获得这一全新科研仪器的专属本地访问权限。",
+      "impact": "推动量子计算在顶尖学术机构的本地化应用。",
+      "category": "商业",
+      "score": 72.03,
+      "sources": [
+        {
+          "id": "db9f3e34b6a28288fac2",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+          "title": "Bringing a Google quantum computer to MIT’s campus",
+          "published_at": "2026-12-09T11:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "MIT与Google Quantum AI达成多年协议，将在校内部署Google首台本地商业量子计算机。",
+      "backfill": true
+    },
+    {
+      "id": "2973dea73102431d0757",
+      "title": "Claude 推出全新探索页面助力团队共享成果",
+      "summary": "Anthropic 推出了全新的 Explore 探索页面，让团队成员能够查找同事分享的 Claude 成果并在此基础上创建自己的版本，无需从头开始。该功能目前在网页端和桌面端处于测试阶段，并包含面向公开创意的公共页面。",
+      "impact": "促进团队内部的AI协作与内容复用。",
+      "category": "产品",
+      "score": 67.12,
+      "sources": [
+        {
+          "id": "2973dea73102431d0757",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "title": "Find and build on artifacts your coworkers share",
+          "published_at": "2026-12-09T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-09",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 该功能在企业版中默认处于关闭状态。 来源仅提供日期，时区及准确发布时间未知。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Anthropic推出Claude新功能Explore页面的公测，方便团队成员查找和共享协作产出物。",
+      "backfill": true
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
