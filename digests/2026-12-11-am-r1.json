@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-11-am",
+  "revision": 1,
+  "created_at": "2026-12-11T00:31:24.894429Z",
+  "cutoff": "2026-12-11T00:30:00Z",
+  "window_start": "2026-12-09T00:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "6aa30f785d4a7dc83591",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "来源未提供可用摘要，请阅读原文。",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.69,
+      "sources": [
+        {
+          "id": "6aa30f785d4a7dc83591",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "title": "Accurate, robust transcription for real-world audio",
+          "published_at": "2026-12-10T17:06:40Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "7ece8811cec0e5df6c6c",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.66,
+      "sources": [
+        {
+          "id": "7ece8811cec0e5df6c6c",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "title": "New updates to SynthID Detector",
+          "published_at": "2026-12-10T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "b2c90614b5e44038f5dc",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.66,
+      "sources": [
+        {
+          "id": "b2c90614b5e44038f5dc",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "published_at": "2026-12-10T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "454c1a6080b4d980ec7b",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 69.72,
+      "sources": [
+        {
+          "id": "454c1a6080b4d980ec7b",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "published_at": "2026-12-10T13:59:25Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "88ab0d834e140996004a",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development. Updating the alignment and AI R&D risk assessments from our August Risk Report Published Dec 10, 2026 Category Announcements In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to refl",
+      "impact": "",
+      "category": "来源原文",
+      "score": 65.34,
+      "sources": [
+        {
+          "id": "88ab0d834e140996004a",
+          "source_id": "anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "published_at": "2026-12-10T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "ec21f661277f45be404b",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 63.76,
+      "sources": [
+        {
+          "id": "ec21f661277f45be404b",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+          "published_at": "2026-12-10T20:31:32Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "1be0ebd93cc14111bf5a",
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term goal: a single model that handles both text and images. The article Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique appeared first on The D",
+      "impact": "",
+      "category": "来源原文",
+      "score": 63.47,
+      "sources": [
+        {
+          "id": "1be0ebd93cc14111bf5a",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+          "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+          "published_at": "2026-12-10T19:35:48Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
