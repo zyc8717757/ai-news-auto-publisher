@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-11-pm",
+  "revision": 1,
+  "created_at": "2026-12-11T12:31:36.577934Z",
+  "cutoff": "2026-12-11T12:30:00Z",
+  "window_start": "2026-12-09T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "3b147e191566b28dad5e",
+      "title": "Anthropic发布Claude Duet工作智能体",
+      "summary": "Anthropic宣布推出主动式AI工作智能体Claude Duet，现已结束研究预览并在超过150个国家和地区上线，取消了候补名单。该应用运行在Claude Opus 5.5模型上，自带云端浏览器，并连接了超过15,000个集成。目前欧洲经济区、英国和瑞士的用户暂无法使用。面向Pro、Max、Ultra和Team订阅计划提供，企业用户可申请私有测试访问。",
+      "impact": "为专业人士提供自动处理任务和管理日程的主动式AI工作助手。",
+      "category": "产品",
+      "score": 68.62,
+      "sources": [
+        {
+          "id": "0336c2290ec14333b03d",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://claude.com/product/claude-duet",
+          "title": "Claude Duet",
+          "published_at": null,
+          "time_precision": "unknown",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "449001a5782cb50dd0f7",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "title": "Work has a new rhythm with Claude Duet",
+          "published_at": "2026-12-10T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-10",
+          "time_basis": "publication"
+        },
+        {
+          "id": "3245a06753b564a067f3",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+          "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+          "published_at": "2026-12-10T20:20:21Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 欧洲经济区、英国和瑞士的用户暂无法使用。 来源仅提供日期，时区及准确发布时间未知。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Anthropic宣布主动式工作Agent“Claude Duet”正式结束研究预览、无等待队列并在150多国上线。",
+      "backfill": true
+    },
+    {
+      "id": "4d5c747c08844f016be7",
+      "title": "谷歌Chrome中的Gemini技能迎来三项更新",
+      "summary": "谷歌为Chrome浏览器中的Gemini技能推出了三项新功能，用户现在可以添加参考文件、通过与Gemini聊天来构建新技能，并让Gemini自动应用合适的技能。自推出以来，用户已经在网页上创建了数百万个技能来处理重复性任务。",
+      "impact": "简化Chrome中AI技能的创建和自动应用流程。",
+      "category": "产品",
+      "score": 69.55,
+      "sources": [
+        {
+          "id": "4d5c747c08844f016be7",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+          "title": "Get more done in Chrome with 3 updates to skills",
+          "published_at": "2026-12-10T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "11ef95ff670bb277983f",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "published_at": "2026-12-10T18:49:39Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "谷歌为Chrome中的Gemini技能推出3项新更新，提升用户网页自动化交互体验。",
+      "backfill": false
+    },
+    {
+      "id": "a38d9f2a50d77ff9e20a",
+      "title": "研究发布ChatGPT资源消耗估算",
+      "summary": "一项新研究对回答ChatGPT和Codex查询所消耗的能源、水资源及产生的排放进行了估算。研究探讨了相关发现、方法与局限性，对比了不同查询量下的水资源和电力消耗情况，并回顾了早期关于电子邮件和短视频资源消耗的各种估算。",
+      "impact": "为评估AI模型的资源消耗和环境影响提供数据参考。",
+      "category": "安全",
+      "score": 67.4,
+      "sources": [
+        {
+          "id": "a38d9f2a50d77ff9e20a",
+          "source_id": "primary-openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "title": "How much water and electricity does AI use?",
+          "published_at": "2026-12-10T15:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI发布关于ChatGPT等模型水电消耗与环境影响的详细研究报告，具行业参考价值。",
+      "backfill": false
+    },
+    {
+      "id": "434949cb8125c2fe05b5",
+      "title": "谷歌联合多方推出智能眼镜",
+      "summary": "谷歌与三星合作打造、由Gentle Monster和Warby Parker发售的智能眼镜正式上市。用户可通过Gemini实现免提实时翻译、智能导航和通话等功能，在线上及零售店均可购买。",
+      "impact": "扩展了Gemini在可穿戴设备和智能眼镜场景中的应用。",
+      "category": "产品",
+      "score": 70.18,
+      "sources": [
+        {
+          "id": "434949cb8125c2fe05b5",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+          "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+          "published_at": "2026-12-10T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "谷歌联合三星、Gentle Monster等推出的智能眼镜正式上市，提供Gemini手势和实时翻译。",
+      "backfill": false
+    },
+    {
+      "id": "14f8043db451c29fcfa0",
+      "title": "LangChain发布1.6.0版本更新",
+      "summary": "LangChain发布了langchain==1.6.0版本更新。此次更新提升了LangSmith和LangGraph SDK的最低版本要求，添加了原生工具搜索模式，并在ToolSearchMiddleware中增加了用户专属搜索工具、搜索专用加载、分发加载、嵌入检索器以及客户端工具搜索中间件等功能。",
+      "impact": "增强了LangChain的工具搜索和中间件扩展能力。",
+      "category": "开发",
+      "score": 70.28,
+      "sources": [
+        {
+          "id": "14f8043db451c29fcfa0",
+          "source_id": "langchain",
+          "source_name": "LangChain Releases",
+          "group": "langchain",
+          "trust": "official",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+          "title": "LangChain Releases: langchain==1.6.0",
+          "published_at": "2026-12-10T21:20:06Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "langchain"
+      ],
+      "versions": [
+        "1.6.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "LangChain发布1.6.0版本，加入原生工具搜索模式和中间件更新，对开发者社区有直接影响。",
+      "backfill": false
+    },
+    {
+      "id": "da98d010a0f8efccac11",
+      "title": "谷歌搜索Live语音对话新增视觉响应功能",
+      "summary": "谷歌官方宣布，Google Search Live现在开始在语音对话中提供视觉响应支持，以进一步丰富用户的互动体验和获取详细信息的方式。",
+      "impact": "提升语音对话的交互体验，增强视觉辅助。",
+      "category": "产品",
+      "score": 69.33,
+      "sources": [
+        {
+          "id": "da98d010a0f8efccac11",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "published_at": "2026-12-10T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google Search Live语音对话新增视觉响应支持，提升多模态交互体验。",
+      "backfill": false
+    },
+    {
+      "id": "a894a8967ae817681e2b",
+      "title": "谷歌推出两款全新Gemini音频转录模型",
+      "summary": "该公司称，谷歌正在推出两款用于音频转录的全新AI模型，并将在Gemini应用中提供使用。这两款模型名为Gemini Transcribe Live 1和Gemini Transcribe 1，据谷歌称它们能够提供更高的准确率，并允许用户添加多达1,000个自定义术语。",
+      "impact": "为用户提供更高准确率的音频转录及自定义术语功能。",
+      "category": "产品",
+      "score": 65.78,
+      "sources": [
+        {
+          "id": "a894a8967ae817681e2b",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "published_at": "2026-12-10T19:29:32Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "性能提升和自定义术语效果来源于公司自我宣传。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google发布Gemini Transcribe 1和Gemini Transcribe Live 1语音转录模型并集成至Gemini应用，对实际用户有直接影响。",
+      "backfill": false
+    },
+    {
+      "id": "5af916205978a3a18519",
+      "title": "英国法院裁定训练版权照片的AI模型本身不构成侵权",
+      "summary": "英国上诉法院一致裁定，Getty Images诉Stability AI的英国版权上诉案中，由于模型权重不包含训练材料的任何副本，因此没有侵权复制品。不过，该裁定并非人工智能与版权问题的最终定论。",
+      "impact": "厘清了AI模型权重与版权复制品之间的法律界限。",
+      "category": "安全",
+      "score": 67.18,
+      "sources": [
+        {
+          "id": "5af916205978a3a18519",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+          "published_at": "2026-12-10T19:01:31Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "该裁定并非AI版权问题的最终定论。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "英国法院二审裁定Stability AI使用版权照片训练模型不构成直接侵权，对AI版权领域具有重要法律和行业影响。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
