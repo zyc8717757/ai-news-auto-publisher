@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-12-pm",
+  "revision": 1,
+  "created_at": "2026-12-12T12:31:29.460770Z",
+  "cutoff": "2026-12-12T12:30:00Z",
+  "window_start": "2026-12-10T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "e81222d1930030d56abf",
+      "title": "Mozilla利用GPT-6 Cyber测试发现146个Firefox漏洞",
+      "summary": "Mozilla报告称，在约三周的测试过程中，其利用GPT-6 Cyber成功发现了146个Firefox浏览器的漏洞。该机构的浏览器工程师会对这些测试结果进行评估，并在修复方案推送给用户之前对其进行人工审核。",
+      "impact": "有助于提升Firefox浏览器安全性。",
+      "category": "开发",
+      "score": 65.62,
+      "sources": [
+        {
+          "id": "e81222d1930030d56abf",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "published_at": "2026-12-11T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 漏洞的具体危害程度和修复效果未完全展示。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "gpt-6"
+      ],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Mozilla使用GPT-6 Cyber在三周内发现146个Firefox漏洞",
+      "backfill": true
+    },
+    {
+      "id": "71b201a695befdfb14ff",
+      "title": "Anthropic因内部Model 7进展将自动AI研究风险调至不确定",
+      "summary": "Anthropic称其内部Model 7的进展表明AI研究已跨越公司的警告阈值。由于模型能自行构建可用于生产的改进且防御仍显不足，Anthropic决定延迟其下一个旗舰模型的预训练工作。该公司将自动AI研究风险提升至不确定。",
+      "impact": "可能放缓其旗舰模型预训练节奏。",
+      "category": "安全",
+      "score": 64.25,
+      "sources": [
+        {
+          "id": "71b201a695befdfb14ff",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+          "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "published_at": "2026-12-11T12:29:30Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "防御不足的具体技术细节未披露。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic因内部Model 7跨越警告阈值，提高自动化AI研究风险评级并延迟预训练",
+      "backfill": true
+    },
+    {
+      "id": "912c401c7ff9c67a8322",
+      "title": "OpenAI发布GPT-6.3 Astra支持音视频直理与全天候持久模式",
+      "summary": "OpenAI在上一代发布不到一个月后推出了GPT-6.3 Astra。该模型可直接处理音视频而无需依赖转写文本，全新持久模式支持其独立工作超过一天。据Artificial Analysis称，Astra单任务成本占优但总体略逊于Anthropic的Claude Fable 5.2。",
+      "impact": "丰富了OpenAI的音视频处理模型产品线。",
+      "category": "模型",
+      "score": 58.26,
+      "sources": [
+        {
+          "id": "912c401c7ff9c67a8322",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+          "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+          "published_at": "2026-12-11T20:45:53Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "第三方评测结果与实际应用表现可能存在差异。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "gpt-6.3"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI发布GPT-6.3 Astra，支持直接音视频处理和超一天持久模式。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
