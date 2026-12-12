@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-12-am",
+  "revision": 1,
+  "created_at": "2026-12-12T00:31:49.613864Z",
+  "cutoff": "2026-12-12T00:30:00Z",
+  "window_start": "2026-12-10T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "c530ccf1893932c2fbed",
+      "title": "GPT‑6.3 Astra 模型发布",
+      "summary": "官方宣布推出全新旗舰模型 GPT‑6.3 Astra。该模型被定位为用于处理复杂任务的旗舰级产品，旨在为用户应对高难度工作提供支持。",
+      "impact": "可能为用户提供更强的高难度任务处理能力，具体应用表现有待验证。",
+      "category": "模型",
+      "score": 75.4,
+      "sources": [
+        {
+          "id": "c530ccf1893932c2fbed",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "Introducing GPT‑6.3 Astra",
+          "published_at": "2026-12-11T19:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [
+        "6.3"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "34c9d7b5e73b0d86ce30",
+      "title": "CANOS-PST与CANOS-Switch助力电网调度",
+      "summary": "官方发布CANOS-PST与CANOS-Switch系统，旨在通过AI技术协助电网运营商在毫秒级时间内缓解电网拥堵问题，提升电力调度效率。",
+      "impact": "为电网基础设施的实时管理提供了新的技术解决方案。",
+      "category": "产品",
+      "score": 70.02,
+      "sources": [
+        {
+          "id": "34c9d7b5e73b0d86ce30",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "title": "Easing power grid congestion",
+          "published_at": "2026-12-11T14:59:34Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google DeepMind 推出的 CANOS 系列工具解决了电力网格调度这一关键现实问题。",
+      "backfill": false
+    },
+    {
+      "id": "2facd0b0efac07860a7c",
+      "title": "Infire推理引擎开源",
+      "summary": "官方宣布开源Infire推理引擎。该引擎采用Rust语言编写，通过RDMA实现解耦预填充技术，在Kimi K2.7 Code模型上测试显示预填充效率较SGLang提升最高达44%。",
+      "impact": "为开发者提供高性能推理参考实现，有助于优化GPU在大规模推理任务中的表现。",
+      "category": "开发",
+      "score": 71.3,
+      "sources": [
+        {
+          "id": "2facd0b0efac07860a7c",
+          "source_id": "cloudflare-ai",
+          "source_name": "Cloudflare",
+          "group": "cloudflare",
+          "trust": "official",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "published_at": "2026-12-11T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Cloudflare 开源 Infire 推理引擎，在 Kimi K2.7 模型上提升了推理效率，具备技术参考价值。",
+      "backfill": false
+    },
+    {
+      "id": "400582738019a19eb2fc",
+      "title": "Midjourney V9更新发布",
+      "summary": "Midjourney更新至V9版本，支持处理更长提示词，具备生成排版与图表能力，并引入“思考模式”以处理复杂任务。同时，该更新包含4K超分功能、人脸一致性编辑模型以及全新的网页端界面。",
+      "impact": "显著提升了AI生成图像的复杂逻辑处理能力及用户交互体验。",
+      "category": "产品",
+      "score": 60.06,
+      "sources": [
+        {
+          "id": "400582738019a19eb2fc",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "title": "Midjourney is back with a major V9 update to its AI image generator",
+          "published_at": "2026-12-11T19:43:33Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Midjourney V9发布，涵盖复杂任务Thinking模式、原生排版支持及新编辑模型，用户交互提升明显。",
+      "backfill": false
+    },
+    {
+      "id": "1d0f6f73746b80566f52",
+      "title": "OpenAI公布ChatGPT能耗数据",
+      "summary": "媒体报道称，OpenAI首次披露用能数据。常规ChatGPT或Codex请求平均耗电0.33瓦时，而最活跃的10%用户请求平均耗电量达到2.9瓦时。该数据不包含API流量及预训练过程。",
+      "impact": "揭示了AI高负载用户对电力资源的显著影响，有助于量化大模型的资源消耗。",
+      "category": "商业",
+      "score": 60.81,
+      "sources": [
+        {
+          "id": "1d0f6f73746b80566f52",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+          "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+          "published_at": "2026-12-11T16:19:10Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "目前尚未公布公司总耗电量，且仅涵盖部分模型调用场景。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI披露ChatGPT推理能耗数据，揭示大模型高负载用户对能耗的集中影响。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
