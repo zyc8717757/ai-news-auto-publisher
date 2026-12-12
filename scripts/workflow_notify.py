@@ -10,15 +10,15 @@ def invoke(*args):
 def main():
     issue = os.environ["ISSUE"]
     mode = os.environ.get("RUN_MODE", "run")
+    verified = mode == "send"
     if mode != "send":
-        verified = False
         if os.environ.get("DEPLOY_OUTCOME") == "success":
-            for attempt in range(3):
+            for delay in (0, 10, 20, 40):
+                if delay:
+                    time.sleep(delay)
                 if invoke("mark-deployment", "--issue", issue) == 0:
                     verified = True
                     break
-                if attempt < 2:
-                    time.sleep(10)
         if not verified:
             if invoke("mark-deployment", "--issue", issue, "--failed"):
                 return 1
@@ -27,7 +27,8 @@ def main():
     args = ["send", "--issue", issue]
     if os.environ.get("RESEND") == "true":
         args.append("--resend")
-    return invoke(*args)
+    mail_status = invoke(*args)
+    return mail_status if verified else 1
 
 
 if __name__ == "__main__":

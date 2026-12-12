@@ -209,6 +209,15 @@ test("empty rules editions recover only if AI was unavailable", async () => {
   assert.deepEqual(degraded.dispatches, [{ mode: "run", issue: "2026-10-11-am" }]);
 });
 
+test("retry transport outages without retrying ambiguous client errors", async () => {
+  const now = new Date("2026-10-11T05:00:00Z");
+  const state = recoveryState(now);
+  state.ai_audit[0].reason = "ai_provider_transport_transient";
+  assert.equal((await watchdogResult(state, "rules", now)).status, "dispatched");
+  state.ai_audit[0].reason = "ai_transport_or_client_error";
+  assert.equal((await watchdogResult(state, "rules", now)).status, "completed");
+});
+
 test("legacy budget uses the surviving global attempt count conservatively", async () => {
   const now = new Date("2026-10-11T05:00:00Z");
   const state = recoveryState(now);

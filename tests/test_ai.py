@@ -192,6 +192,71 @@ def test_ai_summary_repairs_remain_bounded(settings, tmp_path, monkeypatch, sour
     assert len(calls) == len(Store(tmp_path).state.ai_attempts) == 3
 
 
+@pytest.mark.parametrize("valid_repair", [True, False])
+def test_isolated_numeric_repair_after_outage_uses_next_model_without_waiving_checks(
+    settings, tmp_path, monkeypatch, source_item, valid_repair
+):
+    settings.ai_enabled = True
+    settings.model = "gemini-3.5-flash-lite"
+    settings.backup_model = "gemini-3.1-flash-lite"
+    settings.tertiary_model = "gemini-3.8-flash"
+    monkeypatch.setenv("AI_FREE_TIER_CONFIRMED", "true")
+    store = Store(tmp_path)
+    event = NewsEvent(id="report", evidence=[source_item])
+    processor = Enhancer(settings, store, client=object(), issue="2026-12-11-am")
+    processor.used_model = settings.backup_model
+    calls = []
+
+    def respond(client, model, prompt, limit):
+        calls.append(model)
+        result = response(event)
+        if not valid_repair or model == settings.backup_model:
+            result.stories[0].summary += "性能提高999倍。"
+        else:
+            assert "ai_numeric_claim_unsupported" in prompt and '"field": "summary"' in prompt
+        return result.model_dump_json()
+
+    monkeypatch.setattr(processor, "generate_text", respond)
+    if valid_repair:
+        result = processor.enhance([event], conservative=True, max_repairs=1)
+        assert result == response(event)
+    else:
+        with pytest.raises(AIUnavailable, match="ai_output_invalid"):
+            processor.enhance([event], conservative=True, max_repairs=1)
+    assert calls == [settings.backup_model, settings.tertiary_model]
+    assert Store(tmp_path).state.ai_issue_attempts == {"2026-12-11-am": 2}
+
+
+def test_skip_full_model_but_never_bypass_issue_limit(settings, tmp_path, now, monkeypatch, source_item):
+    settings.ai_enabled = True
+    settings.ai_run_limit = 1
+    settings.ai_day_limit = 1
+    monkeypatch.setenv("AI_FREE_TIER_CONFIRMED", "true")
+    store = Store(tmp_path)
+    issue = "2026-12-11-am"
+    previous = now - timedelta(minutes=10)
+    store.state.ai_attempts = [previous]
+    store.state.ai_model_attempts = {settings.model: [previous]}
+    store.state.ai_issue_attempts = {"2026-12-10-pm": 1}
+    event = NewsEvent(id="update", evidence=[source_item])
+    budget = Budget(settings, store, now=lambda: now, issue=issue)
+    processor = Enhancer(settings, store, client=object(), budget=budget)
+    calls = []
+
+    def respond(client, model, prompt, limit):
+        calls.append(model)
+        return response(event).model_dump_json()
+
+    monkeypatch.setattr(processor, "generate_text", respond)
+    with pytest.raises(AIUnavailable, match="budget_exhausted"):
+        processor.enhance([event], allow_model_fallback=False)
+    assert processor.enhance([event]) == response(event)
+    with pytest.raises(AIUnavailable, match="budget_exhausted"):
+        processor.enhance([event])
+    assert calls == [settings.backup_model]
+    assert Store(tmp_path).state.ai_issue_attempts[issue] == 1
+
+
 def test_frozen_recovery_summarizes_each_original_event_independently(
     settings, tmp_path, monkeypatch, source_item
 ):

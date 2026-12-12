@@ -527,12 +527,10 @@ class EditorialEnhancer(Enhancer):
         prompt += "\n只返回JSON，不要代码围栏。输入：" + json.dumps(data, ensure_ascii=False)
         transient_retries = repair = 0
         while True:
-            model = self.used_model
-            try:
-                self.budget.reserve(len(prompt.encode("utf-8")) + output_limit, model=model)
-            except AIUnavailable as exc:
-                self.audit(model, "budget_blocked", str(exc))
-                raise
+            model = self.reserve_model(
+                self.used_model, len(prompt.encode("utf-8")) + output_limit, allow_model_fallback
+            )
+            self.used_model = model
             try:
                 text = self.generate_text(client, model, prompt, output_limit)
             except Exception as exc:

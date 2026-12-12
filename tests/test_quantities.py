@@ -52,6 +52,40 @@ def test_exact_translations_and_unit_conversions(source, translation):
     validate_quantities(translation, [source])
 
 
+@pytest.mark.parametrize(
+    "source,translation",
+    [
+        ("Two updates to our August 2026 Risk Report.", "更新了2026年8月的风险报告"),
+        ("In August 2026, we published our report.", "更新了8月的风险报告"),
+        ("2026-08-10", "报告于2026年8月发布"),
+        ("Introducing GPT‑6.3 Astra", "发布GPT-6.3 Astra"),
+        ("The model is GPT-6.3.", "发布GPT‑6.3"),
+    ],
+)
+def test_translated_month_and_model_identifier_preserve_verbatim_anchors(source, translation):
+    validate_quantities(translation, [source])
+    assert len(quantities(translation)) == 1
+    validate_anchors({"summary": translation}, {"e": source}, [anchor(translation, source)])
+
+
+@pytest.mark.parametrize(
+    "source,claim",
+    [
+        ("August 2026", "性能提升8倍"),
+        ("August 2026", "有8个模型"),
+        ("August 2026", "更新了2025年8月报告"),
+        ("August 2026", "报告于8月10日发布"),
+        ("August 2026", "更新了9月报告"),
+        ("GPT‑6.3", "发布GPT-6.4"),
+        ("GPT‑6.3", "分数为6.3"),
+        ("GPT‑6.3-pro", "发布GPT-6.3"),
+    ],
+)
+def test_calendar_and_identifier_do_not_support_unrelated_claims(source, claim):
+    with pytest.raises(ValueError):
+        validate_quantities(claim, [source])
+
+
 @pytest.mark.parametrize("ending", [".", ". Next sentence.", "。", ",", ")"])
 def test_sentence_punctuation_cannot_truncate_release_version(ending):
     parsed = quantities("The langchain-core version is 1.8.0" + ending)

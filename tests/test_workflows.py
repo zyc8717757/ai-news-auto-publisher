@@ -8,8 +8,9 @@ import pytest
 import yaml
 
 from ai_news import cli
-from ai_news.ai import AIUnavailable
-from ai_news.models import AIRequestAudit
+from ai_news.ai import AIUnavailable, provider_failure
+from ai_news.models import AIRequestAudit, IssueState
+from scripts import workflow_notify
 from scripts.workflow_issue import (
     automatic_recovery_base_key,
     build_command,
@@ -86,6 +87,7 @@ class MemoryStore:
     def __init__(self, digest, attempts, audit):
         self.digests = [digest]
         self.state = SimpleNamespace(
+            issues={},
             ai_issue_attempts={digest.issue: attempts},
             ai_attempts=[],
             ai_audit=[audit],
@@ -137,6 +139,41 @@ def test_automatic_recovery_waits_15_minutes_and_uses_frozen_base(digest, now):
         rules.key,
     ]
     assert automatic_recovery_base_key("regenerate", rules.issue, store, now, 20) is None
+
+
+def test_only_known_transient_transport_errors_can_trigger_recovery(digest, now):
+    store, rules = rules_store(digest, now, reason=provider_failure(TimeoutError()))
+    assert automatic_recovery_base_key("run", rules.issue, store, now, 20) == rules.key
+    store.state.ai_audit[-1].reason = provider_failure(RuntimeError("unknown client failure"))
+    assert automatic_recovery_base_key("run", rules.issue, store, now, 20) is None
+
+
+@pytest.mark.parametrize("email,attempts", [("sending", 1), ("unknown", 1), ("failed", 3)])
+def test_auto_recovery_preserves_mail_guards_across_revisions(digest, now, email, attempts):
+    store, rules = rules_store(digest, now)
+    store.state.issues[rules.key] = IssueState(deployment="ready", email=email, email_attempts=attempts)
+    assert automatic_recovery_base_key("run", rules.issue, store, now, 20) is None
+
+
+@pytest.mark.parametrize("eventually_ready", [True, False])
+def test_pages_verification_and_mail_are_independent(monkeypatch, eventually_ready):
+    monkeypatch.setenv("RUN_MODE", "run")
+    monkeypatch.setenv("DEPLOY_OUTCOME", "success")
+    monkeypatch.setenv("ISSUE", "2026-12-11-am")
+    monkeypatch.delenv("RESEND", raising=False)
+    calls = []
+
+    def invoke(command, *args):
+        calls.append((command, args))
+        if command == "send" or "--failed" in args:
+            return 0
+        return 0 if eventually_ready and len(calls) == 4 else 1
+
+    monkeypatch.setattr(workflow_notify, "invoke", invoke)
+    monkeypatch.setattr(workflow_notify.time, "sleep", lambda delay: None)
+    assert workflow_notify.main() == (0 if eventually_ready else 1)
+    assert sum(command == "send" for command, _ in calls) == 1
+    assert any("--failed" in args for _, args in calls) is not eventually_ready
 
 
 def test_recent_production_attempt_resets_the_delay(digest, now):

@@ -51,10 +51,21 @@ class AIUnavailable(RuntimeError):
     pass
 
 
+class ModelQuotaExhausted(AIUnavailable):
+    """Only this model has exhausted its daily allowance."""
+
+
 def transient_provider_error(exc: Exception) -> bool:
     code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
     return code in {429, 500, 502, 503, 504} or isinstance(
-        exc, (httpx.TimeoutException, httpx.NetworkError, TimeoutError, ConnectionError)
+        exc,
+        (
+            httpx.TimeoutException,
+            httpx.NetworkError,
+            httpx.RemoteProtocolError,
+            TimeoutError,
+            ConnectionError,
+        ),
     )
 
 
@@ -176,6 +187,10 @@ def source_numeric_forms(text: str) -> list[str]:
 
 def provider_failure(exc: Exception) -> str:
     # Classify in memory; never emit provider bodies, echoed API keys or full exceptions.
+    if transient_provider_error(exc) and not (
+        getattr(exc, "code", None) or getattr(exc, "status_code", None)
+    ):
+        return "ai_provider_transport_transient"
     message = str(exc).lower()
     for marker, reason in (
         ("api_key_invalid", "ai_key_invalid"),
@@ -252,11 +267,13 @@ class Budget:
             (t, n) for t, n in state.ai_reserved_tokens if t > now - timedelta(minutes=1)
         ]
         run_limit = self.test_extra_limit or self.settings.ai_run_limit
-        if self.run_calls >= run_limit or quota_used(state, now, model) >= rpd:
+        if self.run_calls >= run_limit:
             raise AIUnavailable("ai_budget_exhausted")
         counters = state.ai_test_attempts if self.test_extra_limit else state.ai_issue_attempts
         if self.issue and counters.get(self.issue, 0) >= run_limit:
             raise AIUnavailable("ai_issue_budget_exhausted")
+        if quota_used(state, now, model) >= rpd:
+            raise ModelQuotaExhausted("ai_budget_exhausted")
 
         def recent_model_attempts(at: datetime) -> list[datetime]:
             cutoff = at - timedelta(minutes=1)
@@ -438,6 +455,21 @@ class Enhancer:
         self.store.save_state()
         print(json.dumps({"status": "ai_request_result", "model": model, "stage": stage, "reason": reason}))
 
+    def reserve_model(self, model: str, estimate: int, allow_fallback: bool) -> str:
+        """Skip a full model without charging an unsent request to the issue."""
+        while True:
+            try:
+                self.budget.reserve(estimate, model=model)
+                return model
+            except AIUnavailable as exc:
+                self.audit(model, "budget_blocked", str(exc))
+                if not allow_fallback or not isinstance(exc, ModelQuotaExhausted):
+                    raise
+                next_model = fallback_model(model, self.settings)
+                if not next_model:
+                    raise
+                model = next_model
+
     def generate_text(
         self, client, model: str, prompt: str, output_limit: int, output_schema: dict | None = None
     ) -> str:
@@ -603,11 +635,7 @@ class Enhancer:
             while True:
                 # UTF-8 bytes are a deliberately conservative upper bound for input tokens.
                 estimate = len(prompt.encode("utf-8")) + output_limit
-                try:
-                    self.budget.reserve(estimate, model=active_model)
-                except AIUnavailable as exc:
-                    self.audit(active_model, "budget_blocked", str(exc))
-                    raise
+                active_model = self.reserve_model(active_model, estimate, allow_model_fallback)
                 self.used_model = active_model
                 original_schema = self.output_schema
                 self.output_schema = request_schema
@@ -690,6 +718,10 @@ class Enhancer:
                 repair_limit = min(max_repairs, 1) if individual else max_repairs
                 if repairs < repair_limit:
                     repairs += 1
+                    # An isolated conservative rewrite follows two batch attempts.
+                    # Use its last repair on a different model for persistent errors.
+                    if conservative and allow_model_fallback and repairs == repair_limit:
+                        active_model = fallback_model(active_model, self.settings) or active_model
                     pending = [event for event in pending if event.id in failures]
                     prompt, request_schema = make_request(pending, failures, diagnostics)
                     continue

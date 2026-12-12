@@ -12,7 +12,14 @@ from ai_news.store import Store, atomic_write
 
 AUTO_RECOVERY_DELAY = timedelta(minutes=15)
 AUTO_RECOVERY_MIN_REMAINING = 2
-TRANSIENT_PROVIDER_STATUSES = {429, 500, 502, 503, 504}
+TRANSIENT_PROVIDER_ERRORS = {
+    "ai_provider_transport_transient",
+    "ai_provider_http_429",
+    "ai_provider_http_500",
+    "ai_provider_http_502",
+    "ai_provider_http_503",
+    "ai_provider_http_504",
+}
 
 
 def build_command(mode: str, issue: str, schedule: str, base_key: str, test_total: int = 0):
@@ -56,6 +63,14 @@ def automatic_recovery_base_key(mode: str, issue: str, store: Store, now: dateti
         or (not digest.stories and "ai_unavailable" not in digest.warnings)
     ):
         return None
+    # A new revision gets a fresh delivery record. Never use it to sidestep
+    # ambiguous SMTP acceptance or an exhausted delivery retry allowance.
+    delivery = store.state.issues.get(digest.key)
+    if delivery and (
+        delivery.email in {"sending", "unknown"}
+        or (delivery.email not in {"sent", "disabled"} and delivery.email_attempts >= 3)
+    ):
+        return None
 
     attempts = store.state.ai_issue_attempts.get(issue, 0)
     if not store.state.ai_issue_attempts and store.state.ai_attempts:
@@ -72,13 +87,7 @@ def automatic_recovery_base_key(mode: str, issue: str, store: Store, now: dateti
     if not audits:
         return None
     latest_audit = max(audits, key=lambda audit: audit.at)
-    if latest_audit.extra_test or latest_audit.stage != "provider_error":
-        return None
-    try:
-        status = int(latest_audit.reason.removeprefix("ai_provider_http_"))
-    except ValueError:
-        return None
-    if not latest_audit.reason.startswith("ai_provider_http_") or status not in TRANSIENT_PROVIDER_STATUSES:
+    if latest_audit.stage != "provider_error" or latest_audit.reason not in TRANSIENT_PROVIDER_ERRORS:
         return None
     last_call = max([latest_audit.at, *store.state.ai_attempts])
     if now - last_call < AUTO_RECOVERY_DELAY:

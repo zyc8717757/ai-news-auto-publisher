@@ -49,6 +49,15 @@ CURRENCY = {
     "人民币": "CNY",
     "元": "CNY",
 }
+MONTHS = {
+    name: f"{index:02}"
+    for index, name in enumerate(
+        "january february march april may june july august september october november december".split(), 1
+    )
+}
+ENGLISH_MONTH = r"(?<![a-z0-9_])(" + "|".join(MONTHS) + r")\s+([12]\d{3})(?![a-z0-9_])"
+CHINESE_MONTH = r"(?<!\d)(?:([12]\d{3})年)?(0?[1-9]|1[0-2])月(?!\d)"
+IDENTIFIER_HYPHENS = str.maketrans({"‐": "-", "‑": "-"})
 VERSION_SUFFIX = r"(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?"
 VERSION = r"(?:v\d+(?:\.\d+)+|\d+(?:\.\d+){2,})" + VERSION_SUFFIX
 CONTEXT_VERSION = (
@@ -59,9 +68,10 @@ CONTEXT_VERSION = (
 TOKEN = re.compile(
     r"\d{4}-\d{2}-\d{2}(?:T[\d:.]+(?:Z|[+-]\d{2}:\d{2})?)?"
     r"|(?:\d{4}年)?\d{1,2}月\d{1,2}日"
+    rf"|(?P<english_month>{ENGLISH_MONTH})|(?P<chinese_month>{CHINESE_MONTH})"
     r"|(?<![a-z0-9_])" + CONTEXT_VERSION + r"(?![a-z0-9_]|\.[a-z0-9_])"
     r"|(?<![a-z0-9_.])" + VERSION + r"(?![a-z0-9_]|\.[a-z0-9_])"
-    r"|(?<![A-Za-z0-9_.-])[A-Za-z][A-Za-z0-9_.-]*\d[A-Za-z0-9_.-]*(?![A-Za-z0-9_.-])"
+    r"|(?<![A-Za-z0-9_.-])[A-Za-z][A-Za-z0-9_.-]*\d(?:[A-Za-z0-9_.-]*[A-Za-z0-9_-])?(?![A-Za-z0-9_-]|\.[A-Za-z0-9_])"
     r"|百分之[零一二两三四五六七八九十百千万亿点]+"
     r"|(?<![\d.])\d+(?:,\d{3})*(?:\.\d+)?"
     r"|(?<![\d零一二两三四五六七八九十百千万亿点数几])(?:[零二两三四五六七八九十百千万亿][零一二三四五六七八九十百千万亿]*|一)(?:点[零一二三四五六七八九]+)?(?=次|台|倍|人|秒|毫秒|分钟|小时|成|%|百分比|个百分点|百分点|亿|万|千|元|人民币|美元|欧元|英镑)"
@@ -108,6 +118,8 @@ class Quantity:
 
 
 def quantities(text: str) -> list[Quantity]:
+    # One code point per hyphen keeps offsets valid in the original verbatim quote.
+    text = text.translate(IDENTIFIER_HYPHENS)
     result = []
     consumed_until = 0
     for match in TOKEN.finditer(text):
@@ -117,6 +129,16 @@ def quantities(text: str) -> list[Quantity]:
         start, end = match.span()
         if re.match(r"\d{4}-\d{2}-\d{2}", token):
             result.append(Quantity(start, end, token[:10], "date"))
+            consumed_until = end
+            continue
+        if match.lastgroup in {"english_month", "chinese_month"}:
+            if match.lastgroup == "english_month":
+                month, year = token.lower().split()
+                value = year + "-" + MONTHS[month]
+            else:
+                year, _, month = token[:-1].rpartition("年")
+                value = year + "-" + month.zfill(2)
+            result.append(Quantity(start, end, value, "month"))
             consumed_until = end
             continue
         if "月" in token:
@@ -215,8 +237,9 @@ def quantities(text: str) -> list[Quantity]:
     range_scales = [_explicit_scale(text, quantity) for quantity in result]
     for index in range(len(result) - 1):
         left, right = result[index : index + 2]
-        if left.unit in {"date", "identifier", "version"} or right.unit in {
+        if left.unit in {"date", "month", "identifier", "version"} or right.unit in {
             "date",
+            "month",
             "identifier",
             "version",
         }:
@@ -253,6 +276,15 @@ def quantities(text: str) -> list[Quantity]:
 
 
 def equivalent(left: Quantity, right: Quantity) -> bool:
+    if left.unit == "month" and right.unit in {"month", "date"}:
+        source_month = str(right.value)
+        if right.unit == "date":
+            source_month = source_month[:-3]
+            if len(source_month) == 2:
+                source_month = "-" + source_month
+        return left.value == source_month or (
+            str(left.value).startswith("-") and source_month.endswith(str(left.value))
+        )
     if left.unit != right.unit:
         return False
     if left.unit == "date":
@@ -340,7 +372,7 @@ def _metric_context(text: str, quantity: Quantity) -> tuple[set[str], list[tuple
 
 
 def _raw_numeric_value(text: str, quantity: Quantity) -> tuple[Decimal, re.Match[str]] | None:
-    if quantity.unit in {"date", "identifier", "version"}:
+    if quantity.unit in {"date", "month", "identifier", "version"}:
         return None
     for match in TOKEN.finditer(text, quantity.start, quantity.end):
         token = match.group()
@@ -473,7 +505,7 @@ def validate_metric_context(
     claims = quantities(output_quote) if claims is None else claims
     originals = quantities(source_quote)
     for claim in claims:
-        if claim.unit in {"date", "identifier", "version"}:
+        if claim.unit in {"date", "month", "identifier", "version"}:
             continue
         matching = [original for original in originals if equivalent(claim, original)]
         if not matching:
@@ -590,7 +622,7 @@ def validate_anchors(fields: dict[str, str], sources: dict[str, str], anchors) -
         originals = quantities(passage)
         if not claims or any(not any(equivalent(q, p) for p in originals) for q in claims):
             raise ValueError("Numeric anchor quantity mismatch")
-        if any(q.unit not in {"date", "identifier", "version"} for q in claims):
+        if any(q.unit not in {"date", "month", "identifier", "version"} for q in claims):
 
             def context(value, tokens):
                 for token in reversed(tokens):
@@ -603,7 +635,7 @@ def validate_anchors(fields: dict[str, str], sources: dict[str, str], anchors) -
         if any(
             n > Counter((q.unit, q.value) for q in originals)[key]
             for key, n in Counter((q.unit, q.value) for q in claims).items()
-            if key[0] != "date"
+            if key[0] not in {"date", "month"}
         ):
             raise ValueError("Numeric anchor multiplicity mismatch")
         if selected is not None:

@@ -15,7 +15,7 @@ function recoverableProductionFailure(state, issue, now) {
     if (!latest || at > latest.at) latest = { audit, at };
   }
   if (!latest || latest.audit.stage !== "provider_error"
-      || !/^ai_provider_http_(429|500|502|503|504)$/.test(latest.audit.reason || "")) return false;
+      || !/^ai_provider_(http_(429|500|502|503|504)|transport_transient)$/.test(latest.audit.reason || "")) return false;
 
   const calls = state.ai_attempts ?? [];
   if (!Array.isArray(calls)) return false;
