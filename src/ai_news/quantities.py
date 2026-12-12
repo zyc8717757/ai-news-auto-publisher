@@ -55,8 +55,14 @@ MONTHS = {
         "january february march april may june july august september october november december".split(), 1
     )
 }
-ENGLISH_MONTH = r"(?<![a-z0-9_])(" + "|".join(MONTHS) + r")\s+([12]\d{3})(?![a-z0-9_])"
-CHINESE_MONTH = r"(?<!\d)(?:([12]\d{3})年)?(0?[1-9]|1[0-2])月(?!\d)"
+ENGLISH_MONTH = r"(?<![a-z0-9_])(?:" + "|".join(MONTHS) + r")\s+[12]\d{3}(?![a-z0-9_])"
+# Require calendar context for a month without a year. In particular, "may"
+# on its own is usually a modal verb. Keep the prefix outside the quoted span.
+CONTEXT_MONTH = (
+    r"(?:(?<=\bthis\s)|(?<=\blast\s)|(?<=\bnext\s)|(?<=\bin\s)|(?<=\bsince\s)|(?<=\bduring\s))"
+    r"(?-i:" + "|".join(name.title() for name in MONTHS) + r")\b"
+)
+CHINESE_MONTH = r"(?<!\d)(?:[12]\d{3}\s*年\s*)?(?:0?[1-9]|1[0-2])\s*月(?!\s*\d+\s*日)"
 IDENTIFIER_HYPHENS = str.maketrans({"‐": "-", "‑": "-"})
 VERSION_SUFFIX = r"(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?"
 VERSION = r"(?:v\d+(?:\.\d+)+|\d+(?:\.\d+){2,})" + VERSION_SUFFIX
@@ -68,7 +74,7 @@ CONTEXT_VERSION = (
 TOKEN = re.compile(
     r"\d{4}-\d{2}-\d{2}(?:T[\d:.]+(?:Z|[+-]\d{2}:\d{2})?)?"
     r"|(?:\d{4}年)?\d{1,2}月\d{1,2}日"
-    rf"|(?P<english_month>{ENGLISH_MONTH})|(?P<chinese_month>{CHINESE_MONTH})"
+    rf"|(?P<english_month>{ENGLISH_MONTH}|{CONTEXT_MONTH})|(?P<chinese_month>{CHINESE_MONTH})"
     r"|(?<![a-z0-9_])" + CONTEXT_VERSION + r"(?![a-z0-9_]|\.[a-z0-9_])"
     r"|(?<![a-z0-9_.])" + VERSION + r"(?![a-z0-9_]|\.[a-z0-9_])"
     r"|(?<![A-Za-z0-9_.-])[A-Za-z][A-Za-z0-9_.-]*\d(?:[A-Za-z0-9_.-]*[A-Za-z0-9_-])?(?![A-Za-z0-9_-]|\.[A-Za-z0-9_])"
@@ -133,10 +139,11 @@ def quantities(text: str) -> list[Quantity]:
             continue
         if match.lastgroup in {"english_month", "chinese_month"}:
             if match.lastgroup == "english_month":
-                month, year = token.lower().split()
+                month, *years = token.lower().split()
+                year = years[0] if years else ""
                 value = year + "-" + MONTHS[month]
             else:
-                year, _, month = token[:-1].rpartition("年")
+                year, _, month = "".join(token[:-1].split()).rpartition("年")
                 value = year + "-" + month.zfill(2)
             result.append(Quantity(start, end, value, "month"))
             consumed_until = end

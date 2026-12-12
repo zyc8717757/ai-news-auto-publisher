@@ -312,6 +312,10 @@ def enhance_frozen(
     # are advisory and cannot delete a separately verified original event.
     for story in response.stories:
         story.duplicate_of = None
+    if {s.event_id for s in response.stories} != {e.id for e in events}:
+        # A partial draft cannot be published. Preserve the remaining calls
+        # for a complete recovery instead of reviewing only its valid siblings.
+        raise AIUnavailable("ai_frozen_coverage_incomplete")
     if enhancer is None:
         from .editorial import EditorialEnhancer
 

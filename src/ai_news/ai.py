@@ -613,6 +613,11 @@ class Enhancer:
                     )
                     if diagnostics:
                         prompt += "\n需要修正的字段：" + json.dumps(diagnostics, ensure_ascii=False)
+                        if any(d.get("unit") in {"month", "date"} for d in diagnostics.values()):
+                            prompt += (
+                                "\n日期校验失败的事件只写此次更新，省略历史时间线及非必要年月日。"
+                                "不得凭相对时间补出具体年份或日期。"
+                            )
                 prompt += "\nnumeric_forms仅提示原文数值和型号写法，不是事实证明；保留主体、指标和基准，勿把产品名与版本号黏连成另一标识。"
                 prompt += "\n本次响应schema：" + json.dumps(request_schema, ensure_ascii=False)
                 prompt += "\n输入数据：\n" + json.dumps(

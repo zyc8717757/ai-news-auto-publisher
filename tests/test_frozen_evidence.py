@@ -9,6 +9,30 @@ from ai_news.network import Page
 from ai_news.pipeline import refresh_frozen_evidence
 
 
+def test_incomplete_frozen_draft_never_spends_review_slot(settings, tmp_path, digest, monkeypatch):
+    from ai_news.ai import Enhancer
+    from ai_news.editorial import EditorialEnhancer
+    from ai_news.models import AIResponse
+    from ai_news.pipeline import enhance_frozen
+    from ai_news.store import Store
+
+    store = Store(tmp_path)
+    base = digest.model_copy(update={"mode": "rules"})
+    store.save_digest(base)
+
+    async def refresh(events, settings):
+        return events
+
+    monkeypatch.setattr("ai_news.pipeline.refresh_frozen_evidence", refresh)
+    monkeypatch.setattr(Enhancer, "enhance", lambda *args, **kwargs: AIResponse(stories=[]))
+    monkeypatch.setattr(
+        EditorialEnhancer, "review_summaries", lambda *a, **kw: pytest.fail("Incomplete draft sent to review")
+    )
+    with pytest.raises(AIUnavailable, match="ai_frozen_coverage_incomplete"):
+        enhance_frozen(settings, store, base.issue, base_key=base.key, validate_only=True)
+    assert store.digests() == [base]
+
+
 def test_empty_frozen_excerpt_is_replaced_from_the_same_cited_original(settings, source_item, monkeypatch):
     event = NewsEvent(
         id="frozen", evidence=[source_item.model_copy(update={"excerpt": "来源未提供可用摘要，请阅读原文。"})]
