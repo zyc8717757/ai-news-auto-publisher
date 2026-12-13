@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-13-pm",
+  "revision": 1,
+  "created_at": "2026-12-13T12:31:28.270870Z",
+  "cutoff": "2026-12-13T12:30:00Z",
+  "window_start": "2026-12-11T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "6c202ecbcff206b9f322",
+      "title": "OpenAI详述Codex持久模式，助力GPT-6.3 Astra自主处理多步骤项目",
+      "summary": "OpenAI详细介绍了Codex的持久模式，该模式旨在让GPT-6.3 Astra在无需重复提示词的情况下自主处理多步骤项目。从应用迁移到三维场景，Codex能够持续自行优化工作，并在处于休息状态时消耗零代币。不过这也带来了一个权衡，即用户在某些任务上可能会更快达到使用额度上限。",
+      "impact": "有助于提升AI处理复杂多步骤项目的自动化能力，但需注意使用额度消耗问题。",
+      "category": "模型",
+      "score": 58.7,
+      "sources": [
+        {
+          "id": "6c202ecbcff206b9f322",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "published_at": "2026-12-12T18:41:18Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "持久模式可能导致用户更快触及使用额度上限。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "gpt-6.3"
+      ],
+      "event_type": "announcement",
+      "previous_issue": "2026-12-12-pm",
+      "update_note": "与上一期相比，来源公布了新的明确版本。",
+      "section": "observation",
+      "selection_reason": "OpenAI详细介绍Codex持久模式，使GPT-6.3 Astra能够无需重复提示词即可处理多步骤项目。",
+      "backfill": false
+    },
+    {
+      "id": "7e5b9afebc68ea726915",
+      "title": "英国人工智能安全监管机构发布前沿模型首份技术指南",
+      "summary": "英国人工智能安全研究所发布了其首批三项技术指南，概述了前沿人工智能开发者应如何监控其系统、报告研究成果以及记录风险。Anthropic、谷歌DeepMind和OpenAI对早期草案提供了反馈，但该研究所表示，仅遵循这些指南并不足以认为开发者是安全的。",
+      "impact": "为前沿AI开发者设立了系统监控与风险记录的安全合规框架。",
+      "category": "安全",
+      "score": 65.3,
+      "sources": [
+        {
+          "id": "7e5b9afebc68ea726915",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "published_at": "2026-12-12T17:18:55Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "仅遵循该指南尚不足以证明开发者绝对安全。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "英国AI安全研究所发布首份前沿模型技术指南，规范开发者系统监控与风险披露。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
