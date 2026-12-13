@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-13-am",
+  "revision": 1,
+  "created_at": "2026-12-13T00:31:27.555597Z",
+  "cutoff": "2026-12-13T00:30:00Z",
+  "window_start": "2026-12-11T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "0377ef84a0e9eaf74531",
+      "title": "OpenAI推出GPT-6.3 Astra旗舰模型",
+      "summary": "OpenAI正着手推出全新且更高效的旗舰AI模型GPT-6.3 Astra。该公司称，该模型首次实现了对音频和视频的原生理解，可直接处理这些信息，而无需再像以往那样先将其拆分为静态图像和文本转录本。",
+      "impact": "提升模型对多模态原生理解的效率与能力。",
+      "category": "模型",
+      "score": 56.15,
+      "sources": [
+        {
+          "id": "0377ef84a0e9eaf74531",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "published_at": "2026-12-11T19:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "性能表现和功能主要基于该公司声明，尚待更多实际评测验证。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "gpt-6.3"
+      ],
+      "event_type": "announcement",
+      "previous_issue": "2026-12-12-pm",
+      "update_note": "与上一期相比，来源公布了新的明确版本。",
+      "section": "observation",
+      "selection_reason": "OpenAI推出GPT-6.3 Astra旗舰模型，原生支持音视频理解，是重要的模型发布。",
+      "backfill": true
+    },
+    {
+      "id": "f633e4ac906669e8dcf7",
+      "title": "艾伦人工智能研究所发布Molmo 3视觉模型",
+      "summary": "艾伦人工智能研究所发布了Molmo 3开源视觉模型，具备3D空间理解能力，可进行距离估计、表面朝向判断以及3D对象检测。文章称其参数版本在深度估计上表现出色，并展现出作为机器人控制基础的优势。",
+      "impact": "为紧凑型视觉模型带来开源3D空间理解能力。",
+      "category": "模型",
+      "score": 68.42,
+      "sources": [
+        {
+          "id": "f633e4ac906669e8dcf7",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+          "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+          "published_at": "2026-12-12T12:41:15Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "性能对比结论来源于文章声称，未经验证。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "艾伦人工智能研究所发布开源3D空间理解视觉模型Molmo 3，小参数版本表现亮眼。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
