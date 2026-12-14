@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-14-am",
+  "revision": 1,
+  "created_at": "2026-12-14T00:31:24.206160Z",
+  "cutoff": "2026-12-14T00:30:00Z",
+  "window_start": "2026-12-12T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "277e05efeacd689e167a",
+      "title": "OpenAI发布12篇数学手稿，包含黎曼猜想推广证明",
+      "summary": "OpenAI发布了12篇新的数学手稿，其中包括一份约150页的关于黎曼猜想推广的拟议证明。数学教授Abhishek Saha称该证明读起来就像是超人类人工智能想象出的迷幻梦境，与人类数学几无相似之处。不过，麻省理工学院数学家Andrew Sutherland报告称，这些拟议证明已通过了Lean测试。",
+      "impact": "为数学研究带来新探索，AI生成的复杂证明引发学术界对未来数学形态的讨论与评估。",
+      "category": "模型",
+      "score": 59.73,
+      "sources": [
+        {
+          "id": "277e05efeacd689e167a",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "published_at": "2026-12-13T11:22:52Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "手稿内容及证明的完全正确性仍需数学界进一步严格同行评审与验证。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI发布包括黎曼猜想证明在内的12项数学手稿，经数学家验证部分通过Lean测试，具有重大研究影响。",
+      "backfill": false
+    },
+    {
+      "id": "9683dbcd5e676ea638ef",
+      "title": "GPT-6.3 Astra学会操作缩微胶片扫描仪",
+      "summary": "在一项测试中，OpenAI的GPT-6.3 Astra学会了自主操作缩微胶片扫描仪，包括调整焦距、变焦以及文件命名等任务，展示了人工智能代理在档案管理等实际手工工作中的应用潜力。",
+      "impact": "展示了人工智能代理在档案管理中的实际应用能力。",
+      "category": "模型",
+      "score": 57.43,
+      "sources": [
+        {
+          "id": "9683dbcd5e676ea638ef",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "published_at": "2026-12-13T14:35:39Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "该测试由历史学家Mark Humphries进行，具体性能和成本数据仅代表特定测试环境下的结果。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "gpt-6.3"
+      ],
+      "event_type": "announcement",
+      "previous_issue": "2026-12-12-pm",
+      "update_note": "与上一期相比，来源公布了新的明确版本。",
+      "section": "observation",
+      "selection_reason": "OpenAI的GPT-6.3 Astra通过Computer Use自主操作显微扫描仪，展示了Agent在实际复杂物理任务中的能力突破。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
