@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-15-am",
+  "revision": 1,
+  "created_at": "2026-12-15T00:32:03.673974Z",
+  "cutoff": "2026-12-15T00:30:00Z",
+  "window_start": "2026-12-13T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "db0dc8bb8f4891559202",
+      "title": "OpenAI推出ChatGPT的Mac端新功能Skydive",
+      "summary": "OpenAI发布了面向macOS桌面应用的Skydive功能，允许ChatGPT通过语音或文字指令实时查看并操作用户的Mac电脑。该公司称，它基于GPT-6.1 Terra模型，能以远超人类的速度点击应用完成复杂任务。同时，OpenAI还将“Work”智能体模式整合进普通聊天中。",
+      "impact": "提升了ChatGPT在Mac端的桌面操作和自动化能力。",
+      "category": "产品",
+      "score": 75.18,
+      "sources": [
+        {
+          "id": "db0dc8bb8f4891559202",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/meet-skydive",
+          "title": "Meet Skydive",
+          "published_at": "2026-12-14T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "07fa52352bc7acd722ab",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+          "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+          "published_at": "2026-12-14T19:48:19Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "29af788cd2ea3f59e35a",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "published_at": "2026-12-14T19:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 运行速度和效果基于该公司说法，具体表现有待实际验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI发布Skydive，允许ChatGPT通过实时视频流直接控制Mac电脑。",
+      "backfill": false
+    },
+    {
+      "id": "8a866a0f8b020a4b8c59",
+      "title": "LangChain发布1.7.0版本",
+      "summary": "LangChain发布了1.7.0版本更新，带来了多项变更。其中包括跳过对省略的中间件输入的清洗、废弃v3版本的智能体事件流式传输钩子，以及在流式传输或持久化之前对PIIMiddleware输出进行红色脱敏处理。",
+      "impact": "优化了中间件和数据隐私保护机制。",
+      "category": "开发",
+      "score": 72.0,
+      "sources": [
+        {
+          "id": "8a866a0f8b020a4b8c59",
+          "source_id": "langchain",
+          "source_name": "LangChain Releases",
+          "group": "langchain",
+          "trust": "official",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+          "title": "LangChain Releases: langchain==1.7.0",
+          "published_at": "2026-12-15T00:01:25Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "langchain"
+      ],
+      "versions": [
+        "1.7.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "LangChain发布1.7.0版本，包含重要的中间件安全性更新与流式传输钩子调整。",
+      "backfill": false
+    },
+    {
+      "id": "ea00eea6d3250ad26176",
+      "title": "LangGraph发布langgraph-checkpoint 4.4.0版本",
+      "summary": "LangGraph发布了langgraph-checkpoint 4.4.0版本。本次更新添加了TranscriptChannel，向保存器接口增加了抄本存储功能，调整了langsmith和依赖项，并停止了对Python 3.10的支持。",
+      "impact": "增强了状态检查点的存储和通道功能。",
+      "category": "开发",
+      "score": 71.66,
+      "sources": [
+        {
+          "id": "ea00eea6d3250ad26176",
+          "source_id": "langgraph",
+          "source_name": "LangGraph Releases",
+          "group": "langchain",
+          "trust": "official",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+          "title": "LangGraph Releases: langgraph-checkpoint==4.4.0",
+          "published_at": "2026-12-14T22:29:11Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "langchain"
+      ],
+      "versions": [
+        "4.4.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "LangGraph检查点组件发布4.4.0版本，增加了转录通道及存储支持。",
+      "backfill": false
+    },
+    {
+      "id": "77ec74a64c8a7164e6b5",
+      "title": "谷歌推出Gemini新智能体与Gemini 4 Live",
+      "summary": "谷歌将Gemini打造成可自主行动的日常助手。全新的Gemini智能体将问题、计划和后台任务整合至单一对话中，并连接谷歌应用，该智能体首先在四个国家推出；而Gemini 4 Live则在全球超过70种语言中推出。",
+      "impact": "扩展了谷歌Gemini的自主助手功能与全球语言支持。",
+      "category": "产品",
+      "score": 59.87,
+      "sources": [
+        {
+          "id": "77ec74a64c8a7164e6b5",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+          "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+          "published_at": "2026-12-14T18:52:49Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [
+        "gemini-4"
+      ],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google推出全新Gemini Agent及Gemini 4 Live，将AI转变为跨应用、全天候自主助理。",
+      "backfill": false
+    },
+    {
+      "id": "e818a8ac823d6cfca177",
+      "title": "Perplexity以350亿美元估值完成新融资",
+      "summary": "媒体报道显示，Perplexity在英伟达等机构的参与下，以350亿美元的估值完成了新一轮融资。该公司的企业级AI转型策略取得了成效，吸引了市场的广泛关注与资金支持。",
+      "impact": "反映出企业级AI市场持续获得资本高度认可。",
+      "category": "商业",
+      "score": 60.87,
+      "sources": [
+        {
+          "id": "e818a8ac823d6cfca177",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "published_at": "2026-12-14T20:41:52Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "具体融资融资金额及投资方细节来源于媒体报道。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Perplexity在英伟达参与下以350亿美元估值完成融资，商业影响重大。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
