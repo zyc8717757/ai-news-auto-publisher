@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-15T00:30:00Z",
+  "last_covered_at": "2026-12-15T12:30:00Z",
   "ai_attempts": [
     "2026-12-14T00:31:50.210020Z",
     "2026-12-14T00:31:57.330564Z",
@@ -1135,7 +1135,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
           "event_at": null,
           "supporting": []
@@ -1152,7 +1152,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
           "event_at": null,
           "supporting": []
@@ -1169,7 +1169,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
           "event_at": null,
           "supporting": []
@@ -1186,7 +1186,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
           "event_at": null,
           "supporting": []
@@ -1203,7 +1203,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
           "event_at": null,
           "supporting": []
@@ -1220,8 +1220,25 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "cf43bdf1328935a67eb6",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "published_at": "2026-12-14T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
           "event_at": null,
           "supporting": []
         }
@@ -1239,7 +1256,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"WMt9LA\"",
+      "etag": "\"VDVMhg\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1259,7 +1276,7 @@
     "huggingface": {
       "etag": "W/\"43bc5-XIrWKeqCA8rAvk2/FEiOGqfVzAE\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1284,8 +1301,8 @@
       "verified": 50
     },
     "microsoft-research": {
-      "etag": "\"b29e10e1c9725718a4ec507c2a7ac5a2\"",
-      "modified": "Mon, 14 Dec 2026 23:06:49 GMT",
+      "etag": "\"41b1812f6620f2eca4cdbe90b2e1a766\"",
+      "modified": "Tue, 15 Dec 2026 09:56:45 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1301,7 +1318,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when ref",
           "event_at": null,
           "supporting": []
@@ -1313,7 +1330,7 @@
     "nvidia": {
       "etag": "\"5778d76f4b840f4fb6dd05fd9ddbd922-gzip\"",
       "modified": "Mon, 14 Dec 2026 19:55:09 GMT",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1356,7 +1373,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"2f06874d828e568757398a409de95a155b0f88f0db7a50870767e9bf158d0e78\"",
+      "etag": "W/\"72192686f98b9337f8cbcaf6b3ed86c8632dd55c0badea1c8a10f7c3c093b775\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1367,7 +1384,7 @@
     "transformers": {
       "etag": "W/\"2c75e0c6b051e1323e4a47da5ae5e7b293a310d895c1fb78ffb773b16aafe136\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [],
       "discovered": 30,
@@ -1383,7 +1400,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"f7dc86e18aeb7d37b8be55162de84986c01c1e060bd3c647b1327b552ca6e375\"",
+      "etag": "W/\"9758159b6684ad924fa0308b2d1df4c707059f384a3020d6b771210841e3849c\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1392,7 +1409,7 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"dad9df6f6b401efb21d0ef31cad576f5667bd9dfa0c9ada6746beb275e6758f0\"",
+      "etag": "W/\"b3e0edd610a789459f44a5731d2bf6085e92fdd4577cfea5decace1ec6533697\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1410,7 +1427,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"9cc2f598edfba302e1fb9b1a131c666453823f307618fb519016fc376c8eaf34\"",
+      "etag": "W/\"11ddce9f3648f0ae529b99a6bca424744a3e24f4a5b4fb1d95ea1716e45c2bd1\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1427,7 +1444,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Changes since langchain==1.6.0 release(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#42405) fix(langchain): redact `PIIMiddleware` output before it streams or persists (#41580)",
           "event_at": null,
           "supporting": []
@@ -1444,7 +1461,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models (#42404) fix(core): end failed runs with an error event in `astream_events` v2 (#41820)",
           "event_at": null,
           "supporting": []
@@ -1461,25 +1478,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 (#42470) feat(openai): add `OpenAIPromptCachingMiddleware` (#42415) chore(model-profiles): refresh model profile data (#42440)",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c0a538e30a1f2815f9cd",
-          "source_id": "langchain",
-          "source_name": "LangChain Releases",
-          "group": "langchain",
-          "trust": "official",
-          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
-          "title": "LangChain Releases: langchain-openai==1.8.9",
-          "published_at": "2026-12-12T00:52:04Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "Changes since langchain-openai==1.8.8 test(openai): pin `test_tool_use` to Chat Completions (#42427) test(openai): replace retired gpt-5-nano integration model (#42426) release(openai): 1.8.9 (#42424) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) feat(openai): require a finish signal by default on OpenAI's own API (#42351)",
           "event_at": null,
           "supporting": []
         }
@@ -1490,7 +1490,7 @@
     "langgraph": {
       "etag": "W/\"ca02914d459268c943dc27049820f35b9f9510ca74d25058fa040de9453e8f28\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1532,11 +1532,45 @@
       "verified": 30
     },
     "litellm": {
-      "etag": "W/\"228008ada770577b6057c21ab3280e8b40648f4ce1c0db75d966001f595f9732\"",
+      "etag": "W/\"4c693b4ade36ab8f2ebd3dac0b4c8299848b44cd932215f972d21c98510075d8\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "e556efe7a5e36f5a0f48",
+          "source_id": "litellm",
+          "source_name": "LiteLLM Releases",
+          "group": "berriai",
+          "trust": "official",
+          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.5",
+          "title": "LiteLLM Releases: v1.113.5",
+          "published_at": "2026-12-15T04:05:24Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.5 ``` Same command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images ## What's new in 1.113.5 13 PRs. 1 a",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "5c2609c4f8340c60db86",
+          "source_id": "litellm",
+          "source_name": "LiteLLM Releases",
+          "group": "berriai",
+          "trust": "official",
+          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.7",
+          "title": "LiteLLM Releases: v1.112.7",
+          "published_at": "2026-12-15T03:32:16Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.7 ``` Same command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images ## What's new in 1.112.7 10 PRs. 1 a",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "4e5be9533d10f5a25f59",
           "source_id": "litellm",
@@ -1549,7 +1583,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-13T12:31:28.270870Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.4 ``` Same command for `docker.io/litellm/litellm` ## What's new in 1.113.4 6 PRs. 2 changed, 1 improved. No action needed to upgrade #",
           "event_at": null,
           "supporting": []
@@ -1566,7 +1600,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-13T12:31:28.270870Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.6 ``` Same command for `docker.io/litellm/litellm` ## What's new in 1.112.6 3 PRs. 1 changed. No action needed to upgrade ### Changes -",
           "event_at": null,
           "supporting": []
@@ -1583,42 +1617,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-13T12:31:28.270870Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "56333e0cbba5454fe519",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.3",
-          "title": "LiteLLM Releases: v1.113.3",
-          "published_at": "2026-12-12T04:39:42Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-13T12:31:28.270870Z",
-          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.3 ``` Same command for `docker.io/litellm/litellm` ## What's new in 1.113.3 23 PRs. 1 added, 4 fixed, 2 changed, 3 improved. 3 need act",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "a4e5f28f37b11beb3568",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.5",
-          "title": "LiteLLM Releases: v1.112.5",
-          "published_at": "2026-12-12T04:18:52Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-13T12:31:28.270870Z",
-          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.5 ``` Same command for `docker.io/litellm/litellm` ## What's new in 1.112.5 8 PRs. 1 fixed, 2 changed. 2 need action ### Action require",
           "event_at": null,
           "supporting": []
         }
@@ -1671,7 +1671,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, al",
           "event_at": null,
           "supporting": []
@@ -1688,7 +1688,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow i",
           "event_at": null,
           "supporting": []
@@ -1705,7 +1705,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model upda",
           "event_at": null,
           "supporting": []
@@ -1715,8 +1715,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1797293332\"",
-      "modified": "Tue, 15 Dec 2026 00:08:52 GMT",
+      "etag": "\"1797336614\"",
+      "modified": "Tue, 15 Dec 2026 12:10:14 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1732,7 +1732,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
           "event_at": null,
           "supporting": []
@@ -1742,11 +1742,62 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"c2afc88d7c9a6fd2529c16a2491efc7f\"",
-      "modified": "Tue, 15 Dec 2026 00:11:21 GMT",
+      "etag": "W/\"9512e5649589509931fc39abe9f327f4\"",
+      "modified": "Tue, 15 Dec 2026 12:24:25 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "b9a90148188fac143f35",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "published_at": "2026-12-15T12:24:20Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "49ed5ffadecc759239e3",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "published_at": "2026-12-15T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "c2212ada8cb53f000789",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "published_at": "2026-12-15T00:46:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "e818a8ac823d6cfca177",
           "source_id": "techcrunch-ai",
@@ -1759,7 +1810,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Perplexity's pivot to enterprise AI is working.",
           "event_at": null,
           "supporting": []
@@ -1776,7 +1827,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
           "event_at": null,
           "supporting": []
@@ -1793,7 +1844,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
           "event_at": null,
           "supporting": []
@@ -1810,7 +1861,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
           "event_at": null,
           "supporting": []
@@ -1827,7 +1878,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
           "event_at": null,
           "supporting": []
@@ -1844,7 +1895,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
           "event_at": null,
           "supporting": []
@@ -1861,7 +1912,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
           "event_at": null,
           "supporting": []
@@ -1878,7 +1929,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
           "event_at": null,
           "supporting": []
@@ -1895,59 +1946,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "448c1ad557ea839cd771",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-          "title": "Google may have paused its work with data-labeling startup Mercor",
-          "published_at": "2026-12-12T20:50:56Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "fc7346e1d133e05a00a1",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "published_at": "2026-12-12T18:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "2137846223283e0704ba",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "published_at": "2026-12-12T17:27:55Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
           "event_at": null,
           "supporting": []
         }
@@ -1967,7 +1967,7 @@
     "ars": {
       "etag": "\"a02b54e2bd87914e68197e26a415fac8\"",
       "modified": "Mon, 14 Dec 2026 22:34:45 GMT",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -2179,11 +2179,45 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"b5a06b14eaf6219b1543fa78b1a2e877\"",
+      "etag": "W/\"b5ace5ae2ef8278230d63def320b9ecb\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "26b95f4dad397c21d6ec",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+          "title": "In 2026, AI entertainment was still too sloppy for its own good",
+          "published_at": "2026-12-15T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "02aa10514418946c9052",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+          "published_at": "2026-12-15T11:30:59Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "29af788cd2ea3f59e35a",
           "source_id": "theverge-ai",
@@ -2196,7 +2230,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
           "event_at": null,
           "supporting": []
@@ -2213,7 +2247,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
           "event_at": null,
           "supporting": []
@@ -2230,7 +2264,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
           "event_at": null,
           "supporting": []
@@ -2247,7 +2281,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
           "event_at": null,
           "supporting": []
@@ -2264,7 +2298,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
           "event_at": null,
           "supporting": []
@@ -2281,7 +2315,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
           "event_at": null,
           "supporting": []
@@ -2298,7 +2332,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
           "event_at": null,
           "supporting": []
@@ -2315,42 +2349,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "145f5dd3b2f3ae577dae",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "published_at": "2026-12-12T17:24:57Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "a9c456a3b56e835a632b",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-          "title": "AI fan films have none of their low-budget predecessors’ human charm",
-          "published_at": "2026-12-12T12:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
           "event_at": null,
           "supporting": []
         }
@@ -2365,6 +2365,23 @@
       "error_code": "",
       "items": [
         {
+          "id": "1be054a2f30f3a305e21",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+          "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+          "published_at": "2026-12-15T10:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "07246117de74ff0116e0",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -2376,7 +2393,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
           "event_at": null,
           "supporting": []
@@ -2393,7 +2410,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
           "event_at": null,
           "supporting": []
@@ -2410,7 +2427,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
           "event_at": null,
           "supporting": []
@@ -2427,7 +2444,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
           "event_at": null,
           "supporting": []
@@ -2444,7 +2461,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
           "event_at": null,
           "supporting": []
@@ -2461,25 +2478,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "4aa9280d344fdd8909b4",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-          "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-          "published_at": "2026-12-12T10:30:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
           "event_at": null,
           "supporting": []
         }
@@ -2711,29 +2711,116 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"6bfd78d5800599543105f01d864e39c2\"",
+      "etag": "W/\"b91bcc0cc5b71011699116aeea0fb6cc\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [],
-      "discovered": 1,
-      "verified": 1
+      "items": [
+        {
+          "id": "5326e922b692b09c5761",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "title": "Meet the new Gemini agent, built to stay steps ahead",
+          "published_at": "2026-12-14T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Google unveils the Gemini agent and updated Gemini Live to proactively manage errands across apps in one conversation. See what's new. Breadcrumb Home Innovation & AI Products Gemini App Meet the new Gemini agent, built to stay steps ahead x.com Facebook LinkedIn Mail Copy link Gemini can already take on everyday tasks for free in 190+ countries. Today, we're introducing the new Gemini agent in on",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "f8f889064aa8048c4268",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "title": "The biggest upgrade to Gemini Live yet",
+          "published_at": "2026-12-14T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details. Breadcrumb Home Innovation & AI Products Gemini App The biggest upgrade to Gemini Live yet x.com Facebook LinkedIn Mail Copy link Gemini Live can now work on several tasks while you talk, act on what you show it, and finish the job after you hang up. The upgraded Gemini Liv",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "02f5b25d105574f2a3e2",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "title": "Make your own phone widgets with Claude",
+          "published_at": "2026-12-14T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-14",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans. Make your own phone widgets with Claude You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started. Category Product updates P",
+          "event_at": null,
+          "supporting": []
+        }
+      ],
+      "discovered": 7,
+      "verified": 7
     },
     "openai-community": {
       "etag": "",
       "modified": "",
-      "status": "error",
-      "error_code": "http_429",
+      "status": "ok",
+      "error_code": "",
       "items": [],
-      "discovered": 8,
-      "verified": 8
+      "discovered": 7,
+      "verified": 7
     },
     "anthropic-research": {
       "etag": "",
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [],
+      "items": [
+        {
+          "id": "d45b7e372b6c2dbeff67",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "title": "Anthropic Economic Index data release : December 2026",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026. 01 What’s changing Anthropic Economic Index data release : December 2026 01 What’s changing 02 A note on comparing new and past reports 03 How has Claude usage changed over time? 04 Looking ahead Published De",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "aa3f083048a4981c1b18",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "title": "Anthropic Economic Index report : Undercurrents",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing. 01 Key findings Anthropic Economic Index report : Undercurrents Read in PDF 01 Key findings 02 Introduction 03 Labor productivity 04 Evidence from survey respondents 05 Une",
+          "event_at": null,
+          "supporting": []
+        }
+      ],
       "discovered": 10,
       "verified": 10
     },
@@ -2747,11 +2834,96 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"ebab99f7d341a68d6fb66426763e5e89\"",
-      "modified": "Mon, 14 Dec 2026 20:51:56 GMT",
+      "etag": "\"cce4fcb37c17cb9f6140de9092308074\"",
+      "modified": "Tue, 15 Dec 2026 12:24:30 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "d58929319ef49959a339",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+          "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+          "published_at": "2026-12-15T12:11:59Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "5506db31c14a54f60969",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+          "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+          "published_at": "2026-12-15T12:10:55Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "a75b5231805ba1d41bbe",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+          "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+          "published_at": "2026-12-15T11:55:06Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "143d54904044c0998d3e",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+          "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+          "published_at": "2026-12-15T11:45:18Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "db7d0142294b3f03357b",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+          "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+          "published_at": "2026-12-15T11:37:14Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
+          "excerpt": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now make it far easier for others to do the same. The article This developer got a r",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "eee760f0b9e53e342c24",
           "source_id": "decoder",
@@ -2764,7 +2936,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -2781,7 +2953,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The ",
           "event_at": null,
           "supporting": []
@@ -2798,7 +2970,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google's new Gemini ",
           "event_at": null,
           "supporting": []
@@ -2815,7 +2987,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures appeared ",
           "event_at": null,
           "supporting": []
@@ -2832,93 +3004,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "800e7158f6084f66ca4e",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-          "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-          "published_at": "2026-12-14T15:19:57Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from ",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "d05aa76f6960588542cb",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-          "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-          "published_at": "2026-12-14T14:31:53Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "18effd7ead71a35f72a2",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-          "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-          "published_at": "2026-12-14T14:25:40Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "b4877f079bf6b05d0a41",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-          "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-          "published_at": "2026-12-14T11:25:38Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e39bde815e2d2ece8f5c",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-          "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-          "published_at": "2026-12-14T10:25:27Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
-          "excerpt": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
         }
@@ -2944,7 +3031,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
           "event_at": null,
           "supporting": []
@@ -2961,7 +3048,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T00:32:03.673974Z",
+          "collected_at": "2026-12-15T12:31:44.800078Z",
           "excerpt": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
           "event_at": null,
           "supporting": []
@@ -3766,6 +3853,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-15-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -11083,6 +11175,63 @@
       ],
       "versions": [],
       "event_type": "business"
+    },
+    {
+      "id": "aa3f083048a4981c1b18",
+      "issue": "2026-12-15-pm",
+      "cutoff": "2026-12-15T12:30:00Z",
+      "title": "Anthropic Economic Index report : Undercurrents",
+      "urls": [
+        "https://www.anthropic.com/research/economic-index-december-2026-report"
+      ],
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "5326e922b692b09c5761",
+      "issue": "2026-12-15-pm",
+      "cutoff": "2026-12-15T12:30:00Z",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "urls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+      ],
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "eee760f0b9e53e342c24",
+      "issue": "2026-12-15-pm",
+      "cutoff": "2026-12-15T12:30:00Z",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "urls": [
+        "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+      ],
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "release"
+    },
+    {
+      "id": "d7068bbc5c3d4d3d233a",
+      "issue": "2026-12-15-pm",
+      "cutoff": "2026-12-15T12:30:00Z",
+      "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+      "urls": [
+        "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+      ],
+      "entities": [],
+      "versions": [
+        "3.0"
+      ],
+      "event_type": "announcement"
     }
   ]
 }
