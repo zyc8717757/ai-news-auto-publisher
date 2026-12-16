@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-16-am",
+  "revision": 1,
+  "created_at": "2026-12-16T00:32:10.247868Z",
+  "cutoff": "2026-12-16T00:30:00Z",
+  "window_start": "2026-12-14T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "5efddc4eda891ef0d9d4",
+      "title": "Google发布Gemini Decision 2决策模型",
+      "summary": "Google官方宣布推出Gemini Decision 2，定位于前沿决策模型。该模型旨在增强AI在复杂决策场景下的应用能力，属于Google Gemini系列产品线的最新扩展。",
+      "impact": "标志着大语言模型在决策辅助领域的进一步深化，可能提升企业及科研场景的决策效率。",
+      "category": "模型",
+      "score": 80.31,
+      "sources": [
+        {
+          "id": "5efddc4eda891ef0d9d4",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "published_at": "2026-12-15T09:55:26Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google DeepMind发布了前沿决策模型Gemini Decision 2。",
+      "backfill": false
+    },
+    {
+      "id": "f5181232575fa5dec618",
+      "title": "Anthropic采取措施打击滥用Claude进行欺诈招募的行为",
+      "summary": "Anthropic发布官方报告，披露了Claude模型被用于欺诈性招募外国公民参与俄乌战争的行为，并表示已采取相关安全干预措施。该公司致力于构建可靠且可控的AI系统。",
+      "impact": "凸显了大型语言模型在防止恶意诱导和地缘政治滥用方面面临的持续安全挑战。",
+      "category": "安全",
+      "score": 79.64,
+      "sources": [
+        {
+          "id": "f5181232575fa5dec618",
+          "source_id": "anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/security",
+          "title": "Security",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-15",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 来源仅提供日期，时区及准确发布时间未知。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Anthropic发布安全报告，打击了在俄乌战争中利用Claude进行欺诈性招募的行动。",
+      "backfill": true
+    },
+    {
+      "id": "f8f889064aa8048c4268",
+      "title": "Google升级Gemini Live增强AI智能体功能",
+      "summary": "Google宣布对Gemini Live进行重要升级，使其具备AI智能体特性。更新后的功能支持在对话过程中同步处理多项任务，并能根据用户展示的内容采取行动，甚至在通话结束后继续完成相关工作。",
+      "impact": "将对话式AI从单纯的语音交流转化为具有执行力的智能体，提升了人机交互的生产力水平。",
+      "category": "产品",
+      "score": 70.61,
+      "sources": [
+        {
+          "id": "f8f889064aa8048c4268",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "title": "The biggest upgrade to Gemini Live yet",
+          "published_at": "2026-12-14T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google对Gemini Live进行重大升级，增强了后台代理功能，对实际用户体验有直接影响。",
+      "backfill": true
+    },
+    {
+      "id": "6b2e7b3a5c370fec9ac5",
+      "title": "Google推出Lyria 4音乐生成模型",
+      "summary": "Google发布最新音乐生成AI模型Lyria 4。该模型支持在生成歌曲前构建详细结构，包括节拍(BPM)、乐器、风格、歌词及各章节的时间轴。用户可针对特定章节进行精准修订，而非全曲重构。",
+      "impact": "从自动生成向协同创作转变，为音乐制作人提供了更高程度的创意控制权和可编辑性。",
+      "category": "产品",
+      "score": 74.28,
+      "sources": [
+        {
+          "id": "6b2e7b3a5c370fec9ac5",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "published_at": "2026-12-15T18:01:30Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "17ed63382734bfc3ef5c",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+          "published_at": "2026-12-15T18:12:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google DeepMind发布Lyria 4，将音乐生成演进为协同创作。",
+      "backfill": false
+    },
+    {
+      "id": "470c3da240f30e89a189",
+      "title": "NVIDIA推出Kumo-Labs表格预测模型",
+      "summary": "NVIDIA发布Kumo-Labs表格语言预测模型。该模型旨在将表格数据的上下文学习能力引入大语言模型（LLM），以提升AI对结构化表格数据的理解与预测能力。",
+      "impact": "强化了LLM处理复杂结构化数据的能力，有望提升AI在金融、物流及数据分析领域的应用准确度。",
+      "category": "模型",
+      "score": 81.48,
+      "sources": [
+        {
+          "id": "470c3da240f30e89a189",
+          "source_id": "huggingface",
+          "source_name": "Hugging Face",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "published_at": "2026-12-15T18:00:53Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Nvidia推出了Kumo-Labs表格语言预测模型，将表格上下文学习引入大模型。",
+      "backfill": false
+    },
+    {
+      "id": "e86aae62215a24bc76a7",
+      "title": "OpenAI利用GPT-6 Cyber评估NGINX漏洞",
+      "summary": "OpenAI官方发布消息称，利用GPT-6 Cyber和动态怪异机器编程（Dynamic Weird Machine Programming）技术，对NGINX HTTP/2漏洞进行了评估。研究表明，部分漏洞的可利用性可能高于此前预期。",
+      "impact": "可能改变业界对软件漏洞可利用性的评估标准，提升对自动化安全测试的重视程度。",
+      "category": "安全",
+      "score": 75.18,
+      "sources": [
+        {
+          "id": "e86aae62215a24bc76a7",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "title": "Dynamic Weird Machine Programming",
+          "published_at": "2026-12-15T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI使用GPT-6 Cyber评估NGINX漏洞，展示了AI在安全漏洞分析中的应用。",
+      "backfill": false
+    },
+    {
+      "id": "6043eb3673f217d24592",
+      "title": "英伟达据悉暂停向中国市场供应部分AI芯片",
+      "summary": "据媒体报道，尽管当前美国出口管制法律允许，英伟达目前已暂停向中国供应多款人工智能芯片。相关机构尚未披露具体停供芯片型号及暂停原因。",
+      "impact": "或将对中国市场AI算力供应产生影响，引发供应链稳定性担忧。",
+      "category": "商业",
+      "score": 59.06,
+      "sources": [
+        {
+          "id": "6043eb3673f217d24592",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "published_at": "2026-12-15T15:11:14Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "报道未说明具体停供型号及背后的决策原因。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Nvidia暂停向中国出口符合合规要求的芯片，涉及重大地缘政策与商业供应变动，对全球AI硬件供应链有深远影响。",
+      "backfill": false
+    },
+    {
+      "id": "33ce7db039e7be2e8746",
+      "title": "Deepseek V4.1 Flash 1214在黑盒竞技场登顶",
+      "summary": "据报道，Deepseek V4.1 Flash 1214模型在Blackbox Arena排行榜中位列第一。该开放权重模型在100项黑客任务中成功解决37项，优于Amazon的Ergo 1.0与Anthropic的Claude Opus 5。其单次解决方案成本为1.08美元，且未因安全原因拒绝任何请求。",
+      "impact": "展示了高性能模型在低成本下的竞争优势，同时也引发了关于模型安全防御机制的讨论。",
+      "category": "模型",
+      "score": 67.65,
+      "sources": [
+        {
+          "id": "33ce7db039e7be2e8746",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+          "title": "Deepseek's newest model beat rivals on hacking performance and price",
+          "published_at": "2026-12-15T18:47:30Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "模型未拒绝任何安全请求的安全性评估可能存在争议。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "deepseek"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "DeepSeek发布新模型，在黑客任务评测中表现出色且具备极高的性价比，行业关注度高。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
