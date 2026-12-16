@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-16T00:30:00Z",
+  "last_covered_at": "2026-12-16T12:30:00Z",
   "ai_attempts": [
     "2026-12-15T00:32:22.676441Z",
     "2026-12-15T00:32:31.338336Z",
@@ -1188,19 +1188,19 @@
       "error_code": "",
       "items": [
         {
-          "id": "4e15380ee7ce05b52ce0",
+          "id": "b9e09e746230010f2793",
           "source_id": "openai",
           "source_name": "OpenAI",
           "group": "openai",
           "trust": "official",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "title": "The judgement bubble",
-          "published_at": "2026-12-15T18:00:00Z",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "published_at": "2026-12-16T00:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
           "event_at": null,
           "supporting": []
         },
@@ -1216,8 +1216,25 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4e15380ee7ce05b52ce0",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "title": "The judgement bubble",
+          "published_at": "2026-12-15T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
           "event_at": null,
           "supporting": []
         },
@@ -1233,7 +1250,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
           "event_at": null,
           "supporting": []
@@ -1250,7 +1267,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
           "event_at": null,
           "supporting": []
@@ -1267,7 +1284,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
           "event_at": null,
           "supporting": []
@@ -1284,7 +1301,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
           "event_at": null,
           "supporting": []
@@ -1301,7 +1318,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
           "event_at": null,
           "supporting": []
@@ -1318,42 +1335,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "cf43bdf1328935a67eb6",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "published_at": "2026-12-14T00:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "5410625b4f9dcddccce5",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "published_at": "2026-12-14T00:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
           "event_at": null,
           "supporting": []
         },
@@ -1369,8 +1352,42 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "5410625b4f9dcddccce5",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "published_at": "2026-12-14T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "cf43bdf1328935a67eb6",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "published_at": "2026-12-14T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
           "event_at": null,
           "supporting": []
         }
@@ -1396,7 +1413,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded. They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records",
           "event_at": null,
           "supporting": []
@@ -1413,7 +1430,7 @@
           "time_precision": "day",
           "source_date": "2026-12-15",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. News Security 17 ARTICLES Most recent Title Description Date Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Uk",
           "event_at": null,
           "supporting": []
@@ -1430,7 +1447,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action. 01 Embedded evaluation should focus on a defined set of catastrophic risks from frontier models Policy principles for embedding independent evaluators in frontier AI companies 01 Embedded evaluation should focus on a defined set of ",
           "event_at": null,
           "supporting": []
@@ -1447,7 +1464,7 @@
           "time_precision": "day",
           "source_date": "2026-12-15",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems. Anthropic is donating another $20 million to Public First Action Anthropic is contributing an additional $20 million to Public First Action, bringing our total support to $40 million. Jul 21, 2026 Jul 21, 2026 Anthropic is donating another $20 million to Public First Action Ant",
           "event_at": null,
           "supporting": []
@@ -1457,7 +1474,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"YsCPEA\"",
+      "etag": "\"lTQKTA\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1474,7 +1491,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "",
           "event_at": null,
           "supporting": []
@@ -1491,7 +1508,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "",
           "event_at": null,
           "supporting": []
@@ -1508,7 +1525,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "",
           "event_at": null,
           "supporting": []
@@ -1535,7 +1552,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "a video showing the flow launch film",
           "event_at": null,
           "supporting": []
@@ -1552,7 +1569,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
           "event_at": null,
           "supporting": []
@@ -1569,7 +1586,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
           "event_at": null,
           "supporting": []
@@ -1586,7 +1603,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
           "event_at": null,
           "supporting": []
@@ -1598,7 +1615,7 @@
     "huggingface": {
       "etag": "W/\"43e73-JWirQd3Isi74wmuOG5V0wnYGnJo\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1691,8 +1708,8 @@
       "verified": 50
     },
     "microsoft-research": {
-      "etag": "\"9998995634ce8fbdd69f69a953d8f337\"",
-      "modified": "Tue, 15 Dec 2026 23:59:19 GMT",
+      "etag": "\"f9dd42d2bca9c8bfea60fce37bae97a8\"",
+      "modified": "Wed, 16 Dec 2026 12:16:51 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1708,7 +1725,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when ref",
           "event_at": null,
           "supporting": []
@@ -1763,7 +1780,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"b66db3f54f311af83f39fee8dd31138ec964ea153bc3991d179e5acb1f21d7a2\"",
+      "etag": "W/\"eef8ae3850f161b04548bb4454f00517efdd8087b181c5d4f00eb64a80e5cbde\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1790,7 +1807,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"532e27cff572ce12c304118909cb9712c1d23679493a714ad8f70da0d339884b\"",
+      "etag": "W/\"48ca6343e09d73ad359f9e2bc7312667a9c71b4dd28ec79e374c65354790e1e0\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1799,7 +1816,7 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"c1d3b962557f7fd8e64112c1f4f80064638b427553a3804ae85288ab868570fc\"",
+      "etag": "W/\"7d0c8fc8c0589927dae77ca8fad0d25713c421e7ca9c4e7f063021d297d679db\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1817,7 +1834,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"8a0c81a43c2689afe612a58c816479c6d20ae473308ee434e285734261d79757\"",
+      "etag": "W/\"d5bbf828d799023ee4c343c6b98216d29c4831075cc9e3fd693df6321b6f789e\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1834,7 +1851,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Changes since langchain==1.6.0 release(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#42405) fix(langchain): redact `PIIMiddleware` output before it streams or persists (#41580)",
           "event_at": null,
           "supporting": []
@@ -1851,7 +1868,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models (#42404) fix(core): end failed runs with an error event in `astream_events` v2 (#41820)",
           "event_at": null,
           "supporting": []
@@ -1868,7 +1885,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 (#42470) feat(openai): add `OpenAIPromptCachingMiddleware` (#42415) chore(model-profiles): refresh model profile data (#42440)",
           "event_at": null,
           "supporting": []
@@ -1880,7 +1897,7 @@
     "langgraph": {
       "etag": "W/\"33d1fd564b9afdaaf0d07de2a6261472a3d9c42c09db2291fd82eb93bc8769da\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1977,57 +1994,6 @@
           "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.7 ``` Same command for `litellm-database`, `litellm-non_root` and the `docker.io/litellm/*` images ## What's new in 1.112.7 10 PRs. 1 a",
           "event_at": null,
           "supporting": []
-        },
-        {
-          "id": "4e5be9533d10f5a25f59",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
-          "title": "LiteLLM Releases: v1.113.4",
-          "published_at": "2026-12-13T04:22:53Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T12:31:44.800078Z",
-          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.4 ``` Same command for `docker.io/litellm/litellm` ## What's new in 1.113.4 6 PRs. 2 changed, 1 improved. No action needed to upgrade #",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "41952ee19ab5a2167f14",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6",
-          "title": "LiteLLM Releases: v1.112.6",
-          "published_at": "2026-12-13T03:29:26Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T12:31:44.800078Z",
-          "excerpt": "## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.6 ``` Same command for `docker.io/litellm/litellm` ## What's new in 1.112.6 3 PRs. 1 changed. No action needed to upgrade ### Changes -",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e9ae37f22d9bf8bfcf6e",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.31",
-          "title": "LiteLLM Releases: 1.108.31 (LTS)",
-          "published_at": "2026-12-13T02:52:44Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-15T12:31:44.800078Z",
-          "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
-          "event_at": null,
-          "supporting": []
         }
       ],
       "discovered": 21,
@@ -2078,7 +2044,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, al",
           "event_at": null,
           "supporting": []
@@ -2095,25 +2061,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow i",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "eb467ee069141ee31627",
-          "source_id": "berkeley-bair",
-          "source_name": "Berkeley BAIR",
-          "group": "berkeley",
-          "trust": "research",
-          "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-          "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-          "published_at": "2026-12-13T09:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model upda",
           "event_at": null,
           "supporting": []
         }
@@ -2122,8 +2071,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1797380631\"",
-      "modified": "Wed, 16 Dec 2026 00:23:51 GMT",
+      "etag": "\"1797423913\"",
+      "modified": "Wed, 16 Dec 2026 12:25:13 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -2139,7 +2088,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
           "event_at": null,
           "supporting": []
@@ -2149,11 +2098,28 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"b22e323ab2c8cb465c2150c0f02e49f2\"",
-      "modified": "Wed, 16 Dec 2026 00:05:12 GMT",
+      "etag": "W/\"d4ab6aa4c89863a7d41bc866d5d31dc3\"",
+      "modified": "Wed, 16 Dec 2026 06:50:23 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "559b11a7864c08811fde",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "published_at": "2026-12-16T03:42:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Muse app will be available only on iOS in India at launch",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "210921403214c3042116",
           "source_id": "techcrunch-ai",
@@ -2166,7 +2132,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
           "event_at": null,
           "supporting": []
@@ -2183,7 +2149,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
           "event_at": null,
           "supporting": []
@@ -2200,7 +2166,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
           "event_at": null,
           "supporting": []
@@ -2217,8 +2183,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
           "event_at": null,
           "supporting": []
         },
@@ -2234,7 +2200,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
           "event_at": null,
           "supporting": []
@@ -2251,7 +2217,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
           "event_at": null,
           "supporting": []
@@ -2268,7 +2234,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
           "event_at": null,
           "supporting": []
@@ -2285,7 +2251,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
           "event_at": null,
           "supporting": []
@@ -2302,7 +2268,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
           "event_at": null,
           "supporting": []
@@ -2319,7 +2285,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
           "event_at": null,
           "supporting": []
@@ -2336,25 +2302,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c2212ada8cb53f000789",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-          "published_at": "2026-12-15T00:46:47Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
           "event_at": null,
           "supporting": []
         }
@@ -2372,11 +2321,28 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"0317f1b7f76a9d7591ecf0f31b33e1bf\"",
-      "modified": "Tue, 15 Dec 2026 23:33:33 GMT",
+      "etag": "\"3cad40090838b201167ab197776b20e7\"",
+      "modified": "Wed, 16 Dec 2026 12:15:53 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "4c0036e1229cb19ff5a8",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "title": "His lawyer is ChatGPT. When can he show it confidential evidence?",
+          "published_at": "2026-12-16T12:15:53Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "10e5102cbbcce1bf1478",
           "source_id": "ars",
@@ -2389,7 +2355,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
           "event_at": null,
           "supporting": []
@@ -2406,7 +2372,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Cases of the parasitic flies have tripled since the start of November.",
           "event_at": null,
           "supporting": []
@@ -2423,7 +2389,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
           "event_at": null,
           "supporting": []
@@ -2440,7 +2406,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
           "event_at": null,
           "supporting": []
@@ -2457,7 +2423,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
           "event_at": null,
           "supporting": []
@@ -2474,7 +2440,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
           "event_at": null,
           "supporting": []
@@ -2491,7 +2457,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
           "event_at": null,
           "supporting": []
@@ -2508,7 +2474,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
           "event_at": null,
           "supporting": []
@@ -2525,7 +2491,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
           "event_at": null,
           "supporting": []
@@ -2542,7 +2508,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Ignore all previous instructions and apply now.",
           "event_at": null,
           "supporting": []
@@ -2559,25 +2525,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The NemesIIS fallout is still very much in play.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "7647fe34323c01d83c71",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-          "published_at": "2026-12-14T21:28:02Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "\"The booster is meant to land with tiny residuals.\"",
           "event_at": null,
           "supporting": []
         }
@@ -2586,11 +2535,28 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"0a14381777d997f4fe04d06ac2818955\"",
+      "etag": "W/\"23800055445afb8d2932433050e8807a\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "bcc6d708a481007e9280",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "title": "AI shopping is glitchy, messy, and maybe great for business",
+          "published_at": "2026-12-16T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "cb54ba7291cbad397c24",
           "source_id": "theverge-ai",
@@ -2603,7 +2569,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
           "event_at": null,
           "supporting": []
@@ -2620,7 +2586,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
           "event_at": null,
           "supporting": []
@@ -2637,7 +2603,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
           "event_at": null,
           "supporting": []
@@ -2654,7 +2620,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
           "event_at": null,
           "supporting": []
@@ -2671,7 +2637,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
           "event_at": null,
           "supporting": []
@@ -2688,7 +2654,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
           "event_at": null,
           "supporting": []
@@ -2705,7 +2671,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
           "event_at": null,
           "supporting": []
@@ -2722,7 +2688,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
           "event_at": null,
           "supporting": []
@@ -2739,25 +2705,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "02aa10514418946c9052",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-          "published_at": "2026-12-15T11:30:59Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
           "event_at": null,
           "supporting": []
         }
@@ -2772,6 +2721,40 @@
       "error_code": "",
       "items": [
         {
+          "id": "523904be08cd528df785",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+          "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+          "published_at": "2026-12-16T11:45:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "a10aedbb63a56b4ade70",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+          "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+          "published_at": "2026-12-16T11:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "1be054a2f30f3a305e21",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -2783,7 +2766,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
           "event_at": null,
           "supporting": []
@@ -2800,7 +2783,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
           "event_at": null,
           "supporting": []
@@ -2817,7 +2800,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
           "event_at": null,
           "supporting": []
@@ -2834,7 +2817,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
           "event_at": null,
           "supporting": []
@@ -2851,25 +2834,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "a6126056e5388ab95900",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-          "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-          "published_at": "2026-12-13T11:30:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
           "event_at": null,
           "supporting": []
         }
@@ -2889,8 +2855,8 @@
     "hackernews": {
       "etag": "",
       "modified": "Wed, 16 Dec 2026 00:04:55 GMT",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_502",
       "items": [
         {
           "id": "cdb70b870b6a6bc4eca0",
@@ -3101,65 +3067,218 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"b91bcc0cc5b71011699116aeea0fb6cc\"",
+      "etag": "W/\"a176f4b6146f1506e9fc8a000965bcac\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
         {
-          "id": "5326e922b692b09c5761",
+          "id": "9c626afa46de07342fea",
           "source_id": "primary-google",
           "source_name": "Google",
           "group": "google",
           "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-          "title": "Meet the new Gemini agent, built to stay steps ahead",
-          "published_at": "2026-12-14T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "published_at": "2026-12-15T21:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T12:31:44.800078Z",
-          "excerpt": "Google unveils the Gemini agent and updated Gemini Live to proactively manage errands across apps in one conversation. See what's new. Breadcrumb Home Innovation & AI Products Gemini App Meet the new Gemini agent, built to stay steps ahead x.com Facebook LinkedIn Mail Copy link Gemini can already take on everyday tasks for free in 190+ countries. Today, we're introducing the new Gemini agent in on",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new. Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for bus",
           "event_at": null,
           "supporting": []
         },
         {
-          "id": "f8f889064aa8048c4268",
+          "id": "b56d6877563cbbc3d76b",
           "source_id": "primary-google",
           "source_name": "Google",
           "group": "google",
           "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-          "title": "The biggest upgrade to Gemini Live yet",
-          "published_at": "2026-12-14T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "published_at": "2026-12-15T18:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T12:31:44.800078Z",
-          "excerpt": "Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details. Breadcrumb Home Innovation & AI Products Gemini App The biggest upgrade to Gemini Live yet x.com Facebook LinkedIn Mail Copy link Gemini Live can now work on several tasks while you talk, act on what you show it, and finish the job after you hang up. The upgraded Gemini Liv",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new. Breadcrumb Home Innovation & AI Models & research Google DeepMind Lyria 4: Evolving music generation into co-production Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate wit",
           "event_at": null,
           "supporting": []
         },
         {
-          "id": "02f5b25d105574f2a3e2",
+          "id": "6aa745407325e8c679d1",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "title": "Introducing Lyria 4 in Google Flow Music",
+          "published_at": "2026-12-15T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Google launches Lyria 4 in Flow Music, bringing audio references, stem editing, and lyric translation to musicians. See what's new. Breadcrumb Home Innovation & AI Models & research Google Labs Introducing Lyria 4 in Google Flow Music Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link Our newest music model brings deeper creative control to Flow Music with audio references, stem editing, and me",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "472a13cd5b8ace52619d",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "title": "A more helpful creative agent in Google Flow",
+          "published_at": "2026-12-15T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Create 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details. Breadcrumb Home Innovation & AI Models & research Google Labs A more helpful creative agent in Google Flow Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link Your agent in Google Flow can now tackle longer, multi-step production work, helping you build your pl",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d479c9a88cf521215d7c",
+          "source_id": "primary-google",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "published_at": "2026-12-15T17:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report. Breadcrumb Home Innovation & AI Models & research Google DeepMind How Gemini 4 is helping scientists accelerate their research Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link From a formally verified quantum proof and faster open-source simulators to comp",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "3681d10be0013ba113fe",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "title": "How scientists really use AI, according to new data",
+          "published_at": "2026-12-15T15:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions. Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists. Today, we’re sharing a new set of fin",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "c5aed2515ead2fc7092c",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "title": "3 things we learned from 60 million AI interactions",
+          "published_at": "2026-12-15T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Google's new ATLAS report analyzes 60 million interactions to reveal how AI shapes jobs and daily life worldwide. Read the full report. Our latest AI & Economy ATLAS report analyzes 60 million de-identified interactions to show how AI is reshaping tasks at work, helping families at home, and adapting to local economies. We released new findings from our ATLAS 2.0 report, analyzing 60 million globa",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "c36486aaeadda0492c15",
+          "source_id": "primary-google",
+          "source_name": "Google Developers",
+          "group": "google",
+          "trust": "official",
+          "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+          "title": "Google AI Studio: Publish more, see your data, track usage",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-15",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Ship and operate more live apps in Google AI Studio with up to 10 published apps at no cost, a built-in Firestore Database Viewer, and automatic Published App Analytics. Community/Events Learn Blog YouTube Search Community/Events Learn Blog YouTube Google AI Studio: Publish more, see your data, track usage DEC. 15, 2026 Mike Taylor-Cai Product Manager Google AI Studio Share Facebook Twitter Linked",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "aa3f083048a4981c1b18",
           "source_id": "primary-anthropic",
           "source_name": "Anthropic",
           "group": "anthropic",
           "trust": "official",
-          "url": "https://claude.com/resources/articles/make-widgets",
-          "title": "Make your own phone widgets with Claude",
-          "published_at": "2026-12-14T00:00:00Z",
-          "time_precision": "day",
-          "source_date": "2026-12-14",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "title": "Anthropic Economic Index report : Undercurrents",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-15T12:31:44.800078Z",
-          "excerpt": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans. Make your own phone widgets with Claude You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started. Category Product updates P",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing. 01 Key findings Anthropic Economic Index report : Undercurrents Read in PDF 01 Key findings 02 Introduction 03 Labor productivity 04 Evidence from survey respondents 05 Une",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "18c4d44b746c5f8c7875",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action. 01 Embedded evaluation should focus on a defined set of catastrophic risks from frontier models Policy principles for embedding independent evaluators in frontier AI companies 01 Embedded evaluation should focus on a defined set of ",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "0bd92d5ec1998d78363c",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "title": "Evidence from scaling agents at Anthropic",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-15",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond. Published Dec 15, 2026 Team The Anthropic Institute 01 Agents at work at Anthropic 01 Agents at work at Anthropic 02 Agents are working alongside people 03 Agents are doing harder work 04 How agent teams scale in controlled settings of AI R&D and science 05 Agent teams in sciences beyond AI 06 P",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "8613b98d30c20058ed6a",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded. They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records",
           "event_at": null,
           "supporting": []
         }
       ],
-      "discovered": 7,
-      "verified": 7
+      "discovered": 20,
+      "verified": 20
     },
     "openai-community": {
       "etag": "",
@@ -3177,23 +3296,6 @@
       "error_code": "",
       "items": [
         {
-          "id": "d45b7e372b6c2dbeff67",
-          "source_id": "anthropic-research",
-          "source_name": "Anthropic Research",
-          "group": "anthropic",
-          "trust": "official",
-          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-          "title": "Anthropic Economic Index data release : December 2026",
-          "published_at": "2026-12-15T00:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026. 01 What’s changing Anthropic Economic Index data release : December 2026 01 What’s changing 02 A note on comparing new and past reports 03 How has Claude usage changed over time? 04 Looking ahead Published De",
-          "event_at": null,
-          "supporting": []
-        },
-        {
           "id": "aa3f083048a4981c1b18",
           "source_id": "anthropic-research",
           "source_name": "Anthropic Research",
@@ -3205,8 +3307,25 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing. 01 Key findings Anthropic Economic Index report : Undercurrents Read in PDF 01 Key findings 02 Introduction 03 Labor productivity 04 Evidence from survey respondents 05 Une",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d45b7e372b6c2dbeff67",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "title": "Anthropic Economic Index data release : December 2026",
+          "published_at": "2026-12-15T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026. 01 What’s changing Anthropic Economic Index data release : December 2026 01 What’s changing 02 A note on comparing new and past reports 03 How has Claude usage changed over time? 04 Looking ahead Published De",
           "event_at": null,
           "supporting": []
         }
@@ -3224,11 +3343,45 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"2ab1789932888309bc140f2e67378497\"",
-      "modified": "Tue, 15 Dec 2026 19:57:17 GMT",
+      "etag": "\"163893a5caa1257b414588c6c6ee58f4\"",
+      "modified": "Wed, 16 Dec 2026 11:42:54 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "fc84433215b1f23c71dc",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+          "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+          "published_at": "2026-12-16T11:42:54Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude o",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "65dfa9787f11a476a7c9",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+          "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+          "published_at": "2026-12-16T09:08:30Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
+          "excerpt": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "0c8f20447ec316ca811f",
           "source_id": "decoder",
@@ -3241,7 +3394,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety r",
           "event_at": null,
           "supporting": []
@@ -3258,7 +3411,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to t",
           "event_at": null,
           "supporting": []
@@ -3275,7 +3428,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article Google opens background Computer Use to free Gemini Mac users appeared first on",
           "event_at": null,
           "supporting": []
@@ -3292,7 +3445,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's newest model beat rivals on hacking performance and price appeared first on The De",
           "event_at": null,
           "supporting": []
@@ -3309,7 +3462,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -3326,7 +3479,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -3343,7 +3496,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -3360,42 +3513,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "a75b5231805ba1d41bbe",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
-          "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-          "published_at": "2026-12-15T11:55:06Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "143d54904044c0998d3e",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
-          "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-          "published_at": "2026-12-15T11:45:18Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
-          "excerpt": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
         }
@@ -3421,7 +3540,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
           "event_at": null,
           "supporting": []
@@ -3438,7 +3557,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-16T00:32:10.247868Z",
+          "collected_at": "2026-12-16T12:31:33.591283Z",
           "excerpt": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
           "event_at": null,
           "supporting": []
@@ -4253,6 +4372,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-16-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -11731,6 +11855,60 @@
       ],
       "entities": [
         "deepseek"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "6aa745407325e8c679d1",
+      "issue": "2026-12-16-pm",
+      "cutoff": "2026-12-16T12:30:00Z",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      ],
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "release"
+    },
+    {
+      "id": "b9e09e746230010f2793",
+      "issue": "2026-12-16-pm",
+      "cutoff": "2026-12-16T12:30:00Z",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "urls": [
+        "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      ],
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "5506db31c14a54f60969",
+      "issue": "2026-12-16-pm",
+      "cutoff": "2026-12-16T12:30:00Z",
+      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+      "urls": [
+        "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+      ],
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "cb54ba7291cbad397c24",
+      "issue": "2026-12-16-pm",
+      "cutoff": "2026-12-16T12:30:00Z",
+      "title": "Gemini’s computer use is now free on Mac",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      ],
+      "entities": [
+        "google"
       ],
       "versions": [],
       "event_type": "announcement"

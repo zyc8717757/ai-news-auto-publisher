@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-16-pm",
+  "revision": 1,
+  "created_at": "2026-12-16T12:31:33.591283Z",
+  "cutoff": "2026-12-16T12:30:00Z",
+  "window_start": "2026-12-14T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "6aa745407325e8c679d1",
+      "title": "谷歌推出音乐生成模型 Lyria 4",
+      "summary": "谷歌在 Google Flow Music 中推出了最新的音乐生成模型 Lyria 4。该模型支持音频参考上传、分轨编辑以及旋律保持的歌词翻译功能，旨在为音乐创作人提供更精准的控制力。",
+      "impact": "增强了 AI 生成音乐的创作控制维度，推动音乐自动化生产流程的专业化。",
+      "category": "模型",
+      "score": 69.55,
+      "sources": [
+        {
+          "id": "6aa745407325e8c679d1",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "title": "Introducing Lyria 4 in Google Flow Music",
+          "published_at": "2026-12-15T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google发布音乐生成模型Lyria 4并集成至Google Flow Music，带来更精准的音频控制。",
+      "backfill": false
+    },
+    {
+      "id": "b9e09e746230010f2793",
+      "title": "德国电信应用 OpenAI 技术实现通话实时翻译",
+      "summary": "德国电信宣布利用 OpenAI 模型及 Codex 技术，为其电话通信服务构建实时 AI 翻译功能。该方案旨在打破语言障碍，通过人工智能技术加速通信领域的服务创新。",
+      "impact": "提升了跨语言通信的便捷性，展示了大型语言模型在实时交互场景的商业应用落地。",
+      "category": "商业",
+      "score": 69.37,
+      "sources": [
+        {
+          "id": "b9e09e746230010f2793",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "published_at": "2026-12-16T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "德意志电信与OpenAI合作利用模型与Codex构建实时AI语音翻译，具有重要商业应用价值。",
+      "backfill": false
+    },
+    {
+      "id": "5506db31c14a54f60969",
+      "title": "英伟达停止向中国出口部分合规 AI 芯片",
+      "summary": "据媒体报道，英伟达已暂停向中国出口四款 AI 芯片。值得注意的是，这些芯片此前均被认为符合美国出口管制规定。目前关于停运的具体细节和背景尚不明确。",
+      "impact": "可能对中国相关领域的 AI 算力获取与供应链稳定性产生潜在影响。",
+      "category": "安全",
+      "score": 57.28,
+      "sources": [
+        {
+          "id": "5506db31c14a54f60969",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+          "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+          "published_at": "2026-12-15T12:10:55Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "报道未说明芯片的具体型号以及导致停运的具体原因与合规评估标准。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Nvidia暂停向中国出口特定合规芯片，对全球AI硬件供应链及大模型训练资源配置产生重大影响。",
+      "backfill": true
+    },
+    {
+      "id": "cb54ba7291cbad397c24",
+      "title": "macOS 版 Gemini 开放计算机操作功能",
+      "summary": "谷歌宣布 macOS 版 Gemini 应用现已支持免费使用“计算机操作”功能。该功能允许 Gemini 在后台执行重复性桌面任务，如从 PDF 文档中提取参数并自动填充网页，用户可通过实时预览窗口进行监视。",
+      "impact": "显著提升了 AI 桌面助手自动化处理繁琐工作的效率，降低了用户使用门槛。",
+      "category": "产品",
+      "score": 57.87,
+      "sources": [
+        {
+          "id": "cb54ba7291cbad397c24",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "title": "Gemini’s computer use is now free on Mac",
+          "published_at": "2026-12-15T21:45:14Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google 在 Mac 端向所有用户免费开放 Gemini 的电脑使用（Computer Use）功能。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
