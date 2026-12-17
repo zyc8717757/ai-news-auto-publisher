@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-17-am",
+  "revision": 1,
+  "created_at": "2026-12-17T00:31:27.754284Z",
+  "cutoff": "2026-12-17T00:30:00Z",
+  "window_start": "2026-12-15T00:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "619072dbee2157b2aeef",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.35,
+      "sources": [
+        {
+          "id": "ebba7d7b1d91adf38a1c",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "published_at": "2026-12-16T16:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "ec20092f3711ddfada3f",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "published_at": "2026-12-16T16:00:35Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "3c21eefd68205009f49c",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "published_at": "2026-12-16T22:01:11Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "cf427f988965fe4f79ce",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 50.97,
+      "sources": [
+        {
+          "id": "cf427f988965fe4f79ce",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "published_at": "2026-12-16T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "1b15cdfebb47abed1255",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 50.32,
+      "sources": [
+        {
+          "id": "1b15cdfebb47abed1255",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "published_at": "2026-12-16T15:54:58Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
