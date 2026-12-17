@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-17-pm",
+  "revision": 1,
+  "created_at": "2026-12-17T12:31:52.659133Z",
+  "cutoff": "2026-12-17T12:30:00Z",
+  "window_start": "2026-12-15T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "af4deafa68a1c5cf0931",
+      "title": "谷歌发布 Gemini Live 1 与 Gemini Live Duplex 1 模型",
+      "summary": "谷歌 DeepMind 宣布推出 Gemini Live 1 与 Gemini Live Duplex 1 模型。Gemini Live Duplex 1 作为全双工模型，具备同时进行音视频感知、监听与对话的能力；Gemini Live 1 则侧重于提升生产引擎的全球规模化服务能力。两款模型均基于低延迟的视听对话基础构建。",
+      "impact": "强化了实时音视频交互体验，并提升了模型在大规模生产环境下的响应与处理能力。",
+      "category": "模型",
+      "score": 73.0,
+      "sources": [
+        {
+          "id": "f2fa605e58ec3ccf4577",
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "published_at": "2026-12-16T20:03:38Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "82c960500bae17b2a702",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "published_at": "2026-12-16T20:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "a51091842cf32d864f2b",
+          "source_id": "primary-google",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "title": "Gemini Live Duplex 1",
+          "published_at": null,
+          "time_precision": "unknown",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 无明显不确定性。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google 发布 Gemini Live 1 与 Gemini Live Duplex 1，支持实时全双工音视频对话，具有重大产品与技术影响。",
+      "backfill": false
+    },
+    {
+      "id": "910b46d4e4e0c502b989",
+      "title": "Google就隐私问题达成10亿美元和解并调整AI搜索策略",
+      "summary": "Google因违反儿童在线隐私规定与美国联邦贸易委员会（FTC）达成和解，支付金额为10亿美元。FTC指控该公司在未获家长同意的情况下，为13岁以下儿童账号启用了Gemini聊天机器人。Google随后承诺将允许学校和家长选择不使用AI功能的搜索版本。",
+      "impact": "促使Google调整面向未成年用户的AI产品合规策略，并引发行业对AI产品隐私合规性的关注。",
+      "category": "安全",
+      "score": 62.23,
+      "sources": [
+        {
+          "id": "910b46d4e4e0c502b989",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+          "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+          "published_at": "2026-12-17T10:49:51Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google因儿童隐私违规与FTC达成10亿美元和解，并将允许学校选择无AI版本的Google Search，属于重大安全与隐私政策事件。",
+      "backfill": false
+    },
+    {
+      "id": "a83989d24ba1f71063a5",
+      "title": "报告称价值12亿美元的Nvidia Blackwell Ultra芯片违规流入中国",
+      "summary": "相关报告指出，存在一条经由台湾的走私链条，将价值至少12亿美元的Nvidia Blackwell Ultra芯片运往中国，而这些产品受到严格的出口禁令限制。报告同时提到美国商务部在长达13个月内未将任何企业纳入制裁名单，相关涉事方对此予以否认，并准备出席参议院听证会。",
+      "impact": "揭示了AI高端芯片出口管制政策的执行漏洞，可能导致相关监管措施的进一步收紧。",
+      "category": "商业",
+      "score": 63.05,
+      "sources": [
+        {
+          "id": "a83989d24ba1f71063a5",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+          "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+          "published_at": "2026-12-17T10:27:01Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "涉及走私的指控尚处于报告阶段，相关官员称其为不实消息，具体事实仍待官方调查与听证会结果确认。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [
+        "1.2"
+      ],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "报道披露通过台湾走私价值12亿美元的禁运Nvidia Blackwell Ultra芯片至中国的产业链，属于重大的商业与出口管制事件。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
