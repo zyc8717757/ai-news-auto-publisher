@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-18-pm",
+  "revision": 1,
+  "created_at": "2026-12-18T12:32:03.427014Z",
+  "cutoff": "2026-12-18T12:30:00Z",
+  "window_start": "2026-12-16T12:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "573b9c4505cf02a0f74a",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "summary": "Google is launching a research activation fund to help nine global teams validate AI-generated hypotheses with Gemini. Find out how. Breadcrumb Home Company News Outreach & Initiatives Google.org A new fund to help scientists validate AI-generated ideas Dec 17, 2026 | x.com Facebook LinkedIn Mail Copy link Google.org and Google DeepMind are pairing frontier AI agents with funding to support nine research teams turning bold ideas into real-world scientific discoveries. Leslie Yeh Director, Scient",
+      "impact": "",
+      "category": "来源原文",
+      "score": 78.91,
+      "sources": [
+        {
+          "id": "573b9c4505cf02a0f74a",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+          "title": "A new fund to help scientists validate AI-generated ideas",
+          "published_at": "2026-12-17T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "business",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "95f33533a46c400d557e",
+      "title": "Use quick write in Claude Desktop",
+      "summary": "Quick write lets you hold a key, speak, and have your words typed at your cursor in almost any app. Two more keys ask Claude to write, edit, or answer right where you're working. Quick write is in beta on the Free, Pro, Max, and Ultra plans. You need Claude Desktop 19.28495.0 or later on macOS 14 or later, Windows, or Linux with X11 (Wayland isn't supported). Set up quick write To turn on quick write: In Claude Desktop, go to Settings > Desktop app (or Settings > System , under This computer , i",
+      "impact": "",
+      "category": "来源原文",
+      "score": 67.91,
+      "sources": [
+        {
+          "id": "95f33533a46c400d557e",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+          "title": "Use quick write in Claude Desktop",
+          "published_at": "2026-12-17T20:12:56Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "3872fd4e504b82435447",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+          "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+          "published_at": "2026-12-17T20:02:05Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "afb0093ec886212213fb",
+      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Inte",
+      "impact": "",
+      "category": "来源原文",
+      "score": 58.32,
+      "sources": [
+        {
+          "id": "afb0093ec886212213fb",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+          "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+          "published_at": "2026-12-17T15:06:45Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "35b54e5f8243a43ebd6e",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 48.56,
+      "sources": [
+        {
+          "id": "35b54e5f8243a43ebd6e",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "published_at": "2026-12-17T22:16:36Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "policy",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
