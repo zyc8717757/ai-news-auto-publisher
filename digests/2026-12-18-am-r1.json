@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-18-am",
+  "revision": 1,
+  "created_at": "2026-12-18T00:31:38.599327Z",
+  "cutoff": "2026-12-18T00:30:00Z",
+  "window_start": "2026-12-16T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "979158d07b12840d7572",
+      "title": "PyTorch 2.16.0 正式发布",
+      "summary": "PyTorch 2.16.0 版本现已发布，带来了多项重大更新与改进。新版本移除了已过时的 TorchScript 前端 API，默认启用 DynamoTracer 以捕获完整程序，同时引入了可选的 C++ FakeTensor，使每个算子的速度提升约 22 倍，编译时间缩短高达 30%。此外，更新还包含公共函数式集合、加密分布式流量支持等多项功能改进与问题修复。",
+      "impact": "提升了编译性能并优化了分布式训练与加密通信。",
+      "category": "开发",
+      "score": 75.0,
+      "sources": [
+        {
+          "id": "979158d07b12840d7572",
+          "source_id": "pytorch",
+          "source_name": "PyTorch Releases",
+          "group": "pytorch",
+          "trust": "official",
+          "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+          "title": "PyTorch Releases: PyTorch 2.16.0 Release",
+          "published_at": "2026-12-17T17:10:21Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "pytorch"
+      ],
+      "versions": [
+        "2.16.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "PyTorch 2.16.0正式发布，移除旧版TorchScript API并带来全面性能改进，对AI开发者具重要影响。",
+      "backfill": false
+    },
+    {
+      "id": "87588e29dd0215bb9508",
+      "title": "OpenAI 发布全球选举后总结报告",
+      "summary": "OpenAI 发布了全球选举后总结报告，回顾了 ChatGPT 在 2026 年帮助选民获取可靠信息的表现。该报告重点介绍了在抑制人工智能滥用以及保护选举系统安全方面所做出的各项努力与成效。",
+      "impact": "展示了 AI 在选举期间提供可靠信息与防范滥用的治理成效。",
+      "category": "安全",
+      "score": 70.46,
+      "sources": [
+        {
+          "id": "87588e29dd0215bb9508",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/global-post-election-report",
+          "title": "Global post-election report",
+          "published_at": "2026-12-17T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI发布全球大选后报告，回顾ChatGPT在2026年大选中协助选民获取可靠信息及防范AI滥用的工作。",
+      "backfill": false
+    },
+    {
+      "id": "c55ac896ce09b9587d80",
+      "title": "Google 推出面向生物医学的 EmbeddingGemma",
+      "summary": "Google 官方推出了面向生物医学领域的 EmbeddingGemma 模型，旨在为生物医学相关的数据处理与研究提供专业的嵌入支持。",
+      "impact": "为生物医学领域的 AI 应用提供了新的嵌入模型选择。",
+      "category": "模型",
+      "score": 71.96,
+      "sources": [
+        {
+          "id": "c55ac896ce09b9587d80",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "published_at": "2026-12-17T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 官方未披露更多详细性能参数与技术规格。",
+      "entities": [],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google官方发布面向生物医学领域的EmbeddingGemma模型，扩展其开源垂直领域嵌入模型矩阵。",
+      "backfill": false
+    },
+    {
+      "id": "f1db56f19c7fcbd32e0c",
+      "title": "Anthropic 发布数百个 AI 生成的生物学假说",
+      "summary": "Anthropic 在“Claude Conjectures”计划下发布了由 AI 代理生成的数百个生物学假说，并向研究人员提供 120,000 美元用于测试。这些假说是 AI 代理通过梳理科学论文和原始数据、分析长达 64,000 个字母的 DNA 片段生成的，旨在探讨大型语言模型是否能够发起、指导甚至开展有意义的研究。",
+      "impact": "探索了大型语言模型在自主生成生物学研究假说方面的应用潜力。",
+      "category": "模型",
+      "score": 62.22,
+      "sources": [
+        {
+          "id": "f1db56f19c7fcbd32e0c",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+          "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+          "published_at": "2026-12-17T18:39:41Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "LLM 开展实质性科学研究的能力仍面临 AI 批评者的质疑。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic发布数百个由AI生成的生物学假说（Claude Conjectures）并悬赏测试，是AI用于前沿科研的重大研究进展。",
+      "backfill": false
+    },
+    {
+      "id": "f289e8668227017d840e",
+      "title": "Arm 与 Anthropic 推动机器人和工业 AI 代理标准",
+      "summary": "Arm、Anthropic 和珍妮莉亚研究园区正将模型硬件标准（MHS）扩展至机器人和工业自动化领域。该模型无关的标准允许 AI 代理发现并控制网络中来自不同制造商的设备。AWS、英飞凌和优傲机器人等企业已在进行测试，开源版本计划于 2027 年上半年发布。",
+      "impact": "有望统一工业自动化与机器人领域中 AI 代理对多厂商设备的控制标准。",
+      "category": "开发",
+      "score": 59.61,
+      "sources": [
+        {
+          "id": "f289e8668227017d840e",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+          "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+          "published_at": "2026-12-17T17:41:20Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "开源版本尚未正式发布，目前处于测试阶段。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Arm与Anthropic等扩展模型硬件标准（MHS）至机器人和工业自动化，推动AI Agent标准化，具有行业深远影响。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
