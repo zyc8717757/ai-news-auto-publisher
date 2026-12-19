@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-19-am",
+  "revision": 1,
+  "created_at": "2026-12-19T00:31:33.144660Z",
+  "cutoff": "2026-12-19T00:30:00Z",
+  "window_start": "2026-12-17T00:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "f800a469149a054751db",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.58,
+      "sources": [
+        {
+          "id": "59a3bc9939b05d6be576",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "published_at": "2026-12-18T08:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "de686ccc5ff06f3318d1",
+          "source_id": "openai-community",
+          "source_name": "OpenAI 官方开发者公告",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://community.openai.com/t/introducing-gpt-live-1-2-with-full-duplex-video/1439661",
+          "title": "Introducing GPT‑Live‑1.2 with full-duplex video",
+          "published_at": "2026-12-18T16:44:26.295000Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "103a584614cd367eed85",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+          "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+          "published_at": "2026-12-18T17:43:37Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [
+        "1.2"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "d2c5683a0005f2549e5f",
+      "title": "Mistral 5. Nano and Flash",
+      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models. Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens. $0.21 $0.025 Research Mist",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.59,
+      "sources": [
+        {
+          "id": "d2c5683a0005f2549e5f",
+          "source_id": "primary-mistral",
+          "source_name": "Mistral",
+          "group": "mistral",
+          "trust": "official",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "title": "Mistral 5. Nano and Flash",
+          "published_at": "2026-12-17T12:00:06Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "mistral"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "ea4bfb686bc865c0d002",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 63.15,
+      "sources": [
+        {
+          "id": "079f19b76519cc9c95f1",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "published_at": "2026-12-18T16:33:45Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "ea4bfb686bc865c0d002",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+          "published_at": "2026-12-18T18:34:29Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "bc19a516320212b9d9f1",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+      "impact": "",
+      "category": "来源原文",
+      "score": 60.81,
+      "sources": [
+        {
+          "id": "bc19a516320212b9d9f1",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+          "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+          "published_at": "2026-12-18T11:05:32Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "meta"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
