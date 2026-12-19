@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-19-pm",
+  "revision": 1,
+  "created_at": "2026-12-19T12:31:34.192523Z",
+  "cutoff": "2026-12-19T12:30:00Z",
+  "window_start": "2026-12-17T12:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "89353da9a0abfc873dde",
+      "title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "summary": "Vercel Token Pass now has two tiers, $5 and $20/month, on Hobby and Pro. Get up to 20× usage on featured models with ZDR in any app or coding agent using AI Gateway. Token Pass ($5/month): Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (starting on your first request). Token Pass Plus ($20/month): Up to $200 in monthly model usage with no five-hour cap. Kimi K3.1 Pro Moonshot AI GLM 5.3 Flash Z.ai Ergo 1.0 Amazon DeepSeek V4.1 Flash 1214 DeepSeek.ai Token",
+      "impact": "",
+      "category": "来源原文",
+      "score": 68.31,
+      "sources": [
+        {
+          "id": "89353da9a0abfc873dde",
+          "source_id": "primary-vercel",
+          "source_name": "Vercel",
+          "group": "vercel",
+          "trust": "official",
+          "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "title": "Token Pass now starts at $5 for up to $100 in tokens",
+          "published_at": "2026-12-18T21:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "d5f66f509930544b5d8f",
+      "title": "Introducing Gemini Helium",
+      "summary": "Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new. Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio , Google Antigravity , Gemini for business, the Gemini app , and for Google AI Pro and Ultra subscribers in AI Mode in Google Search . This translates directly into real improvements in s",
+      "impact": "",
+      "category": "来源原文",
+      "score": 66.59,
+      "sources": [
+        {
+          "id": "d5f66f509930544b5d8f",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "title": "Introducing Gemini Helium",
+          "published_at": "2026-12-18T16:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "af676d1ac9dd1f581ecf",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to block Claude users from AI pretraining research while exempting its own labs appear",
+      "impact": "",
+      "category": "来源原文",
+      "score": 52.87,
+      "sources": [
+        {
+          "id": "af676d1ac9dd1f581ecf",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+          "published_at": "2026-12-19T12:04:45Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "89e5ed66400dbe232190",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 46.59,
+      "sources": [
+        {
+          "id": "89e5ed66400dbe232190",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "published_at": "2026-12-18T16:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
