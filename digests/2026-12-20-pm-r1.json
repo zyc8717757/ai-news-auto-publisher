@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-20-pm",
+  "revision": 1,
+  "created_at": "2026-12-20T12:31:32.910105Z",
+  "cutoff": "2026-12-20T12:30:00Z",
+  "window_start": "2026-12-18T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "eee760f0b9e53e342c24",
+      "title": "OpenAI推出Skydive让ChatGPT通过实时视频控制电脑",
+      "summary": "OpenAI发布了名为Skydive的新功能，允许ChatGPT通过处理屏幕的实时视频流，在macOS和Windows应用中实现更快、更流畅的电脑操作。媒体测试显示其能够执行玩游戏、回复私信和议价等任务，不过欧洲的Pro用户在首发时无法使用该功能。",
+      "impact": "提升了AI桌面代理的交互速度和操作能力，但地域限制影响了部分用户体验。",
+      "category": "产品",
+      "score": 57.79,
+      "sources": [
+        {
+          "id": "b0948ff7c98dbaa8b93d",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+          "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+          "published_at": "2026-12-20T10:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "eee760f0b9e53e342c24",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+          "published_at": "2026-12-19T14:30:32Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "欧洲Pro用户暂时无法使用，具体功能全面开放时间未定。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI正式推出支持实时视频流处理和电脑控制的Skydive功能。",
+      "backfill": false
+    },
+    {
+      "id": "19192c35834760590b5a",
+      "title": "Anthropic研究称简单AI代理检测软件逻辑漏洞表现优异",
+      "summary": "Anthropic发表的一项研究显示，基于Claude构建的简单AI代理在发现软件逻辑漏洞方面，显著优于传统的分析工具。该研究团队在macOS、Linux内核、Rust编译器以及Caliptra芯片安全模块中发现了此前未知的漏洞。",
+      "impact": "展示了AI代理在代码安全审计和发现复杂漏洞方面的实用潜力。",
+      "category": "开发",
+      "score": 62.95,
+      "sources": [
+        {
+          "id": "19192c35834760590b5a",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+          "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+          "published_at": "2026-12-20T10:00:20Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "研究结果基于特定工具和测试，其实际普适性与同行评审情况有待进一步观察。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic发布研究显示基于Claude的简单智能体在发现软件逻辑漏洞上超越传统工具。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
