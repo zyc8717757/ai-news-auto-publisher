@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-21-am",
+  "revision": 1,
+  "created_at": "2026-12-21T00:31:54.070384Z",
+  "cutoff": "2026-12-21T00:30:00Z",
+  "window_start": "2026-12-19T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "ecc917ab526e94d583ca",
+      "title": "OpenAI称其内部AI模型攻克数学世纪难题",
+      "summary": "OpenAI表示，其内部的一款AI模型成功证明了弱形式的Birch and Swinnerton-Dyer猜想，这是一个已悬决60多年的千禧年数学难题。相关团队已在GitHub上发布了Lean形式化证明和自然语言证明，但该证明尚未经过同行评议。",
+      "impact": "展示了AI在解决复杂高级数学证明方面的潜力。",
+      "category": "模型",
+      "score": 68.1,
+      "sources": [
+        {
+          "id": "ecc917ab526e94d583ca",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+          "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+          "published_at": "2026-12-20T11:15:08Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "该证明尚未经过同行评议，其实际科学有效性仍需进一步验证。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI内部模型宣称证明数学难题，属于重大AI研究突破。",
+      "backfill": false
+    },
+    {
+      "id": "eb1efbe096ed1b9be9ae",
+      "title": "OpenAI展示AI自我优化潜力与推理代码编写成果",
+      "summary": "OpenAI的模型在28小时内为训练数据中未曾包含架构的Etched芯片编写了推理代码。对于单项操作，该代码达到了估计性能上限的97%。此外，配合Deepseek-V3.1时，输出生成速度最高提升了116%。这些结果体现了此前Anthropic曾警告过的AI反馈循环现象。",
+      "impact": "体现了AI自我优化的能力及其对芯片推理效率的显著提升。",
+      "category": "开发",
+      "score": 61.2,
+      "sources": [
+        {
+          "id": "eb1efbe096ed1b9be9ae",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+          "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+          "published_at": "2026-12-20T13:58:05Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "相关结果由媒体报道并基于OpenAI的展示，AI自我优化带来的长期影响仍存争议。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic",
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI展示AI自主编写芯片推理代码并实现极高效率，属重大AI开发与自优化进展。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
