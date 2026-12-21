@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-21T00:30:00Z",
+  "last_covered_at": "2026-12-21T12:30:00Z",
   "ai_attempts": [
     "2026-12-19T12:32:21.522628Z",
     "2026-12-19T12:32:25.228961Z",
@@ -1157,59 +1157,7 @@
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [
-        {
-          "id": "88f5bfc0a828ea1a25fb",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "published_at": "2026-12-18T11:30:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "88243b2551bd3a7bd598",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "title": "How we built Intelligent UI in ChatGPT",
-          "published_at": "2026-12-18T08:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "59a3bc9939b05d6be576",
-          "source_id": "openai",
-          "source_name": "OpenAI",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "published_at": "2026-12-18T08:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 50,
       "verified": 50
     },
@@ -1223,7 +1171,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"FUhWzg\"",
+      "etag": "\"4Td0Rw\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1249,7 +1197,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
           "event_at": null,
           "supporting": []
@@ -1263,25 +1211,7 @@
       "modified": "",
       "status": "unchanged",
       "error_code": "",
-      "items": [
-        {
-          "id": "bfb1dfb3f52ab1a91d7f",
-          "source_id": "huggingface",
-          "source_name": "Hugging Face",
-          "group": "huggingface",
-          "trust": "official",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "published_at": "2026-12-18T05:00:13Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-19T00:31:33.144660Z",
-          "excerpt": "",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 50,
       "verified": 50
     },
@@ -1297,7 +1227,7 @@
     "nvidia": {
       "etag": "\"e3eec9554d43ee1c86de6ecf2eb9b926-gzip\"",
       "modified": "Thu, 17 Dec 2026 22:11:16 GMT",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [],
       "discovered": 18,
@@ -1648,8 +1578,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1797811798\"",
-      "modified": "Mon, 21 Dec 2026 00:09:58 GMT",
+      "etag": "\"1797855955\"",
+      "modified": "Mon, 21 Dec 2026 12:25:55 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1665,7 +1595,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
           "event_at": null,
           "supporting": []
@@ -1675,11 +1605,28 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"0f2cbd42ff969034565c5f15a25bdc57\"",
-      "modified": "Sun, 20 Dec 2026 21:49:46 GMT",
+      "etag": "W/\"c31b65db41e979524fbcbdcd8b78818b\"",
+      "modified": "Mon, 21 Dec 2026 01:00:08 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "1502e7ab6d6947452fcf",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "published_at": "2026-12-21T01:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "3c8ab643b440952f2cf5",
           "source_id": "techcrunch-ai",
@@ -1692,7 +1639,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
           "event_at": null,
           "supporting": []
@@ -1709,7 +1656,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The House could take up the bill on Monday.",
           "event_at": null,
           "supporting": []
@@ -1726,7 +1673,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
           "event_at": null,
           "supporting": []
@@ -1743,7 +1690,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
           "event_at": null,
           "supporting": []
@@ -1760,7 +1707,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
           "event_at": null,
           "supporting": []
@@ -1777,7 +1724,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
           "event_at": null,
           "supporting": []
@@ -1794,7 +1741,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
           "event_at": null,
           "supporting": []
@@ -1811,7 +1758,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
           "event_at": null,
           "supporting": []
@@ -1828,7 +1775,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
           "event_at": null,
           "supporting": []
@@ -1845,42 +1792,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "7746de6878ba81a6a938",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "published_at": "2026-12-18T01:32:25Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "19a6b5fb8cba925f38d1",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "published_at": "2026-12-18T01:02:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
           "event_at": null,
           "supporting": []
         }
@@ -1898,11 +1811,28 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"97d646749c60da0de8cd8f788e68e045\"",
-      "modified": "Sun, 20 Dec 2026 19:53:44 GMT",
+      "etag": "\"5529d9dcfb58059ecd27f63d91854ac1\"",
+      "modified": "Mon, 21 Dec 2026 12:00:51 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "d38cc4fdf18feafc4e4f",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+          "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "published_at": "2026-12-21T12:00:51Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "Big AI questions loom for 2027 after Americans beat back data centers.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "c50df3ec948c9e90edf9",
           "source_id": "ars",
@@ -1915,7 +1845,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
           "event_at": null,
           "supporting": []
@@ -1932,7 +1862,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
           "event_at": null,
           "supporting": []
@@ -1949,7 +1879,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
           "event_at": null,
           "supporting": []
@@ -1966,7 +1896,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "During recycling, the carbon dioxide gets captured into a mineral.",
           "event_at": null,
           "supporting": []
@@ -1983,7 +1913,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
           "event_at": null,
           "supporting": []
@@ -2000,7 +1930,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
           "event_at": null,
           "supporting": []
@@ -2017,7 +1947,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
           "event_at": null,
           "supporting": []
@@ -2034,7 +1964,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The shutdown comes amid active exploitation of a critical Windows flaw.",
           "event_at": null,
           "supporting": []
@@ -2051,7 +1981,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
           "event_at": null,
           "supporting": []
@@ -2068,7 +1998,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
           "event_at": null,
           "supporting": []
@@ -2085,25 +2015,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "0b36b43c7ba8af461b73",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-          "published_at": "2026-12-18T17:45:32Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "Help raise a charity haul that's already near $9,000 in just a few days.",
           "event_at": null,
           "supporting": []
         }
@@ -2112,11 +2025,45 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"e30fdff2f44aa117633c8bcfa2f8c62b\"",
+      "etag": "W/\"c14a8bac7936324d013dc3992ca59e73\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "07551904032323b22f38",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "title": "When we look at AI all we see is ourselves",
+          "published_at": "2026-12-21T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "07e44abd1b4fe77c2225",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "published_at": "2026-12-21T02:03:04Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "8eb530568dbecf8eab5c",
           "source_id": "theverge-ai",
@@ -2129,7 +2076,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
           "event_at": null,
           "supporting": []
@@ -2146,7 +2093,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
           "event_at": null,
           "supporting": []
@@ -2163,7 +2110,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
           "event_at": null,
           "supporting": []
@@ -2180,7 +2127,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
           "event_at": null,
           "supporting": []
@@ -2197,7 +2144,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
           "event_at": null,
           "supporting": []
@@ -2214,7 +2161,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
           "event_at": null,
           "supporting": []
@@ -2231,25 +2178,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "9f85da13e9371d8e1530",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-          "published_at": "2026-12-18T02:01:55Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
           "event_at": null,
           "supporting": []
         }
@@ -2264,6 +2194,74 @@
       "error_code": "",
       "items": [
         {
+          "id": "0f9f935038cf3f9f82e1",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+          "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+          "published_at": "2026-12-21T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "51dd343e9b95124f18c6",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+          "title": "Why People Hate Data Centers This Time Around",
+          "published_at": "2026-12-21T11:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "be7d32aa4e76fe62f227",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+          "title": "2026 Was the Year of ‘Too Big to Fire’",
+          "published_at": "2026-12-21T11:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d8d1f3bdc525b47dfa4e",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "published_at": "2026-12-21T10:45:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "b0948ff7c98dbaa8b93d",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -2275,7 +2273,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
           "event_at": null,
           "supporting": []
@@ -2292,7 +2290,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
           "event_at": null,
           "supporting": []
@@ -2309,7 +2307,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
           "event_at": null,
           "supporting": []
@@ -2326,59 +2324,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "47c0b5dbb73ef116bc6c",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-          "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-          "published_at": "2026-12-18T12:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "fc26aec2f3e52c95ed16",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-          "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-          "published_at": "2026-12-18T11:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "241d674875939a31edbb",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-          "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-          "published_at": "2026-12-18T10:30:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
           "event_at": null,
           "supporting": []
         }
@@ -2610,65 +2557,31 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"bf921d0eb74809716f81515c16dd6196\"",
+      "etag": "W/\"ba47eac7389d292feca3f7d84e9c953d\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
         {
-          "id": "89353da9a0abfc873dde",
-          "source_id": "primary-vercel",
-          "source_name": "Vercel",
-          "group": "vercel",
-          "trust": "official",
-          "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
-          "title": "Token Pass now starts at $5 for up to $100 in tokens",
-          "published_at": "2026-12-18T21:30:00Z",
+          "id": "89ed259cf7fb7b319e89",
+          "source_id": "media-decoder",
+          "source_name": "the-decoder.com",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+          "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+          "published_at": "2026-12-20T16:03:37Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-20T12:31:32.910105Z",
-          "excerpt": "Vercel Token Pass now has two tiers, $5 and $20/month, on Hobby and Pro. Get up to 20× usage on featured models with ZDR in any app or coding agent using AI Gateway. Token Pass ($5/month): Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (starting on your first request). Token Pass Plus ($20/month): Up to $200 in monthly model usage with no five-hour cap. Kim",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "73bebdd06a33e11be3f8",
-          "source_id": "primary-microsoft",
-          "source_name": "Microsoft",
-          "group": "microsoft",
-          "trust": "official",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-          "title": "Accelerating the transition to stronger cryptography",
-          "published_at": "2026-12-18T17:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-20T12:31:32.910105Z",
-          "excerpt": "Explore 3 ways Microsoft is taking action to mitigate future cryptographic risk, along with supporting resources for customer guidance on cryptography. Industry trends December 18 5 min read Accelerating the transition to stronger cryptography By Mark Russinovich , view all posts by this author , CTO, Deputy CISO, and Technical Fellow, Microsoft Azure",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "d5f66f509930544b5d8f",
-          "source_id": "primary-google",
-          "source_name": "Google",
-          "group": "google",
-          "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "title": "Introducing Gemini Helium",
-          "published_at": "2026-12-18T16:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-20T12:31:32.910105Z",
-          "excerpt": "Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new. Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio , Google Antigravity , Gemini for business, the Gemini app , and for Google AI Pro and ",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly o According to the Financial Times, Broadcom is putting up most of the tens of billions of dollars in financing for OpenAI's custom AI chip, Jalapeño .",
           "event_at": null,
           "supporting": []
         }
       ],
-      "discovered": 10,
-      "verified": 10
+      "discovered": 4,
+      "verified": 4
     },
     "openai-community": {
       "etag": "",
@@ -2688,7 +2601,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Build a playable world with GPT-6.3 Astra OpenAI Developers just kicked off the 72-hour Astra Worlds challenge. Take us somewhere we’ve never been. To enter, post a public video walkthrough under 3 minutes. Submit the link to your post on X / Twitter by Monday, December 21 at noon PT . See what others have built in the Astra Worlds gallery .",
           "event_at": null,
           "supporting": []
@@ -2705,7 +2618,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "GPT-Live-1.2 brings live video and screen sharing to ChatGPT Voice GPT-Live-1.2 can listen, speak, and see at the same time. It adds live camera video and phone screen sharing, improves reasoning and instruction following, and brings 15 new voices to ChatGPT. How full-duplex video works GPT-Live-1.2 extends the full-duplex architecture to video. It keeps processing speech and video while deciding ",
           "event_at": null,
           "supporting": []
@@ -2733,11 +2646,28 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"4e314b17477df3475a891e0c9ab4334d\"",
-      "modified": "Sun, 20 Dec 2026 16:39:43 GMT",
+      "etag": "\"ac07b914b4a4812ae5b650755dd33b76\"",
+      "modified": "Mon, 21 Dec 2026 10:53:45 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "2f1babaa0685dbb06c1c",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+          "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+          "published_at": "2026-12-21T10:52:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
+          "excerpt": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted post that AI answers are breaking the web's 25-year search contract appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "91623eb69893f77aba69",
           "source_id": "decoder",
@@ -2750,7 +2680,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. Th",
           "event_at": null,
           "supporting": []
@@ -2767,7 +2697,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\" The article Nervous",
           "event_at": null,
           "supporting": []
@@ -2784,7 +2714,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researc",
           "event_at": null,
           "supporting": []
@@ -2801,7 +2731,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about. The article OpenAI shows the AI self-optimization pot",
           "event_at": null,
           "supporting": []
@@ -2818,7 +2748,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads until March 31 at the earliest. The article Meta turns your Muse AI chats into per",
           "event_at": null,
           "supporting": []
@@ -2835,7 +2765,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push",
           "event_at": null,
           "supporting": []
@@ -2852,7 +2782,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from sc",
           "event_at": null,
           "supporting": []
@@ -2869,7 +2799,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet. The article OpenAI claims its internal AI model has cracked another major unsolved problem i",
           "event_at": null,
           "supporting": []
@@ -2886,25 +2816,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to the Western approach to AI governance. The article China's \"W",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "19192c35834760590b5a",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-          "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-          "published_at": "2026-12-20T10:00:20Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
-          "excerpt": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple AI agents outperform complex analysis tools at detecting software logic bugs ap",
           "event_at": null,
           "supporting": []
         }
@@ -2930,7 +2843,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-21T00:31:54.070384Z",
+          "collected_at": "2026-12-21T12:31:34.247238Z",
           "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
           "event_at": null,
           "supporting": []
@@ -3800,6 +3713,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-21-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -11721,6 +11639,34 @@
       ],
       "entities": [
         "anthropic",
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "07e44abd1b4fe77c2225",
+      "issue": "2026-12-21-pm",
+      "cutoff": "2026-12-21T12:30:00Z",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      ],
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "89ed259cf7fb7b319e89",
+      "issue": "2026-12-21-pm",
+      "cutoff": "2026-12-21T12:30:00Z",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "urls": [
+        "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+      ],
+      "entities": [
         "openai"
       ],
       "versions": [],
