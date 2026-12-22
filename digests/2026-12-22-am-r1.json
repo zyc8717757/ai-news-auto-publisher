@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-22-am",
+  "revision": 1,
+  "created_at": "2026-12-22T00:31:35.027587Z",
+  "cutoff": "2026-12-22T00:30:00Z",
+  "window_start": "2026-12-20T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "5232879038119e5daf1c",
+      "title": "Anthropic推出Claude Conjectures与新模型",
+      "summary": "Anthropic公司宣布推出Claude Conjectures，利用Claude在公共科学数据中搜索生物学领域的模式，产生了数万个候选发现，并提供多达1亿美元的资助供科学家深入研究。同时，该公司还推出了Claude Opus 5.6和Claude Sonnet 5.6两款新模型，旨在提升编程、分析、视觉工作以及日常报告的质量。",
+      "impact": "为生物学研究提供大量候选发现与资金支持，并带来更强大的代码与分析模型。",
+      "category": "模型",
+      "score": 72.14,
+      "sources": [
+        {
+          "id": "5232879038119e5daf1c",
+          "source_id": "anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/announcements",
+          "title": "Announcements",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-21",
+          "time_basis": "publication"
+        },
+        {
+          "id": "249b5bcc941b1d1a64c1",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "published_at": "2026-12-21T21:06:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 部分早期科学猜想的有效性与实际成果转化仍需进一步科学验证。 来源仅提供日期，时区及准确发布时间未知。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6，提升代码与视觉分析能力。",
+      "backfill": true
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "title": "OpenAI推出全新网络安全模型GPT-6.2 Cyber",
+      "summary": "OpenAI发布了最新的网络安全模型GPT-6.2 Cyber，专为漏洞研究和二进制逆向工程设计，旨在帮助防御者更快地修补系统。该模型目前已通过Daybreak Red提供早期访问。媒体报道称，此举是为了应对企业投诉并放宽其模型在网络安全领域的某些限制。",
+      "impact": "为网络安全专业人员提供更强大的防御工具，以提升系统漏洞的修复效率。",
+      "category": "安全",
+      "score": 79.64,
+      "sources": [
+        {
+          "id": "7bcfd617ed679f324479",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        },
+        {
+          "id": "66b63f25964e89ff2227",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "published_at": "2026-12-21T21:35:40Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 模型在实际攻防场景中的全面防护效果与潜在滥用风险仍有待观察。",
+      "entities": [],
+      "versions": [
+        "6.2"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI发布了面向漏洞研究和二进制逆向工程的最新网络安全模型GPT-6.2 Cyber。",
+      "backfill": true
+    },
+    {
+      "id": "9935b53850acd7226995",
+      "title": "OpenAI推出新项目OpenAI Voyager",
+      "summary": "OpenAI正式推出了一项名为OpenAI Voyager的新项目，旨在为公司和研究人员提供接触下一代重大人工智能能力突破的途径，以解决长期存在的难题并实现过去不可能达到的成果。",
+      "impact": "加速企业和研究人员在尖端人工智能能力上的探索与应用。",
+      "category": "商业",
+      "score": 72.2,
+      "sources": [
+        {
+          "id": "9935b53850acd7226995",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/voyager",
+          "title": "Introducing OpenAI Voyager",
+          "published_at": "2026-12-21T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 官方未公布该项目的具体技术细节与实际落地时间表。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI推出新项目Voyator，为企业和研究人员提供先进AI能力访问权限。",
+      "backfill": false
+    },
+    {
+      "id": "8523379bf222734e630c",
+      "title": "Earendil获2500万美元种子轮融资并发布Pi Roam",
+      "summary": "编程工具开发商Earendil宣布已筹集2500万美元的种子轮融资，并正式推出了开源智能体操作系统Pi Roam。该开源项目由打造编码工具Pi的团队开发。",
+      "impact": "为开发者社区提供开源的智能体操作系统，并获得资本支持加速其技术研发。",
+      "category": "商业",
+      "score": 60.06,
+      "sources": [
+        {
+          "id": "8523379bf222734e630c",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "published_at": "2026-12-21T17:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "开源操作系统的生态繁荣程度和实际商业化表现仍需市场检验。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "编码工具Pi的开发商Earendil获得2500万美元种子轮融资并开源代理操作系统Pi Roam。",
+      "backfill": false
+    },
+    {
+      "id": "330def6cec5a330b5f47",
+      "title": "Instinct成为首个获准接入亚马逊列表的AI助手",
+      "summary": "AI代理工具Instinct与亚马逊达成合作，使其AI代理能够在产品推荐中包含亚马逊商品列表。这使Instinct成为首个获得批准的第三方个人AI购物集成的助手，此前亚马逊曾阻止其他代理在其平台上购物。",
+      "impact": "开创了第三方AI助手与主流电商平台官方集成的先例，提升了用户购物体验的便利性。",
+      "category": "产品",
+      "score": 58.8,
+      "sources": [
+        {
+          "id": "330def6cec5a330b5f47",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "published_at": "2026-12-21T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未来是否会有更多电商平台向第三方AI代理开放集成尚不确定。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Instinct成为首个获批接入Amazon产品列表推荐的第三方个人AI助手。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
