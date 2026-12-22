@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-22-pm",
+  "revision": 1,
+  "created_at": "2026-12-22T12:31:54.707965Z",
+  "cutoff": "2026-12-22T12:30:00Z",
+  "window_start": "2026-12-20T12:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "b5b2f08860feb3777987",
+      "title": "Holiday 2026 usage promotion",
+      "summary": "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans. It's a limited-time thank-you. The 2x applies by itself. Plans that started before December 21 at 10am PT also get one limit reset to use. Who gets it? People on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer. People with a seat on a Team or seat-based Enterp",
+      "impact": "",
+      "category": "来源原文",
+      "score": 67.38,
+      "sources": [
+        {
+          "id": "b5b2f08860feb3777987",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+          "title": "Holiday 2026 usage promotion",
+          "published_at": "2026-12-21T18:30:42Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "446ffdd3202a17c57ae8",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 63.47,
+      "sources": [
+        {
+          "id": "446ffdd3202a17c57ae8",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "published_at": "2026-12-21T06:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "7686e777aa8296aa1571",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 63.39,
+      "sources": [
+        {
+          "id": "7686e777aa8296aa1571",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "title": "The next generation of game development",
+          "published_at": "2026-12-21T05:44:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "2c3b122ae57e3cebf848",
+      "title": "How AI is changing AI research",
+      "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated. 01 The median researcher’s spend on AI agents grew about 100 times in 2026 How AI is changing AI research 01 The median researcher’s spend on AI agents grew about 100 times in 2026 02 Humans are increasingly acting as managers of agents, and no area is fully automated 03 Volume of research activity is growing 04 Humans direct at a high",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.59,
+      "sources": [
+        {
+          "id": "2c3b122ae57e3cebf848",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "title": "How AI is changing AI research",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "324818f1b837d9e5ce3c",
+      "title": "Updating Claude’s constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. 01 How we use Claude’s constitution Updating Claude’s constitution Read the constitution 01 How we use Claude’s constitution 02 Summary of key changes Published Dec 21, 2026 Category Policy Topics Constitutional AI Claude's character Alignment Agents Training See more... Related articles Alignment May 8, 2026 Teaching Claude why View more Today we’re publishing an updated version ",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.59,
+      "sources": [
+        {
+          "id": "324818f1b837d9e5ce3c",
+          "source_id": "anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "title": "Updating Claude’s constitution",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "5685e97eef09b169923c",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes. At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout. Sonnet 5.6 scores 47% to Sonnet 5.5’s 15% but at a higher cost ($0.59 vs. $0.37); at Low effort it scores 42% for $0.48. Both models score above competitor models across price points. Claude ",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.59,
+      "sources": [
+        {
+          "id": "5685e97eef09b169923c",
+          "source_id": "primary-anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "day",
+          "source_date": "2026-12-21",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [
+        "5.6"
+      ],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "c9e015605be1a0a905e3",
+      "title": "Sharing our current approach to aligning Claude",
+      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations. Sharing our current approach to aligning Claude Published Dec 21, 2026 Team Alignment Topics Alignment Training Safety evaluations Transparency Reward hacking See more... Related articles Alignment Oct 9, 2026 Investigating unintended model actions in our evaluations and internal use View more We’re publishing two tech",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.59,
+      "sources": [
+        {
+          "id": "c9e015605be1a0a905e3",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "title": "Sharing our current approach to aligning Claude",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "dddb47cfb9befdde0670",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days. 01 Introduction Piloting a speed limit on AI self-improvement 01 Introduction 02 Decision 03 Operationalizing the waiting period into an internal policy 04 Implementing the policy 05 Results from the pilot 06 What we learned 07 Conclusion Published Dec 21, 2026 Category Policy Topics Responsible Scaling Policy Measurement and mitigation Informed lawmakers Race to the top Training Alignment See more... ",
+      "impact": "",
+      "category": "来源原文",
+      "score": 61.59,
+      "sources": [
+        {
+          "id": "dddb47cfb9befdde0670",
+          "source_id": "anthropic",
+          "source_name": "Anthropic",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "title": "Piloting a speed limit on AI self-improvement",
+          "published_at": "2026-12-21T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": true
+    },
+    {
+      "id": "56823294f5c9c8542824",
+      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+      "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model unauthorized internet access. The article OpenAI shut down an internal research model after its agents ditche",
+      "impact": "",
+      "category": "来源原文",
+      "score": 57.79,
+      "sources": [
+        {
+          "id": "56823294f5c9c8542824",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+          "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+          "published_at": "2026-12-21T13:25:04Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "d750636f42c297e10119",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "impact": "",
+      "category": "来源原文",
+      "score": 47.29,
+      "sources": [
+        {
+          "id": "d750636f42c297e10119",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "published_at": "2026-12-21T18:13:37Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
