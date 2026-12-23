@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-23-pm",
+  "revision": 1,
+  "created_at": "2026-12-23T12:31:58.926586Z",
+  "cutoff": "2026-12-23T12:30:00Z",
+  "window_start": "2026-12-21T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "f843b0f280eba45dd07b",
+      "title": "ChatGPT金融版集成GPT‑6.3 Astra",
+      "summary": "金融版ChatGPT迎来GPT-6.3 Astra，具备更强的金融推理能力、改进的金融搜索、公司筛选工具以及扩展的金融数据。新工具和推理能力有助于金融专业人士更深入地评估机会，处理复杂的财报和脚注披露。",
+      "impact": "提升金融领域的AI推理与搜索深度。",
+      "category": "产品",
+      "score": 66.43,
+      "sources": [
+        {
+          "id": "f843b0f280eba45dd07b",
+          "source_id": "primary-openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra",
+          "published_at": "2026-12-21T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [
+        "6.3"
+      ],
+      "event_type": "announcement",
+      "previous_issue": "2026-12-23-am",
+      "update_note": "与上一期相比，来源公布了新的明确版本。",
+      "section": "news",
+      "selection_reason": "OpenAI 推出面向金融服务的 ChatGPT，搭载 GPT-6.3 Astra 模型。",
+      "backfill": true
+    },
+    {
+      "id": "3e5bf4c21d6822ce0689",
+      "title": "Mistral AI发布科学研究团队Mistral Discovery",
+      "summary": "Mistral AI宣布成立专注科学领域的全新研究团队Mistral Discovery，推出面向物理、化学和数学等科学领域的开放模型、数据集与工具，旨在推动前沿AI在科学探索中的应用。",
+      "impact": "为科学界提供开源的前沿AI模型与工具。",
+      "category": "模型",
+      "score": 72.14,
+      "sources": [
+        {
+          "id": "3e5bf4c21d6822ce0689",
+          "source_id": "primary-mistral",
+          "source_name": "Mistral",
+          "group": "mistral",
+          "trust": "official",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "published_at": "2026-12-22T12:00:42Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "mistral"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Mistral AI 推出 Mistral Discovery 科学研究团队及相关开源模型。",
+      "backfill": true
+    },
+    {
+      "id": "3dfee51dbd73b060c5cb",
+      "title": "Google DeepMind分享Gemini研发进展",
+      "summary": "Google DeepMind副总裁Melvin Johnson分享了团队如何通过后训练使Gemini重返前沿、构建安全的智能体，并使用10万名谷歌工程师进行日常测试，推出了Gemini Neon和Helium模型。",
+      "impact": "展示了谷歌在模型后训练和内部测试方面的进展。",
+      "category": "模型",
+      "score": 71.94,
+      "sources": [
+        {
+          "id": "3dfee51dbd73b060c5cb",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "title": "How we got Gemini back to the frontier",
+          "published_at": "2026-12-22T19:20:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google DeepMind 披露其重建后训练流程以及 Gemini 新模型的幕后进展。",
+      "backfill": false
+    },
+    {
+      "id": "6502fab165bc9cf8bf62",
+      "title": "加州大学伯克利分校学者探讨利用Claude设计暗物质实验",
+      "summary": "加州大学伯克利分校理论粒子物理学教授Ben Safdi撰文分享了他与合作者如何利用Claude设计成本更低且更好的暗物质探测实验，将原本造价约1亿美元的实验成本降低了一半左右。",
+      "impact": "展示了AI在降低物理实验设计成本方面的潜力。",
+      "category": "产品",
+      "score": 67.12,
+      "sources": [
+        {
+          "id": "6502fab165bc9cf8bf62",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+          "published_at": "2026-12-22T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "UC Berkeley 物理学家展示使用 Claude 辅助暗物质探测实验设计。",
+      "backfill": true
+    },
+    {
+      "id": "6838d88b404768ba945f",
+      "title": "Anthropic发布具备增强3D技能的新Sonnet和Opus模型",
+      "summary": "根据媒体报道，Anthropic发布了具备增强3D技能的新Sonnet和Opus模型，并且两个模型的定价保持不变。",
+      "impact": "为用户带来增强的3D处理能力且价格保持不变。",
+      "category": "模型",
+      "score": 59.03,
+      "sources": [
+        {
+          "id": "6838d88b404768ba945f",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "published_at": "2026-12-21T19:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "消息来源为媒体报道 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic 发布增强 3D 技能的新版 Sonnet 与 Opus 模型。",
+      "backfill": true
+    },
+    {
+      "id": "48563e6cfd429872f555",
+      "title": "Anthropic发布新模型并对AI研究实施限制",
+      "summary": "Anthropic推出了两款新模型Claude Opus 5.6与Claude Sonnet 5.6，并将其描述为适用于日常编程和专业工作的更智能模型。但引人关注的是，该公司在此之前已宣布阻止其模型协助更多形式的AI研究。",
+      "impact": "新模型的发布与相关研究限制引发了业界的广泛讨论与关注。",
+      "category": "安全",
+      "score": 61.92,
+      "sources": [
+        {
+          "id": "48563e6cfd429872f555",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "published_at": "2026-12-21T19:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "关于限制协助AI研究的具体范围与长期影响尚待观察。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "research",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并附带针对 AI 研究的限制政策。",
+      "backfill": true
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
