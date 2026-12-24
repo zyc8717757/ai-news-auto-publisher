@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-24-pm",
+  "revision": 1,
+  "created_at": "2026-12-24T12:31:31.550486Z",
+  "cutoff": "2026-12-24T12:30:00Z",
+  "window_start": "2026-12-22T12:30:00Z",
+  "mode": "rules",
+  "stories": [
+    {
+      "id": "c247b75f253a8f4c6a8c",
+      "title": "Sound generation in ChatGPT and Codex",
+      "summary": "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works across reasoning models, but is especially powerful with GPT-6.3 Astra which can see and hear your scene, sync sounds to visual cues, and refin",
+      "impact": "",
+      "category": "来源原文",
+      "score": 70.19,
+      "sources": [
+        {
+          "id": "c247b75f253a8f4c6a8c",
+          "source_id": "openai-community",
+          "source_name": "OpenAI 官方开发者公告",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+          "title": "Sound generation in ChatGPT and Codex",
+          "published_at": "2026-12-24T03:31:04.248000Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "70b6a6367853d148c515",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "impact": "",
+      "category": "来源原文",
+      "score": 64.48,
+      "sources": [
+        {
+          "id": "70b6a6367853d148c515",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "published_at": "2026-12-24T10:50:37Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "0b7e104540dacdc11011",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder .",
+      "impact": "",
+      "category": "来源原文",
+      "score": 46.31,
+      "sources": [
+        {
+          "id": "0b7e104540dacdc11011",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+          "title": "Coding agents can pause their own work to rewrite the software that runs them",
+          "published_at": "2026-12-23T15:06:09Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "AI 增强未完成；以下为来源信息，不代表已经完成事实复核。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors",
+    "ai_unavailable",
+    "ai_coverage_incomplete"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
