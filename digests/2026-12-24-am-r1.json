@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-24-am",
+  "revision": 1,
+  "created_at": "2026-12-24T00:32:01.824147Z",
+  "cutoff": "2026-12-24T00:30:00Z",
+  "window_start": "2026-12-22T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "3469fb61857b62c2b523",
+      "title": "Anthropic联手数学家在Lean中构建量子拓扑形式化库",
+      "summary": "Anthropic工程师与数学家David Jordan合作，在Lean编程语言中对量子拓扑领域进行形式化。该库目前包含421个核心成果，涵盖385个里程碑定理和36个高水平猜想，底层支持包括1,819个已证明定理、58个相关猜想以及24,957个定义，总代码量约7700万行。",
+      "impact": "通过形式化数学证明，有助于验证复杂数学结论的逻辑严密性。",
+      "category": "模型",
+      "score": 68.24,
+      "sources": [
+        {
+          "id": "3469fb61857b62c2b523",
+          "source_id": "anthropic-research",
+          "source_name": "Anthropic Research",
+          "group": "anthropic",
+          "trust": "official",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "title": "Tools for building a golden library for all of mathematics",
+          "published_at": "2026-12-23T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Anthropic与数学家合作，利用Claude模型在Lean中形式化量子拓扑学领域，建立了庞大的数学定理知识库，展示了大模型在科研自动化领域的潜力。",
+      "backfill": true
+    },
+    {
+      "id": "7c825765ca7384c2b9af",
+      "title": "预览AI辅助动画创作工具",
+      "summary": "官方发布关于AI动画创作的预览，展示了艺术家如何利用人工智能技术创建并精确优化完全可编辑的动画内容。该工具旨在提升动画制作流程的灵活性与效率，支持用户对生成的动画细节进行深入调整。",
+      "impact": "可能为数字艺术创作提供更便捷的AI交互式工作流。",
+      "category": "产品",
+      "score": 63.74,
+      "sources": [
+        {
+          "id": "7c825765ca7384c2b9af",
+          "source_id": "openai",
+          "source_name": "OpenAI",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://openai.com/index/animating-worlds",
+          "title": "Animating worlds",
+          "published_at": "2026-12-23T00:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI预览了用于创建和编辑动画的AI新工具，这是继Sora后在视频生成与编辑领域的重要产品推进。",
+      "backfill": true
+    },
+    {
+      "id": "51a741208226a7658724",
+      "title": "Anthropic发布Claude 5.6系列并实施安全限制",
+      "summary": "Anthropic推出了Claude Opus 5.6和Claude Sonnet 5.6两款模型。报道称，该公司对这些模型实施了“保守”的安全防护措施，并限制了模型协助预训练新AI模型的能力，以应对模型能力增强带来的潜在风险。",
+      "impact": "安全策略的调整将限制高能力模型在AI研发自动化领域的应用。",
+      "category": "安全",
+      "score": 60.57,
+      "sources": [
+        {
+          "id": "51a741208226a7658724",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "title": "Claude is refusing to do a ton of math now",
+          "published_at": "2026-12-23T15:13:22Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "关于模型性能的具体提升幅度及“保守”防护措施的详细执行标准，尚缺乏独立评测支持。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，并因模型能力过强而实施主动限制，涉及对模型自我训练能力的封禁，具有显著行业风向意义。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
