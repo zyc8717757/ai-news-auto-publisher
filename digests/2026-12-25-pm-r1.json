@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-25-pm",
+  "revision": 1,
+  "created_at": "2026-12-25T12:31:26.090501Z",
+  "cutoff": "2026-12-25T12:30:00Z",
+  "window_start": "2026-12-23T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "c65fdced01abb5267a56",
+      "title": "vLLM发布v0.36.0版本更新",
+      "summary": "vLLM发布了v0.36.0版本，该版本包含来自427名贡献者的1,055次提交。更新带来了多款新模型与多模态支持，包括Qwen4 MoE、Amazon-FMR Ergo、Molmo3等，并对注意力机制、KV缓存以及投机解码进行了优化，同时在NVIDIA平台上取得了显著的性能提升。",
+      "impact": "为vLLM用户带来了多款新模型支持与显著的性能优化。",
+      "category": "开发",
+      "score": 76.13,
+      "sources": [
+        {
+          "id": "c65fdced01abb5267a56",
+          "source_id": "vllm",
+          "source_name": "vLLM Releases",
+          "group": "vllm",
+          "trust": "official",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "title": "vLLM Releases: v0.36.0",
+          "published_at": "2026-12-25T10:21:27Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "vllm"
+      ],
+      "versions": [
+        "v0.36.0"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "vLLM 发布 v0.36.0 版本，带来对 Qwen4 MoE、MiniMax-M3 及多种新模型、多模态支持和硬件性能优化。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
