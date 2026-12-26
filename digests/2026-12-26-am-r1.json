@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-26-am",
+  "revision": 1,
+  "created_at": "2026-12-26T00:31:37.433537Z",
+  "cutoff": "2026-12-26T00:30:00Z",
+  "window_start": "2026-12-24T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "fb4e9829ed8c995b72ff",
+      "title": "Astra推出12天3D构建活动并提供OpenAI API额度奖励",
+      "summary": "Astra联合OpenAI团队推出了名为“12 days of Astra”的节日三维构建活动，鼓励用户在假期使用Astra 6.3创作三维项目并提交。活动设立了总计8500美元的OpenAI API积分奖励，面向前三名优胜者分别提供5000美元、2500美元和1000美元的额度。评判标准主要看重技术水平与社交平台热度。",
+      "impact": "为开发者社区提供3D创作激励与API额度奖励，推动Astra 6.3的广泛应用。",
+      "category": "开发",
+      "score": 69.64,
+      "sources": [
+        {
+          "id": "fb4e9829ed8c995b72ff",
+          "source_id": "openai-community",
+          "source_name": "OpenAI 官方开发者公告",
+          "group": "openai",
+          "trust": "official",
+          "url": "https://community.openai.com/t/12-days-of-astra-build-something-awesome-in-3d-and-compete-for-8-5k-in-openai-api-credits/1448277",
+          "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits",
+          "published_at": "2026-12-25T20:05:52.283000Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "OpenAI 联合推出 Astra 3D 开发竞赛，提供 API 信用额度奖励，对实际开发者有吸引力。",
+      "backfill": false
+    },
+    {
+      "id": "0ac33e8f30bd176ab20e",
+      "title": "卡内基梅隆大学研究人员推出开源工具包FlashCUA",
+      "summary": "卡内基梅隆大学的研究人员推出了FlashCUA，这是一个开源工具包，能够将开源模型转化为能够实时操作计算机的AI智能体，且无需专门训练。根据相关报道，在单个B300 GPU上，配合Qwen4-35B-A3B模型，FlashCUA每步响应时间约为100毫秒。",
+      "impact": "为开源AI智能体提供了一种高速运行的计算机操作方案。",
+      "category": "开发",
+      "score": 61.53,
+      "sources": [
+        {
+          "id": "0ac33e8f30bd176ab20e",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+          "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "published_at": "2026-12-25T19:35:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "性能对比声称未经验证，具体效果有待实际检验。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "卡耐基梅隆大学推出 FlashCUA 开源计算机操作工具包，对 AI 代理开发有实际速度提升。",
+      "backfill": false
+    },
+    {
+      "id": "80021d23ee2db6e1f9da",
+      "title": "英伟达开源nano-code2video代理可将代码转为可编辑3D场景",
+      "summary": "英伟达的Nanolize团队开源了一款名为nano-code2video的代码转视频代理工具，能够在Blender中生成可编辑的三维场景。相关拉力赛演示涉及515个代理、耗时33小时且成本约4500美元，团队同时推出新技能以降低相关人工智能成本。",
+      "impact": "为三维场景生成与代码转换提供新的开源代理工具，有助于探索降低多代理协作成本的路径。",
+      "category": "开发",
+      "score": 58.34,
+      "sources": [
+        {
+          "id": "80021d23ee2db6e1f9da",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+          "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+          "published_at": "2026-12-25T18:45:28Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "英伟达开源 nano-code2video 智能体，可将代码转化为 Blender 编辑的 3D 场景。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
