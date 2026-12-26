@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-26-pm",
+  "revision": 1,
+  "created_at": "2026-12-26T12:32:04.752557Z",
+  "cutoff": "2026-12-26T12:30:00Z",
+  "window_start": "2026-12-24T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "745404a396e4ffb3a4c8",
+      "title": "荷兰法院下令Meta立即停止销售AI智能眼镜",
+      "summary": "荷兰一家法院裁定，Meta必须立即停止销售其AI智能眼镜，并被禁止处理用于AI训练的录音数据。法院认为该眼镜的设计更容易在他人不知情的情况下进行拍摄，Meta违反了GDPR相关规定。如果Meta未能合规，将面临最高1000万欧元的罚款。",
+      "impact": "Meta在荷兰市场面临销售禁令与高额罚款风险，或影响其AI硬件及隐私合规策略。",
+      "category": "安全",
+      "score": 56.34,
+      "sources": [
+        {
+          "id": "745404a396e4ffb3a4c8",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+          "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+          "published_at": "2026-12-25T14:43:05Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "法院判决的具体执行细节及Meta是否会上诉尚待观察。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "meta"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "荷兰法院下令Meta立即停止销售AI智能眼镜并禁止处理训练录音，属于重大合规与监管事件。",
+      "backfill": false
+    },
+    {
+      "id": "ed5aaa499ef23adb881b",
+      "title": "谷歌Gemini AI Gems转变为Skills并向所有人免费开放",
+      "summary": "谷歌的Gemini AI Gems正在转变为Skills，并且向所有用户免费开放使用。这意味着即使是非付费的Gemini计划用户，也可以体验并升级其AI交互方式，享受这些新功能带来的便利。",
+      "impact": "降低了用户使用高级AI交互功能的门槛，扩大了谷歌AI工具的普及范围。",
+      "category": "产品",
+      "score": 57.66,
+      "sources": [
+        {
+          "id": "ed5aaa499ef23adb881b",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "published_at": "2026-12-26T10:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "免费开放的具体功能范围和长期政策尚需官方进一步说明。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google将Gemini AI Gems升级为Skills并对所有人免费开放，属于重要用户端产品功能更新。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-26T00:30:00Z",
+  "last_covered_at": "2026-12-26T12:30:00Z",
   "ai_attempts": [
     "2026-12-24T12:33:54.050930Z",
     "2026-12-24T13:01:44.122264Z",
@@ -1178,7 +1178,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"W9-MTw\"",
+      "etag": "\"02sTlg\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1205,8 +1205,8 @@
       "verified": 50
     },
     "microsoft-research": {
-      "etag": "\"4edb934cfef5da05e1fd441f8ba155a2\"",
-      "modified": "Fri, 25 Dec 2026 09:27:30 GMT",
+      "etag": "\"a3460dc6711e7278924819800b32918d\"",
+      "modified": "Sat, 26 Dec 2026 02:16:10 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1243,8 +1243,8 @@
     "pytorch": {
       "etag": "W/\"306ed1adb64388f6605fac7995c7a104cba83711010cc8e9fc629f0e47824745\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1252,8 +1252,8 @@
     "transformers": {
       "etag": "W/\"e6d0ee539e7ff4b5ae37408a1c96a2da89b4d72506552e5bb86157fc12d6dc84\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1261,8 +1261,8 @@
     "diffusers": {
       "etag": "W/\"dd0f4ba70dd335c94594c5d8338622290b31f8ea14c5cac71096edbe557a16e2\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1270,8 +1270,8 @@
     "vllm": {
       "etag": "W/\"c021d57d99d9002ec2a29dc659f06d06138c98899a553e5c10c88b9864fcfd93\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [
         {
           "id": "c65fdced01abb5267a56",
@@ -1297,8 +1297,8 @@
     "ollama": {
       "etag": "W/\"4223ff28dd9e04c518451afc108d164fcd4e6a852c9bbb6692deedd50282e9ca\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [
         {
           "id": "ef6d24433fd1899acf56",
@@ -1325,7 +1325,7 @@
       "etag": "",
       "modified": "",
       "status": "error",
-      "error_code": "parse_failed",
+      "error_code": "http_403",
       "items": [],
       "discovered": 0,
       "verified": 0
@@ -1333,8 +1333,8 @@
     "langchain": {
       "etag": "W/\"99949c7cf52b0705a480e5411b3d77bbbfdd42c6829c49b586d39308b86e60a9\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1342,8 +1342,8 @@
     "langgraph": {
       "etag": "W/\"8ec3846e57e391a78d4605a99778c3741cb79433069753224aeb96005ccaebda\"",
       "modified": "",
-      "status": "unchanged",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1351,8 +1351,8 @@
     "litellm": {
       "etag": "W/\"1609b0c8a6f6c07c17133fd554235963c4cc92008250b0298ddc3b0b6d8c97b8\"",
       "modified": "",
-      "status": "unchanged",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [
         {
           "id": "0844b5ca49d4c3509325",
@@ -1463,8 +1463,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1798244643\"",
-      "modified": "Sat, 26 Dec 2026 00:24:03 GMT",
+      "etag": "\"1798286995\"",
+      "modified": "Sat, 26 Dec 2026 12:09:55 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1480,7 +1480,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
           "event_at": null,
           "supporting": []
@@ -1497,7 +1497,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
           "event_at": null,
           "supporting": []
@@ -1509,7 +1509,7 @@
     "techcrunch-ai": {
       "etag": "W/\"fe584a4cd730063b1d818860b1d41b19\"",
       "modified": "Fri, 25 Dec 2026 23:44:59 GMT",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1876,7 +1876,7 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"aa796fa68720e5f04623dc88f61a7fd6\"",
+      "etag": "W/\"0891bd3f17b2e06220f648a3a33db42b\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1893,7 +1893,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
           "event_at": null,
           "supporting": []
@@ -1910,7 +1910,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
           "event_at": null,
           "supporting": []
@@ -1927,7 +1927,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
           "event_at": null,
           "supporting": []
@@ -1944,7 +1944,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
           "event_at": null,
           "supporting": []
@@ -1961,7 +1961,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
           "event_at": null,
           "supporting": []
@@ -1978,7 +1978,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
           "event_at": null,
           "supporting": []
@@ -1995,7 +1995,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
           "event_at": null,
           "supporting": []
@@ -2012,42 +2012,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "7caa49f7c80008790854",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-          "title": "Meta is glasslighting me on smart glasses privacy",
-          "published_at": "2026-12-23T12:30:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
-          "excerpt": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "6b157c7757c3d78cfa8c",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-          "title": "No human in the loop",
-          "published_at": "2026-12-23T12:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
-          "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
           "event_at": null,
           "supporting": []
         }
@@ -2062,6 +2028,40 @@
       "error_code": "",
       "items": [
         {
+          "id": "ed5aaa499ef23adb881b",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "published_at": "2026-12-26T10:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
+          "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d3cda947f777d7fa7539",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "title": "You’ll Need to Update Your Phone More Often Now",
+          "published_at": "2026-12-26T10:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
+          "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "101d6e5c7e911d1a75c0",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -2073,7 +2073,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
           "event_at": null,
           "supporting": []
@@ -2090,42 +2090,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "9133e90c49ec8a68acf5",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-          "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-          "published_at": "2026-12-23T10:30:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
-          "excerpt": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "ef2478f10792f3dcb043",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-          "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-          "published_at": "2026-12-23T07:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
-          "excerpt": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
           "event_at": null,
           "supporting": []
         }
@@ -2357,9 +2323,9 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"117465e830f9da437a27e49679c43f19\"",
+      "etag": "W/\"e2424d3de34ecb509c8749e27fc6dba3\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
         {
@@ -2374,14 +2340,14 @@
           "time_precision": "day",
           "source_date": "2026-12-24",
           "time_basis": "publication",
-          "collected_at": "2026-12-25T12:31:26.090501Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "Claude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks ➤ Claude Opus 5.6 (max) has a Cost per Task of $150, against $790 for GPT-6.3 Astra (max), $213 for Claude Fable 5.2 (max) and $114 for Claude Opus 5.5 (max). This covers tokens only, not the GPU time the agents use Artificial Analysis K Artificial Analysis Models Coding Agents Ima",
           "event_at": null,
           "supporting": []
         }
       ],
-      "discovered": 4,
-      "verified": 4
+      "discovered": 1,
+      "verified": 1
     },
     "openai-community": {
       "etag": "",
@@ -2401,7 +2367,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "From Jared Friedman’s announcement on X and follow-up We cooked up something fun for the holiday season with the OpenAI team. Introducing “12 days of Astra”: Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below. We were inspired by the incredible 3D games and worlds everyone’s been building with Astra 6.3. To participate, submit ",
           "event_at": null,
           "supporting": []
@@ -2418,7 +2384,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works across reasoning models, but is especially ",
           "event_at": null,
           "supporting": []
@@ -2448,8 +2414,8 @@
     "decoder": {
       "etag": "\"dbddc01f14c717c2864834cc5909d72c\"",
       "modified": "Fri, 25 Dec 2026 19:36:20 GMT",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "timeout",
       "items": [
         {
           "id": "0ac33e8f30bd176ab20e",
@@ -2643,7 +2609,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T00:31:37.433537Z",
+          "collected_at": "2026-12-26T12:32:04.752557Z",
           "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
           "event_at": null,
           "supporting": []
@@ -3568,6 +3534,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-26-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -12062,6 +12033,34 @@
       ],
       "entities": [
         "nvidia"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "745404a396e4ffb3a4c8",
+      "issue": "2026-12-26-pm",
+      "cutoff": "2026-12-26T12:30:00Z",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "urls": [
+        "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+      ],
+      "entities": [
+        "meta"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "ed5aaa499ef23adb881b",
+      "issue": "2026-12-26-pm",
+      "cutoff": "2026-12-26T12:30:00Z",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "urls": [
+        "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+      ],
+      "entities": [
+        "google"
       ],
       "versions": [],
       "event_type": "announcement"
