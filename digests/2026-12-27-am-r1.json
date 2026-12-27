@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-27-am",
+  "revision": 1,
+  "created_at": "2026-12-27T00:32:02.895316Z",
+  "cutoff": "2026-12-27T00:30:00Z",
+  "window_start": "2026-12-25T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "6ac6a20b4214ae3dce41",
+      "title": "阿里发布AI音乐模型HappyShrimp 2.0",
+      "summary": "阿里巴巴发布了全新的AI音乐模型HappyShrimp 2.0，据称该模型能够根据参考录音模仿歌手的声音，并生成长达十分钟的歌曲。",
+      "impact": "展示了AI在复杂声音模仿与长音频生成方面的进展。",
+      "category": "模型",
+      "score": 64.9,
+      "sources": [
+        {
+          "id": "6ac6a20b4214ae3dce41",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+          "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+          "published_at": "2026-12-26T10:19:36Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "性能结论基于公司声明，具体效果有待实际测试验证。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [
+        "2.0"
+      ],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "阿里巴巴发布AI音乐模型HappyShrimp 2.0，支持声音复制与长音频生成。",
+      "backfill": false
+    },
+    {
+      "id": "b4b8862199fb8ae32187",
+      "title": "腾讯发布开源权重模型Hy4.1 Flash",
+      "summary": "腾讯发布了专为办公和电脑操作打造的开源权重模型Hy4.1 Flash。该公司称，该模型在办公场景下的表现接近Deepseek，且成本远低于对方。",
+      "impact": "为办公AI应用提供了性价比更高的开源选择。",
+      "category": "模型",
+      "score": 57.29,
+      "sources": [
+        {
+          "id": "b4b8862199fb8ae32187",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+          "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "published_at": "2026-12-26T09:48:43Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "性能与成本对比为该公司声明，未提供详细的客观评测数据支持。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "deepseek"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "腾讯发布开源办公与电脑操作模型Hy4.1 Flash。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
