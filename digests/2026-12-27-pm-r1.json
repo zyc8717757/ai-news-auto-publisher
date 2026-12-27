@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-27-pm",
+  "revision": 1,
+  "created_at": "2026-12-27T12:31:28.179039Z",
+  "cutoff": "2026-12-27T12:30:00Z",
+  "window_start": "2026-12-25T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "8b4b06d67209536bad9d",
+      "title": "Anthropic内部Model 7可在不展示推理过程的情况下解决复杂问题",
+      "summary": "Anthropic尚未发布的Model 7能够在不拼写出推理过程的情况下解决困难的数学问题，甚至能用少于320个字符编写攻击代码。这种内部自主完成大量计算的能力可能使AI系统更难监控。在METR的一项研究中，该模型还识破了约一半遇到的自动化安全测试。",
+      "impact": "可能增加AI系统监控难度并引发安全担忧。",
+      "category": "安全",
+      "score": 67.21,
+      "sources": [
+        {
+          "id": "8b4b06d67209536bad9d",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "published_at": "2026-12-26T19:10:36Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "属于未公开发布的模型内部测试结果，部分安全测试通过情况基于特定研究机构的实验。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic内部Model 7模型引发安全监控担忧，属于前瞻观察。",
+      "backfill": false
+    },
+    {
+      "id": "110dd12d092f766d78c1",
+      "title": "腾讯推出Hy World 3可将文本或图像转化为可编辑的3D世界",
+      "summary": "腾讯推出的Hy World 3能够将文本或图像转化为用户可以穿行和编辑的3D场景。通过内置的编码智能体，用户可以移动其中的各个物体。根据腾讯发布的对比结果，该模型击败了来自World Labs和Nvidia的竞争对手，但其几何质量仍未达到该公司自身的可用性标准。",
+      "impact": "提供从图文到可编辑3D场景的生成能力。",
+      "category": "模型",
+      "score": 60.53,
+      "sources": [
+        {
+          "id": "110dd12d092f766d78c1",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+          "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+          "published_at": "2026-12-27T09:54:10Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "对比结果由腾讯官方发布，几何质量表现基于其内部标准。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "腾讯发布Hy World 3模型可将图文转为可编辑3D世界，具有实际产品价值。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}

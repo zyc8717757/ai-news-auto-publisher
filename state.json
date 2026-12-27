@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-27T00:30:00Z",
+  "last_covered_at": "2026-12-27T12:30:00Z",
   "ai_attempts": [
     "2026-12-26T00:31:57.478958Z",
     "2026-12-26T00:32:05.366165Z",
@@ -1164,7 +1164,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"1rTN1A\"",
+      "etag": "\"scdxEQ\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1227,7 +1227,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"ad42835493d63bd4d780866261a06c089bd138a2520d0a6f1febe674d141922b\"",
+      "etag": "W/\"1848e7c5ad62cbf70492e725774558b2e99fe56b4e7438c62bbcc69eee9276cf\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1254,7 +1254,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"a361c0f88485d33354a1ac4ed26c737c54da6790a788d951662b7dd9158b6a23\"",
+      "etag": "W/\"244bfbbf82a3245502846c959fe704df7407c09d600f15eb83e23e5dc21a7b23\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1271,7 +1271,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (#71117,",
           "event_at": null,
           "supporting": []
@@ -1281,29 +1281,11 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"5339032d6edafe25485948ee96975e2f055da828c2b17291894f8f05ca2f7711\"",
+      "etag": "W/\"2626aaf069d34b0035c83233fcf2458eff7d215ada2967f40987686172f89bd6\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [
-        {
-          "id": "ef6d24433fd1899acf56",
-          "source_id": "ollama",
-          "source_name": "Ollama Releases",
-          "group": "ollama",
-          "trust": "official",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-          "title": "Ollama Releases: v0.40.26",
-          "published_at": "2026-12-24T04:43:37Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no longer returns an error when an earlier tool c",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 30,
       "verified": 30
     },
@@ -1317,7 +1299,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"d2735d62d10e93c0e4a27144e260d3c8ac509968ab6ed0e274278d165a3e5139\"",
+      "etag": "W/\"090a8d3c562fc5d50d37d98c126419178cee0bdba0a07548ee4be10a5f288b45\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1334,7 +1316,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Changes since langchain-core==1.9.6 release(core): 1.9.7 (#42663) fix(core): default to empty properties in `BaseTool.args` (#39916) chore(core): add @override annotations (#42582) chore(core): bump mypy to 2.5 (#42538)",
           "event_at": null,
           "supporting": []
@@ -1433,8 +1415,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1798330243\"",
-      "modified": "Sun, 27 Dec 2026 00:10:43 GMT",
+      "etag": "\"1798374105\"",
+      "modified": "Sun, 27 Dec 2026 12:21:45 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1450,7 +1432,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
           "event_at": null,
           "supporting": []
@@ -1462,7 +1444,7 @@
     "techcrunch-ai": {
       "etag": "W/\"f479eee02d176b341acc48f35a3291cf\"",
       "modified": "Sat, 26 Dec 2026 21:30:39 GMT",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1653,30 +1635,13 @@
           "excerpt": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
           "event_at": null,
           "supporting": []
-        },
-        {
-          "id": "771bc689e3390b821d3b",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-          "published_at": "2026-12-24T12:00:10Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-25T12:31:26.090501Z",
-          "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-          "event_at": null,
-          "supporting": []
         }
       ],
       "discovered": 20,
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"67bc81bc08872cede2c63078eab0924c\"",
+      "etag": "W/\"1176d5155a0ae90226cd9714fd15156f\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1693,7 +1658,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
           "event_at": null,
           "supporting": []
@@ -1710,7 +1675,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
           "event_at": null,
           "supporting": []
@@ -1727,42 +1692,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "34700f698502ae967394",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-          "title": "The night sky is not your server farm",
-          "published_at": "2026-12-24T12:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "70b6a6367853d148c515",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "published_at": "2026-12-24T10:50:37Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
           "event_at": null,
           "supporting": []
         }
@@ -1777,6 +1708,40 @@
       "error_code": "",
       "items": [
         {
+          "id": "f5b8b12eb5674a75e9b3",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+          "title": "Vibe Printing Is the Future of Manufacturing",
+          "published_at": "2026-12-27T11:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
+          "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "335d4ce30b6556681b6e",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+          "title": "It’s Official. I’m a Widget Guy Now",
+          "published_at": "2026-12-27T10:30:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
+          "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "ed5aaa499ef23adb881b",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -1788,7 +1753,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
           "event_at": null,
           "supporting": []
@@ -1805,42 +1770,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "101d6e5c7e911d1a75c0",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-          "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-          "published_at": "2026-12-24T11:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "762e4e5804577b8c07cb",
-          "source_id": "wired-ai",
-          "source_name": "WIRED AI",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-          "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-          "published_at": "2026-12-24T11:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
           "event_at": null,
           "supporting": []
         }
@@ -2072,19 +2003,19 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"e2424d3de34ecb509c8749e27fc6dba3\"",
+      "etag": "W/\"5338f1e039d4a1bbd37a94950c48290a\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [],
-      "discovered": 1,
-      "verified": 1
+      "discovered": 0,
+      "verified": 0
     },
     "openai-community": {
       "etag": "",
       "modified": "",
-      "status": "error",
-      "error_code": "http_429",
+      "status": "ok",
+      "error_code": "",
       "items": [
         {
           "id": "fb4e9829ed8c995b72ff",
@@ -2098,25 +2029,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-26T12:32:04.752557Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "From Jared Friedman’s announcement on X and follow-up We cooked up something fun for the holiday season with the OpenAI team. Introducing “12 days of Astra”: Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below. We were inspired by the incredible 3D games and worlds everyone’s been building with Astra 6.3. To participate, submit ",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c247b75f253a8f4c6a8c",
-          "source_id": "openai-community",
-          "source_name": "OpenAI 官方开发者公告",
-          "group": "openai",
-          "trust": "official",
-          "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
-          "title": "Sound generation in ChatGPT and Codex",
-          "published_at": "2026-12-24T03:31:04.248000Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-26T12:32:04.752557Z",
-          "excerpt": "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on ChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start. Sound generation works across reasoning models, but is especially ",
           "event_at": null,
           "supporting": []
         }
@@ -2143,11 +2057,62 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"90baa7d5076aac78ed4196d0bd15b555\"",
-      "modified": "Sat, 26 Dec 2026 19:11:15 GMT",
+      "etag": "\"ac200ed65d646240da420123dd01a3de\"",
+      "modified": "Sun, 27 Dec 2026 10:47:57 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "e01766d9134443220558",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "published_at": "2026-12-27T10:45:24Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
+          "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared firs",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "110dd12d092f766d78c1",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+          "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+          "published_at": "2026-12-27T09:54:10Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
+          "excerpt": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Tencent's Hy World 3 turns text or images into editable 3D worlds appeared first on",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d775f3bcb7fd4cacfbf4",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+          "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+          "published_at": "2026-12-27T09:50:42Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
+          "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI nee",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "8b4b06d67209536bad9d",
           "source_id": "decoder",
@@ -2160,7 +2125,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve com",
           "event_at": null,
           "supporting": []
@@ -2177,7 +2142,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you'",
           "event_at": null,
           "supporting": []
@@ -2194,7 +2159,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review mis",
           "event_at": null,
           "supporting": []
@@ -2211,7 +2176,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -2228,7 +2193,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -2245,7 +2210,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on Th",
           "event_at": null,
           "supporting": []
@@ -2262,59 +2227,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
+          "collected_at": "2026-12-27T12:31:28.179039Z",
           "excerpt": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "7977bbd9058213a5ee16",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-          "title": "Researchers test AI agents on cloning popular open-source software without source code",
-          "published_at": "2026-12-26T08:12:33Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on ",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "99f7e32cad9d58e75a31",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-          "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-          "published_at": "2026-12-26T08:00:06Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them loc",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "0ac33e8f30bd176ab20e",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-          "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-          "published_at": "2026-12-25T19:35:47Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-27T00:32:02.895316Z",
-          "excerpt": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenA",
           "event_at": null,
           "supporting": []
         }
@@ -3257,6 +3171,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-27-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -11808,6 +11727,32 @@
       "entities": [
         "deepseek"
       ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "8b4b06d67209536bad9d",
+      "issue": "2026-12-27-pm",
+      "cutoff": "2026-12-27T12:30:00Z",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "urls": [
+        "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+      ],
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "110dd12d092f766d78c1",
+      "issue": "2026-12-27-pm",
+      "cutoff": "2026-12-27T12:30:00Z",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "urls": [
+        "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+      ],
+      "entities": [],
       "versions": [],
       "event_type": "announcement"
     }
