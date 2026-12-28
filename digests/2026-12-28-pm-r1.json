@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-28-pm",
+  "revision": 1,
+  "created_at": "2026-12-28T12:32:11.679796Z",
+  "cutoff": "2026-12-28T12:30:00Z",
+  "window_start": "2026-12-26T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "e6699be788df6697dbf0",
+      "title": "谷歌计划自2027年1月起限制AI代理访问其广告管理平台",
+      "summary": "据报道，谷歌宣布自2027年1月起，AI代理和自主浏览器需要获得谷歌的许可才能访问Ad Manager。谷歌广告已经实施了类似限制，但该公司表示目前对AI代理并非全面禁止。相关措施预计将影响未来自动化工具与广告平台的交互方式。",
+      "impact": "规范AI代理对广告平台的访问，影响自动化工具布局。",
+      "category": "产品",
+      "score": 59.44,
+      "sources": [
+        {
+          "id": "e6699be788df6697dbf0",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+          "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+          "published_at": "2026-12-28T11:45:23Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "全面禁令的具体执行细则及未来政策调整尚不明确。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google宣布将限制AI代理访问其广告管理平台，对AI Agent生态有直接影响。",
+      "backfill": false
+    },
+    {
+      "id": "7793c1a81ba60c9955e4",
+      "title": "谷歌DeepMind为Gemini推出新防护措施以防范加密破解风险",
+      "summary": "谷歌DeepMind正在为其最新的Gemini模型Carbon和Neon推出新的防护措施，并计划更新使用政策。该公司表示，AI正在增加针对广泛使用加密方法的攻击风险。此前美国国家安全局（NSA）和网络安全与基础设施安全局（CISA）已呼吁更快转向抗量子加密。",
+      "impact": "提升最新Gemini模型的安全性，降低AI协助破解加密的风险。",
+      "category": "安全",
+      "score": 57.18,
+      "sources": [
+        {
+          "id": "7793c1a81ba60c9955e4",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "published_at": "2026-12-27T18:35:03Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "新防护措施在实际复杂攻击场景中的防御效果有待进一步验证。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google DeepMind为Gemini模型推出新安全防护，防止其协助破解加密技术。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}

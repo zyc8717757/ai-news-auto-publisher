@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-28T00:30:00Z",
+  "last_covered_at": "2026-12-28T12:30:00Z",
   "ai_attempts": [
     "2026-12-26T12:33:09.129025Z",
     "2026-12-26T12:33:14.829737Z",
@@ -1164,7 +1164,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"g8Fhow\"",
+      "etag": "\"Zz3UnQ\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1181,7 +1181,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "",
           "event_at": null,
           "supporting": []
@@ -1209,8 +1209,8 @@
       "verified": 50
     },
     "microsoft-research": {
-      "etag": "\"70b5fc6c7e0fc97c22538b9af192813e\"",
-      "modified": "Sun, 27 Dec 2026 23:55:11 GMT",
+      "etag": "\"503787df06851417d2fb6b3fc6141cf6\"",
+      "modified": "Mon, 28 Dec 2026 03:27:28 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1247,8 +1247,8 @@
     "pytorch": {
       "etag": "W/\"2a7879904928bc78c59bc8e573dc1330d18cb8ef0aa5ce6ab11cc6be0dd57945\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1256,8 +1256,8 @@
     "transformers": {
       "etag": "W/\"e6d0ee539e7ff4b5ae37408a1c96a2da89b4d72506552e5bb86157fc12d6dc84\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1265,8 +1265,8 @@
     "diffusers": {
       "etag": "W/\"dd0f4ba70dd335c94594c5d8338622290b31f8ea14c5cac71096edbe557a16e2\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1274,8 +1274,8 @@
     "vllm": {
       "etag": "W/\"6de02fad62aa0508cd8c8ff95ad78fc87239075e4593fb03d72bb35b0a953143\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [
         {
           "id": "c65fdced01abb5267a56",
@@ -1301,8 +1301,8 @@
     "ollama": {
       "etag": "W/\"8eefd62242c7f357bd13c4a1ce4d45f4546b3b200644859aa6c44d0129c01d69\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1310,8 +1310,8 @@
     "llama-cpp": {
       "etag": "W/\"665cdd6370d82869aae2b4ec65773e896f75711f57693f3dd8810f64e9a5e567\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 0,
       "verified": 0
@@ -1319,8 +1319,8 @@
     "langchain": {
       "etag": "W/\"2a68f1ed291f54f377035d80be28f74af05d71db930b302ab8e975b0225acd6e\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [
         {
           "id": "e36f690d84a54e22ada3",
@@ -1346,8 +1346,8 @@
     "langgraph": {
       "etag": "W/\"daaba7e910e09181f1c1690481d1be5fd3b4324fa7c95cec64836a6a5969ce7a\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [],
       "discovered": 30,
       "verified": 30
@@ -1355,8 +1355,8 @@
     "litellm": {
       "etag": "W/\"27710c2cfdc3aaba4cdbf8c612308f07010e638666f5e555588e03bf4004c000\"",
       "modified": "",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_403",
       "items": [
         {
           "id": "0844b5ca49d4c3509325",
@@ -1433,8 +1433,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1798417363\"",
-      "modified": "Mon, 28 Dec 2026 00:22:43 GMT",
+      "etag": "\"1798460621\"",
+      "modified": "Mon, 28 Dec 2026 12:23:41 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1444,7 +1444,7 @@
     "techcrunch-ai": {
       "etag": "W/\"d34cdb6837929db7b6e84f3425c339da\"",
       "modified": "Sun, 27 Dec 2026 22:15:06 GMT",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1563,25 +1563,25 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"e1cfe93e31d1e67b8bae33b26b7a9831\"",
-      "modified": "Sun, 27 Dec 2026 13:27:28 GMT",
+      "etag": "\"c5736e6d60aaf2f9eb625d406451dc19\"",
+      "modified": "Mon, 28 Dec 2026 12:07:49 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
         {
-          "id": "5342842e274e1eb22fe9",
+          "id": "1265a94f1eed19cd23a2",
           "source_id": "ars",
           "source_name": "Ars Technica",
           "group": "conde-nast",
           "trust": "media",
-          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "published_at": "2026-12-25T11:00:28Z",
+          "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "published_at": "2026-12-28T12:00:05Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
-          "excerpt": "This holiday season, give the gift of repairability.",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
           "event_at": null,
           "supporting": []
         }
@@ -1590,25 +1590,42 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"c445d1f04bf3b725efaedfd8599cae59\"",
+      "etag": "W/\"3e89b31468a920363a0fa5939e2b5562\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
         {
-          "id": "ffe6db58d84e6bd30132",
+          "id": "9cddf240f6998b29f6b7",
           "source_id": "theverge-ai",
           "source_name": "The Verge AI",
           "group": "vox",
           "trust": "media",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "published_at": "2026-12-25T12:00:00Z",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "title": "The year AI broke our faith in the written world",
+          "published_at": "2026-12-28T12:30:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
-          "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "7998aa4757501d6d13b4",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "title": "The AI race to where?",
+          "published_at": "2026-12-28T12:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
           "event_at": null,
           "supporting": []
         }
@@ -1623,6 +1640,40 @@
       "error_code": "",
       "items": [
         {
+          "id": "e7d421696fcee979edc9",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+          "title": "Math Drama Is Officially the Sexiest Drama",
+          "published_at": "2026-12-28T11:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4b3155334f6d066625c4",
+          "source_id": "wired-ai",
+          "source_name": "WIRED AI",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+          "title": "The Most Dangerous People on the Internet in 2026",
+          "published_at": "2026-12-28T10:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "f5b8b12eb5674a75e9b3",
           "source_id": "wired-ai",
           "source_name": "WIRED AI",
@@ -1634,7 +1685,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
           "event_at": null,
           "supporting": []
@@ -1651,7 +1702,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
           "event_at": null,
           "supporting": []
@@ -1668,7 +1719,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
           "event_at": null,
           "supporting": []
@@ -1685,7 +1736,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
           "event_at": null,
           "supporting": []
@@ -1706,8 +1757,8 @@
     "hackernews": {
       "etag": "",
       "modified": "Mon, 28 Dec 2026 00:19:36 GMT",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "http_502",
       "items": [
         {
           "id": "c63d1329a0bba52a6802",
@@ -1918,13 +1969,31 @@
       "verified": 50
     },
     "juya-discovery": {
-      "etag": "W/\"5338f1e039d4a1bbd37a94950c48290a\"",
+      "etag": "W/\"23f426b329c92c116e1a8e42b01794fb\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [],
-      "discovered": 0,
-      "verified": 0
+      "items": [
+        {
+          "id": "a696edd28276d6cb91fa",
+          "source_id": "primary-google",
+          "source_name": "Google DeepMind",
+          "group": "google",
+          "trust": "official",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "published_at": "2026-12-27T14:50:31.082052Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "Preventing the use of Gemini for breaking widely used cryptographic schemes December 27, 2026 Models Dedicated cryptanalysis safeguards for Gemini Share Copied Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud in",
+          "event_at": null,
+          "supporting": []
+        }
+      ],
+      "discovered": 1,
+      "verified": 1
     },
     "openai-community": {
       "etag": "",
@@ -1944,7 +2013,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "From Jared Friedman’s announcement on X and follow-up We cooked up something fun for the holiday season with the OpenAI team. Introducing “12 days of Astra”: Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below. We were inspired by the incredible 3D games and worlds everyone’s been building with Astra 6.3. To participate, submit ",
           "event_at": null,
           "supporting": []
@@ -1972,11 +2041,79 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"36da9130934189e7f0742d31fd715fc1\"",
-      "modified": "Sun, 27 Dec 2026 18:36:51 GMT",
+      "etag": "\"e157c6aa01739aa88e1e083eb0349652\"",
+      "modified": "Mon, 28 Dec 2026 11:47:47 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "e6699be788df6697dbf0",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+          "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+          "published_at": "2026-12-28T11:45:23Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "e108dbd0e74477245d77",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+          "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+          "published_at": "2026-12-28T11:11:06Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abr",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "ee217b13fb41ea34c7cd",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+          "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+          "published_at": "2026-12-28T10:24:36Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are stan",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "98fe620f98c18c6330ab",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+          "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+          "published_at": "2026-12-28T09:00:37Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
+          "excerpt": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "7793c1a81ba60c9955e4",
           "source_id": "decoder",
@@ -1989,7 +2126,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encr",
           "event_at": null,
           "supporting": []
@@ -2006,7 +2143,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeare",
           "event_at": null,
           "supporting": []
@@ -2023,7 +2160,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data faile",
           "event_at": null,
           "supporting": []
@@ -2040,7 +2177,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared firs",
           "event_at": null,
           "supporting": []
@@ -2057,7 +2194,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Tencent's Hy World 3 turns text or images into editable 3D worlds appeared first on",
           "event_at": null,
           "supporting": []
@@ -2074,76 +2211,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
+          "collected_at": "2026-12-28T12:32:11.679796Z",
           "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI nee",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "8b4b06d67209536bad9d",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-          "published_at": "2026-12-26T19:10:36Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
-          "excerpt": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve com",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c6c8fe93d2f828c4420c",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-          "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-          "published_at": "2026-12-26T13:36:24Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
-          "excerpt": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you'",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "503feaecc65786b6687c",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-          "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-          "published_at": "2026-12-26T11:32:50Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
-          "excerpt": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review mis",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "6ac6a20b4214ae3dce41",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-          "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-          "published_at": "2026-12-26T10:19:36Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-28T00:31:35.974591Z",
-          "excerpt": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
         }
@@ -3096,6 +3165,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-28-pm-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -11683,6 +11757,34 @@
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "urls": [
         "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ],
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "e6699be788df6697dbf0",
+      "issue": "2026-12-28-pm",
+      "cutoff": "2026-12-28T12:30:00Z",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "urls": [
+        "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+      ],
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "7793c1a81ba60c9955e4",
+      "issue": "2026-12-28-pm",
+      "cutoff": "2026-12-28T12:30:00Z",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "urls": [
+        "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
       ],
       "entities": [
         "google"
