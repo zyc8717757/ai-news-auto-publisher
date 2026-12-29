@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-29-pm",
+  "revision": 1,
+  "created_at": "2026-12-29T12:31:34.370482Z",
+  "cutoff": "2026-12-29T12:30:00Z",
+  "window_start": "2026-12-27T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "4a27d379657eb5429819",
+      "title": "Diffusers 0.44.0发布，支持Ideogram 4.6 dev及多项新特性",
+      "summary": "Diffusers 0.44.0版本正式发布，集成Ideogram 4.6 dev模型，支持文本生成图像及基于参考图的图像编辑。新版本引入实验性命令行工具`diffusers serve`以提供HTTP服务，并增加量化运行模式、混合并行处理以及来自Comfy Kitchen的两款注意力后端，旨在提升多GPU环境下的模型推理与部署灵活性。",
+      "impact": "增强了Diffusers库在复杂图像生成任务和多GPU并行部署上的能力。",
+      "category": "模型",
+      "score": 72.07,
+      "sources": [
+        {
+          "id": "4a27d379657eb5429819",
+          "source_id": "diffusers",
+          "source_name": "Diffusers Releases",
+          "group": "huggingface",
+          "trust": "official",
+          "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+          "title": "Diffusers Releases: Diffusers 0.44.0: Ideogram 4.6 dev, diffusers serve, quantization, and hybrid parallelism",
+          "published_at": "2026-12-29T05:29:41Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。",
+      "entities": [
+        "huggingface"
+      ],
+      "versions": [
+        "0.44.0",
+        "4.6"
+      ],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Hugging Face发布Diffusers 0.44.0，集成Ideogram 4.6 dev模型，支持图像编辑及高级推理优化，对开发者有重要实际意义。",
+      "backfill": false
+    },
+    {
+      "id": "bfa1780dde5e79b4bc7b",
+      "title": "OpenAI Codex Cloud推出浏览器端iOS应用实时预览功能",
+      "summary": "OpenAI推出Codex Cloud服务，允许用户在浏览器中直接开发并测试iPhone和iPad应用程序。该功能支持ChatGPT Plus、Pro及Business订阅用户在桌面端或iPhone端进行交互式预览，无需预先配置Xcode环境。不过，该工具暂不支持Android及Apple Watch应用，且应用最终发布仍需通过配备Xcode的Mac设备完成。",
+      "impact": "显著降低了iOS应用开发的初期环境搭建门槛，提升了跨设备测试的便捷性。",
+      "category": "产品",
+      "score": 60.46,
+      "sources": [
+        {
+          "id": "bfa1780dde5e79b4bc7b",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+          "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+          "published_at": "2026-12-29T09:35:14Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI推出Codex Cloud实现浏览器实时预览iOS应用，显著降低移动开发测试门槛。",
+      "backfill": false
+    },
+    {
+      "id": "5f7be6b405c87c77a556",
+      "title": "Anthropic移除Claude Desktop应用中的设备信息收集模块",
+      "summary": "媒体报道称，Anthropic已从Claude Desktop应用中移除名为“Umber Finch”的模块。该模块此前被发现会在未明确告知的情况下执行153次本地系统查询以采集设备信息。由于引发舆论争议并被批评为类似“间谍软件”的行为，Anthropic目前已采取移除措施。",
+      "impact": "提升了用户隐私透明度，但引发了外界对AI应用后台数据收集行为的安全性质疑。",
+      "category": "安全",
+      "score": 62.31,
+      "sources": [
+        {
+          "id": "5f7be6b405c87c77a556",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "published_at": "2026-12-29T11:11:29Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic在Claude桌面版中移除涉嫌隐私风险的“Umber Finch”模块，涉及安全与隐私政策的重大调整。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
