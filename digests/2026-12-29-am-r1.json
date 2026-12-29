@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-29-am",
+  "revision": 1,
+  "created_at": "2026-12-29T00:37:51.623677Z",
+  "cutoff": "2026-12-29T00:30:00Z",
+  "window_start": "2026-12-27T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "cff45173d5416087ebe5",
+      "title": "特朗普称将不签署但允许AI出口管制法案生效",
+      "summary": "美国总统唐纳德·特朗普表示，他不会签署一项旨在限制中国获取先进AI芯片的出口管制法案，但会允许其成为法律。特朗普在社交平台发文称，该新立法存在误导，并将对美中关系造成严重损害。",
+      "impact": "该法案将对先进AI芯片对华出口形成限制，可能影响相关产业链及美中科技关系。",
+      "category": "安全",
+      "score": 57.57,
+      "sources": [
+        {
+          "id": "cff45173d5416087ebe5",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "published_at": "2026-12-28T15:13:10Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "特朗普称该法案将造成严重损害，其实际实施效果及后续影响尚待观察。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "policy",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "美国总统特朗普表态不签署但允许更严格的AI芯片出口管制法案生效，对全球半导体与AI供应链具重大地缘政治与政策影响。",
+      "backfill": false
+    },
+    {
+      "id": "0c0fdba74f4fa60607f4",
+      "title": "Anthropic因Claude应用隐藏数据收集遭批评",
+      "summary": "在用户报告名为“Umber Finch”的模块在测试期间运行了153次系统查询并追踪键盘与鼠标活动后，Anthropic关闭了Claude Desktop中的设备验证测试。Anthropic的Addy Osmani称该模块旨在检测账户农场，并未读取用户的聊天内容。",
+      "impact": "引发了公众对AI应用端数据收集与用户隐私保护的关注与讨论。",
+      "category": "安全",
+      "score": 56.16,
+      "sources": [
+        {
+          "id": "0c0fdba74f4fa60607f4",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+          "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+          "published_at": "2026-12-28T15:38:17Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "官方称该模块用于检测账户农场，其实际数据收集范围和影响仍面临争议。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic因Claude应用内隐藏设备验证和遥测数据收集引发争议并关闭测试，涉及隐私安全与大厂合规政策。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
