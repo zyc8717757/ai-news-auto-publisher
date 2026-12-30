@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2026-12-29T12:30:00Z",
+  "last_covered_at": "2026-12-30T00:30:00Z",
   "ai_attempts": [
     "2026-12-28T00:32:18.091412Z",
     "2026-12-28T12:32:30.835110Z",
@@ -1170,7 +1170,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"ML9Mmg\"",
+      "etag": "\"gsRKEA\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1187,7 +1187,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "",
           "event_at": null,
           "supporting": []
@@ -1203,6 +1203,40 @@
       "error_code": "",
       "items": [
         {
+          "id": "2270658696fa7f50e7b7",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "title": "60 of our biggest announcements in 2026",
+          "published_at": "2026-12-29T15:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "3a38614c1e110685cf66",
+          "source_id": "google-ai",
+          "source_name": "Google AI",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "title": "The latest AI news we announced in December 2026",
+          "published_at": "2026-12-29T15:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
           "id": "bb655b0433d72ed23b91",
           "source_id": "google-ai",
           "source_name": "Google AI",
@@ -1214,7 +1248,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
           "event_at": null,
           "supporting": []
@@ -1233,8 +1267,8 @@
       "verified": 50
     },
     "microsoft-research": {
-      "etag": "\"38dc9427eaee9a0f8c7ae852afbd5846\"",
-      "modified": "Tue, 29 Dec 2026 03:39:20 GMT",
+      "etag": "\"6d6177313ea372ae76057fe69b8bf05b\"",
+      "modified": "Tue, 29 Dec 2026 21:53:55 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1269,7 +1303,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"655136b7b307cedb8b264ffbd9be8cac45714264fef72fe9e2ee8b3f6cfcb44d\"",
+      "etag": "W/\"f555c37202621017d6246576b7a8f2d9cd0f35c6e6e8da0973790cabca115a7f\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1287,7 +1321,7 @@
       "verified": 30
     },
     "diffusers": {
-      "etag": "W/\"db972c48e9451a05b59986605f9d9020402ce27e437b280302e65909e79763be\"",
+      "etag": "W/\"0bc50207d74fee4414331718fdb654effc7457ca627687f3d223d9005b2406df\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1304,7 +1338,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "> [!TIP] > You can now edit images with Ideogram 4.6 dev, serve a pipeline over HTTP from the command line, and split both model weights and long sequences across GPUs. This release also adds two ways to run compressed models and two new attention backends from Comfy Kitchen. ## Ideogram 4.6 dev [Ideogram 4.6 dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) generates images from text and ",
           "event_at": null,
           "supporting": []
@@ -1314,7 +1348,7 @@
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"1be7aa3123c9b0eb76cdfaf5d6240a18fd7d294b7b7668ff837a7da19a7e8d83\"",
+      "etag": "W/\"8311a0c0c1c1e6c5aeb1a052d2685d01726b1febd7d7de9d67d081a8947560b2\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1323,7 +1357,7 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"31179792dd54e51211388ca712fa74ec8b608d023feba18ab03cabf3cb3a2828\"",
+      "etag": "W/\"00e02de48b377b76fe5de56ffa0b15d029661fbbf3e95a03fa0347cb949f87ea\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1332,7 +1366,7 @@
       "verified": 30
     },
     "llama-cpp": {
-      "etag": "W/\"bcf6c43278ec8f614b443c63bb9623280540b0243cbe7f2f730b0715eacd115e\"",
+      "etag": "W/\"2f348414c9ae3a466e67a9472d07113f314f0836051f710d1bb8384a252302f4\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1341,7 +1375,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"9bdae278223cd222840fae85107ad48354c21e3cbffe1e56ad697a017b2316d4\"",
+      "etag": "W/\"47e691d36f608815bca607250101f477b9105215f639d51ed809545106284777\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1358,25 +1392,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Changes since langchain-core==1.9.7 release(core): 1.9.8 (#42700) fix(core): keep declared message fields when converting message dicts (#42696)",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e36f690d84a54e22ada3",
-          "source_id": "langchain",
-          "source_name": "LangChain Releases",
-          "group": "langchain",
-          "trust": "official",
-          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
-          "title": "LangChain Releases: langchain-core==1.9.7",
-          "published_at": "2026-12-26T22:43:08Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
-          "excerpt": "Changes since langchain-core==1.9.6 release(core): 1.9.7 (#42663) fix(core): default to empty properties in `BaseTool.args` (#39916) chore(core): add @override annotations (#42582) chore(core): bump mypy to 2.5 (#42538)",
           "event_at": null,
           "supporting": []
         }
@@ -1387,7 +1404,7 @@
     "langgraph": {
       "etag": "W/\"5ba140e5e885095b07a29a026a4fa5148d6c23f45d018b88964ed6c616c14d15\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -1412,13 +1429,31 @@
       "verified": 30
     },
     "litellm": {
-      "etag": "W/\"27710c2cfdc3aaba4cdbf8c612308f07010e638666f5e555588e03bf4004c000\"",
+      "etag": "W/\"3c10c42cfb4f273d12ab1c3d596ed03caaa839646aa5c0e166fa21ee3a29f137\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [],
-      "discovered": 22,
-      "verified": 22
+      "items": [
+        {
+          "id": "c7d442de5e640f582529",
+          "source_id": "litellm",
+          "source_name": "LiteLLM Releases",
+          "group": "berriai",
+          "trust": "official",
+          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+          "title": "LiteLLM Releases: v1.116.0",
+          "published_at": "2026-12-29T23:57:19Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "## Verify Docker Image Signature ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.116.0 ``` ## What's Changed * fix(cost-map): add the 2026-12-16 removal date to the Meta Muse Spark Contributor rows by @devin-ai",
+          "event_at": null,
+          "supporting": []
+        }
+      ],
+      "discovered": 23,
+      "verified": 23
     },
     "arxiv-ai": {
       "etag": "f21fc5f04cec1e3e72f6460833ef71297d534333549866f6d61221d851362d41",
@@ -1457,8 +1492,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1798547129\"",
-      "modified": "Tue, 29 Dec 2026 12:25:29 GMT",
+      "etag": "\"1798590081\"",
+      "modified": "Wed, 30 Dec 2026 00:21:21 GMT",
       "status": "ok",
       "error_code": "",
       "items": [],
@@ -1466,11 +1501,96 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"110a37505fb0e179438d1d26cdc243e1\"",
-      "modified": "Mon, 28 Dec 2026 23:22:52 GMT",
-      "status": "unchanged",
+      "etag": "W/\"ae88461bce25898151f19bed3f6de9cf\"",
+      "modified": "Wed, 30 Dec 2026 00:02:31 GMT",
+      "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "6786eb116754e9ca5290",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "published_at": "2026-12-30T00:02:26Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "2db4cf3b9fa8c8377e10",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "published_at": "2026-12-29T23:23:56Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "aedbdae572fdea415c62",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "published_at": "2026-12-29T20:15:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "21022bb6a336fa501dc3",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "published_at": "2026-12-29T16:05:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "9029bbdd3760f7fef05a",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "published_at": "2026-12-29T15:45:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "107c36ddee9dc6cb5720",
           "source_id": "techcrunch-ai",
@@ -1483,7 +1603,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
           "event_at": null,
           "supporting": []
@@ -1500,7 +1620,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
           "event_at": null,
           "supporting": []
@@ -1517,7 +1637,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
           "event_at": null,
           "supporting": []
@@ -1534,7 +1654,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
           "event_at": null,
           "supporting": []
@@ -1551,7 +1671,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
           "event_at": null,
           "supporting": []
@@ -1568,42 +1688,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "0f9f14b037ed8a615b88",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "published_at": "2026-12-26T21:30:32Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
-          "excerpt": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "4323d7f063e522b22042",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "published_at": "2026-12-26T18:25:12Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-29T00:37:51.623677Z",
-          "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
           "event_at": null,
           "supporting": []
         }
@@ -1621,11 +1707,62 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"9157ccebe21bb7b937b4b0f4738a6c51\"",
-      "modified": "Tue, 29 Dec 2026 12:00:15 GMT",
+      "etag": "\"26bcbc205202545153113ea5833361be\"",
+      "modified": "Tue, 29 Dec 2026 21:17:28 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "27fc28df53624caf404e",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "published_at": "2026-12-29T20:41:40Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "c72f9d0df8ea6cc2ebbc",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "published_at": "2026-12-29T18:10:01Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "37b7c787d55b20ed8bc6",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "published_at": "2026-12-29T13:00:18Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "197790bfb527e37fb06d",
           "source_id": "ars",
@@ -1638,7 +1775,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
           "event_at": null,
           "supporting": []
@@ -1655,7 +1792,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
           "event_at": null,
           "supporting": []
@@ -1672,7 +1809,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "No word on whether the fish were ill-tempered, before or after the lasers.",
           "event_at": null,
           "supporting": []
@@ -1689,7 +1826,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
           "event_at": null,
           "supporting": []
@@ -1706,7 +1843,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "So far, no details on what's gone wrong, or schedule for restoring access.",
           "event_at": null,
           "supporting": []
@@ -1723,7 +1860,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Awareness of predators seems to spread like a contagion through gaze networks.",
           "event_at": null,
           "supporting": []
@@ -1740,7 +1877,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens.",
           "event_at": null,
           "supporting": []
@@ -1757,7 +1894,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
           "event_at": null,
           "supporting": []
@@ -1767,11 +1904,79 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"6ca8fe2c9a8c2d1c22b329187ad666d2\"",
+      "etag": "W/\"20f6781926cd6c5c071755b2287bce80\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "1e753c59111cefed5683",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "published_at": "2026-12-29T22:44:41Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "410813efb31a7a331ce8",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "title": "PlayStation has been training AI on your personal data for months",
+          "published_at": "2026-12-29T13:57:14Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "b693adb911cd1e4fee1b",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "published_at": "2026-12-29T13:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4ba18e54e15e3f2b188d",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "published_at": "2026-12-29T13:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "5f7be6b405c87c77a556",
           "source_id": "theverge-ai",
@@ -1784,7 +1989,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
           "event_at": null,
           "supporting": []
@@ -1801,7 +2006,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
           "event_at": null,
           "supporting": []
@@ -1818,7 +2023,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
           "event_at": null,
           "supporting": []
@@ -1835,7 +2040,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
           "event_at": null,
           "supporting": []
@@ -1852,7 +2057,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
           "event_at": null,
           "supporting": []
@@ -1879,7 +2084,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
           "event_at": null,
           "supporting": []
@@ -1896,7 +2101,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
           "event_at": null,
           "supporting": []
@@ -1913,7 +2118,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
           "event_at": null,
           "supporting": []
@@ -1930,7 +2135,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
           "event_at": null,
           "supporting": []
@@ -1947,7 +2152,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
           "event_at": null,
           "supporting": []
@@ -1964,7 +2169,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
           "event_at": null,
           "supporting": []
@@ -2199,7 +2404,7 @@
     "juya-discovery": {
       "etag": "W/\"81e549bde55dc6569ab8eadb72feec6f\"",
       "modified": "",
-      "status": "ok",
+      "status": "unchanged",
       "error_code": "",
       "items": [
         {
@@ -2251,11 +2456,62 @@
       "verified": 0
     },
     "decoder": {
-      "etag": "\"67f11224a712ab686bd0949b151ff8bd\"",
-      "modified": "Tue, 29 Dec 2026 11:00:52 GMT",
+      "etag": "\"f3a12f05b3e7d51bee9d8144dd479dd2\"",
+      "modified": "Tue, 29 Dec 2026 19:07:52 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "6315518fff30717e6668",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+          "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+          "published_at": "2026-12-29T19:06:07Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "d479941aad1fc23a54e5",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "published_at": "2026-12-29T17:35:23Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The a",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4a1edeff793ec7cb0b28",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "published_at": "2026-12-29T14:02:07Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
+          "excerpt": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly colle",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "57147ff016be62ce83b7",
           "source_id": "decoder",
@@ -2268,7 +2524,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The a",
           "event_at": null,
           "supporting": []
@@ -2285,7 +2541,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI c",
           "event_at": null,
           "supporting": []
@@ -2302,7 +2558,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
           "event_at": null,
           "supporting": []
@@ -2319,7 +2575,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
           "event_at": null,
           "supporting": []
@@ -2336,7 +2592,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding ag",
           "event_at": null,
           "supporting": []
@@ -2353,7 +2609,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeare",
           "event_at": null,
           "supporting": []
@@ -2370,59 +2626,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
+          "collected_at": "2026-12-30T00:31:33.111909Z",
           "excerpt": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be l",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e6699be788df6697dbf0",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-          "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-          "published_at": "2026-12-28T11:45:23Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
-          "excerpt": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "e108dbd0e74477245d77",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-          "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-          "published_at": "2026-12-28T11:11:06Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
-          "excerpt": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abr",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "ee217b13fb41ea34c7cd",
-          "source_id": "decoder",
-          "source_name": "The Decoder",
-          "group": "decoder",
-          "trust": "media",
-          "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-          "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-          "published_at": "2026-12-28T10:24:36Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-29T12:31:34.370482Z",
-          "excerpt": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are stan",
           "event_at": null,
           "supporting": []
         }
@@ -3390,6 +3595,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2026-12-30-am-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -12079,6 +12289,34 @@
       ],
       "entities": [
         "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "57147ff016be62ce83b7",
+      "issue": "2026-12-30-am",
+      "cutoff": "2026-12-30T00:30:00Z",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "urls": [
+        "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+      ],
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "15666556da833a7310dd",
+      "issue": "2026-12-30-am",
+      "cutoff": "2026-12-30T00:30:00Z",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "urls": [
+        "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+      ],
+      "entities": [
+        "microsoft"
       ],
       "versions": [],
       "event_type": "announcement"

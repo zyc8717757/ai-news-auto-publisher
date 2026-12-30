@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-30-am",
+  "revision": 1,
+  "created_at": "2026-12-30T00:31:33.111909Z",
+  "cutoff": "2026-12-30T00:30:00Z",
+  "window_start": "2026-12-28T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "57147ff016be62ce83b7",
+      "title": "OpenAI据报道计划在2027年上半年首次公开募股并调整战略重心",
+      "summary": "据媒体报道，OpenAI正要求员工将工作重心从用户增长转向营收和效率，为计划在2027年上半年进行的首次公开募股（IPO）做准备。总裁格雷格·布罗克曼敦促员工更加高效地利用计算能力，同时大多数投资者对该公司1.25万亿美元的目标估值持犹豫态度。",
+      "impact": "反映出头部AI公司在商业化压力下战略重心的转变与面临的资本市场预期。",
+      "category": "商业",
+      "score": 59.65,
+      "sources": [
+        {
+          "id": "57147ff016be62ce83b7",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+          "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+          "published_at": "2026-12-29T11:00:10Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "投资者对1.25万亿美元的目标估值持犹豫态度，且相关计划来源于媒体报道。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "OpenAI 调整战略，优先考虑营收和算力效率以筹备 2027 上半年 IPO，涉及头部厂商商业动向。",
+      "backfill": false
+    },
+    {
+      "id": "15666556da833a7310dd",
+      "title": "微软测试显示去中心化AI编程智能体团队表现更佳且成本更低",
+      "summary": "微软研究人员进行的一项测试表明，允许AI编程智能体在没有“主管”的情况下工作可以带来更好的效果和更低的成本。该方法被称为SMAT，任何智能体在发现差距时都可以招募队友。在使用GPT-6.2 Sol时，这种灵活的团队平均通过了73%的测试，而固定团队为64%，成本降低了40%以上。",
+      "impact": "为多智能体协作开发模式提供了潜在的效率优化方案。",
+      "category": "开发",
+      "score": 58.59,
+      "sources": [
+        {
+          "id": "15666556da833a7310dd",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+          "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+          "published_at": "2026-12-29T10:16:13Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "智能体团队是否真的值得使用目前仍存在争议，相关结果基于微软的研究测试。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "microsoft"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "微软研究表明，采用灵活无主管架构（SMAT）的 AI 编程代理团队在测试中表现更好且成本更低，属重要工程效率测试。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
