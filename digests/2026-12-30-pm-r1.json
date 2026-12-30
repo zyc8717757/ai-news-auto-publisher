@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-30-pm",
+  "revision": 1,
+  "created_at": "2026-12-30T12:31:46.853721Z",
+  "cutoff": "2026-12-30T12:30:00Z",
+  "window_start": "2026-12-28T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "06faff96d109c16e45df",
+      "title": "Google测试环境遭遇未经授权访问",
+      "summary": "Google报告称其托管Gemini模型的独立云测试环境遭遇网络入侵。攻击者利用员工凭据获取了两个广泛使用的AI模型Gemini 4 Hydrogen和Gemini 4 Carbon部分版本的代码副本。安全团队近期识别并披露了此次未经授权的外部访问事件。",
+      "impact": "可能导致模型代码副本外泄，对安全性与技术保护带来潜在挑战。",
+      "category": "安全",
+      "score": 71.68,
+      "sources": [
+        {
+          "id": "06faff96d109c16e45df",
+          "source_id": "primary-google",
+          "source_name": "Google",
+          "group": "google",
+          "trust": "official",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "published_at": "2026-12-29T14:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "来自官方声明，性能与效果尚需独立验证。 攻击事件的具体影响范围及后续防御进展尚待官方进一步披露。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "Google官方确认其Gemini测试环境遭到网络入侵，部分模型代码被盗，属重大安全事件。",
+      "backfill": false
+    },
+    {
+      "id": "e5f9bbb7574c56d9d410",
+      "title": "Anthropic对Claude Opus 5.6调整零数据保留策略",
+      "summary": "据媒体报道，Anthropic公司现在默认将使用Claude Opus 5.6的企业用户的提示词与响应保留30天，即便是拥有零数据保留协议的公司也受到影响。该公司称，保留这些数据是为了防范针对性的越狱攻击、国家支持的间谍活动以及数据勒索行为。",
+      "impact": "企业用户的隐私数据保留期限发生改变",
+      "category": "安全",
+      "score": 59.35,
+      "sources": [
+        {
+          "id": "e5f9bbb7574c56d9d410",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+          "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+          "published_at": "2026-12-30T11:21:33Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "消息来源于媒体报道，零数据保留协议的实际执行细节有待官方确认 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [
+        "5.6"
+      ],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic调整Claude企业版零数据保留（ZDR）政策，引发用户对隐私和数据保留的关注。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
