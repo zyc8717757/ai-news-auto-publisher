@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "issue": "2026-12-31-am",
+  "revision": 1,
+  "created_at": "2026-12-31T00:31:29.444052Z",
+  "cutoff": "2026-12-31T00:30:00Z",
+  "window_start": "2026-12-29T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "5166c86f5625b3a216eb",
+      "title": "Google确认Gemini模型代码被盗",
+      "summary": "Google称有攻击者通过利用员工凭据漏洞，闯入公司测试环境并窃取了Gemini 4 Hydrogen和Gemini 4 Carbon的代码。公司表示未发现攻击者获取用户数据的迹象，并呼吁行业加强协作以应对此类安全威胁。",
+      "impact": "暴露了AI研发环境的安全隐患，引发对核心模型资产保护的担忧。",
+      "category": "安全",
+      "score": 67.86,
+      "sources": [
+        {
+          "id": "5166c86f5625b3a216eb",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+          "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+          "published_at": "2026-12-30T10:08:23Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "Google未明确回应模型权重（model weights）是否同时被窃取。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "google"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Google 证实其 Gemini 4 核心测试环境遭凭证攻击导致代码泄露，引发行业对大模型核心代码安全的广泛关注。",
+      "backfill": false
+    },
+    {
+      "id": "cc4522c5b305889fcf15",
+      "title": "字节跳动发布SeedWorld可编程世界模型",
+      "summary": "字节跳动推出SeedWorld 1.0 Preview，这是一个支持创建交互式4D世界的可编程世界模型，具备物理模拟、长期记忆和声音生成能力。用户可通过鼠标、键盘或语音指令进行操控。开发者称，在早期实验中，该模型训练有助于提升现实世界机器人的任务完成率。目前仅向部分企业合作伙伴提供邀请制访问。",
+      "impact": "展示了世界模型在交互式内容创建及机器人模拟训练领域的应用潜力。",
+      "category": "模型",
+      "score": 66.77,
+      "sources": [
+        {
+          "id": "cc4522c5b305889fcf15",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+          "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+          "published_at": "2026-12-30T14:46:24Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "release",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "字节跳动发布了可生成4D互动世界的“可编程世界模型” SeedWorld 1.0 Preview，面向企业合作伙伴进行定向邀请测试。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
