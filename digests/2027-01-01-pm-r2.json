@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "issue": "2027-01-01-pm",
+  "revision": 2,
+  "created_at": "2027-01-01T13:06:29.321626Z",
+  "cutoff": "2027-01-01T12:30:00Z",
+  "window_start": "2026-12-30T12:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "5128e54891a1fd742157",
+      "title": "OpenAI桌面应用被曝存在隐私数据传输漏洞",
+      "summary": "据两项独立调查显示，尽管用户已关闭模型训练及遥测功能，OpenAI的ChatGPT和Codex桌面应用仍会将本地代码变更及未提交的Git差异信息以明文形式发送至其分析服务器。该漏洞会导致未通过.gitignore排除的本地文件内容被上传。OpenAI官方已确认该漏洞并停用了相关功能。",
+      "impact": "引发用户对敏感代码和凭据泄露的安全担忧，凸显了开发者工具隐私设置的有效性问题。",
+      "category": "安全",
+      "score": 61.84,
+      "sources": [
+        {
+          "id": "5128e54891a1fd742157",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+          "published_at": "2027-01-01T09:01:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "目前尚不明确在该漏洞存在期间，通过分析端口传输的数据具体被用于何种处理或存储。",
+      "entities": [
+        "openai"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    },
+    {
+      "id": "9bee784568c566bc30ae",
+      "title": "Anthropic披露Claude数据泄露事件，涉及第三方服务商Sift",
+      "summary": "Anthropic公司宣布，由于系统疏忽，Claude聊天、项目及工件的页面URL和标题被共享给了欺诈检测服务商Sift。泄露信息可能包含用户的对话标题、搜索词及部分移动设备定位数据。此次事件影响时间跨度为2024年6月至2026年12月，波及Web版、桌面版Claude以及Claude Code和Claude Duet。Anthropic表示未泄露完整的对话内容或API数据，正协同Sift处理数据删除，并对其他供应商进行审计。",
+      "impact": "用户隐私安全存隐患，且面临相关集体诉讼风险，需关注平台与第三方数据共享的合规性审查。",
+      "category": "安全",
+      "score": 61.62,
+      "sources": [
+        {
+          "id": "9bee784568c566bc30ae",
+          "source_id": "decoder",
+          "source_name": "The Decoder",
+          "group": "decoder",
+          "trust": "media",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "published_at": "2027-01-01T08:01:11Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "Sift对采集数据的具体处理细节及是否存在超出声明范围的使用尚待进一步确认，相关诉讼对公司业务的潜在影响存在不确定性。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "news",
+      "selection_reason": "",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}
