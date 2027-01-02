@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "issue": "2027-01-02-am",
+  "revision": 1,
+  "created_at": "2027-01-02T00:31:49.790968Z",
+  "cutoff": "2027-01-02T00:30:00Z",
+  "window_start": "2026-12-31T00:30:00Z",
+  "mode": "ai",
+  "stories": [
+    {
+      "id": "866a936d2cbc04786895",
+      "title": "Plaud 宣布遭遇数据泄露事件",
+      "summary": "Plaud 公司近日宣布遭遇数据泄露，黑客可能已经访问了用户的私人录音、转写文本以及 AI 生成的摘要内容。作为颇受欢迎的独立 AI 语音录音设备品牌，这一安全事件引发了外界对其用户隐私安全保护能力的广泛关注与担忧。",
+      "impact": "可能导致用户私人语音与摘要数据外泄，存在隐私安全风险。",
+      "category": "安全",
+      "score": 58.87,
+      "sources": [
+        {
+          "id": "866a936d2cbc04786895",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "published_at": "2027-01-01T21:08:31Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "具体的受影响用户规模和数据外泄细节尚待进一步披露。 未经官方确认，仅供前瞻观察。",
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "流行AI语音录音设备Pplaud遭遇数据泄露，黑客访问了用户的私密录音和转录，涉及重要消费级AI产品的数据安全事故。",
+      "backfill": false
+    },
+    {
+      "id": "84992e71ae9fb1443ab5",
+      "title": "Anthropic 称无意中向第三方发送了聊天与位置数据",
+      "summary": "Anthropic 公司近日表示，其在长达两年的时间里，无意中将 Claude 的聊天标题以及用户的地理位置数据发送给了第三方反欺诈平台 Sift。该公司在更新声明中承认 Sift 并不需要这些数据，且自身本不应该进行发送。",
+      "impact": "涉及用户聊天标题和位置数据的无意传输，引发数据隐私关切。",
+      "category": "安全",
+      "score": 57.95,
+      "sources": [
+        {
+          "id": "84992e71ae9fb1443ab5",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "published_at": "2027-01-01T16:56:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication"
+        }
+      ],
+      "uncertainty": "第三方平台如何处理这些被发送的数据尚待明确。 未经官方确认，仅供前瞻观察。",
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement",
+      "previous_issue": null,
+      "update_note": "",
+      "section": "observation",
+      "selection_reason": "Anthropic 承认无意中将 Claude 聊天标题和位置数据发送给第三方反欺诈平台长达两年，涉及重大隐私安全事件。",
+      "backfill": false
+    }
+  ],
+  "warnings": [
+    "source_errors"
+  ],
+  "template_version": 1,
+  "editorial_version": 2
+}

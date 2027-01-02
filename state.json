@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_covered_at": "2027-01-01T12:30:00Z",
+  "last_covered_at": "2027-01-02T00:30:00Z",
   "ai_attempts": [
     "2026-12-31T12:31:58.771135Z",
     "2026-12-31T12:32:05.719484Z",
@@ -1191,7 +1191,7 @@
       "verified": 10
     },
     "deepmind": {
-      "etag": "\"nK74Vw\"",
+      "etag": "\"Pi60ug\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1204,49 +1204,14 @@
       "modified": "",
       "status": "ok",
       "error_code": "",
-      "items": [
-        {
-          "id": "2270658696fa7f50e7b7",
-          "source_id": "google-ai",
-          "source_name": "Google AI",
-          "group": "google",
-          "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "title": "60 of our biggest announcements in 2026",
-          "published_at": "2026-12-29T15:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "3a38614c1e110685cf66",
-          "source_id": "google-ai",
-          "source_name": "Google AI",
-          "group": "google",
-          "trust": "official",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-          "title": "The latest AI news we announced in December 2026",
-          "published_at": "2026-12-29T15:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-          "event_at": null,
-          "supporting": []
-        }
-      ],
+      "items": [],
       "discovered": 20,
       "verified": 20
     },
     "huggingface": {
-      "etag": "W/\"7ad8-1qoV/hgOZ6/+GXrBOdYAhPbKTJY\"",
+      "etag": "W/\"7ad8-JGR7aizZWMpFYv0mc1qzmqWLgJA\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [
         {
@@ -1257,11 +1222,11 @@
           "trust": "official",
           "url": "https://huggingface.co/blog/agentic-resource-discovery",
           "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-          "published_at": "2026-12-30T00:00:00Z",
+          "published_at": "2026-12-31T00:00:00Z",
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T00:31:40.768978Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "",
           "event_at": null,
           "supporting": []
@@ -1307,7 +1272,7 @@
       "verified": 0
     },
     "pytorch": {
-      "etag": "W/\"1103375d5f8f06fc028e152500fec057882f3462919697aa670adbe27ad1c477\"",
+      "etag": "W/\"8ec3423b783505f7ab46877119a8229aa3514b26ff92d58f52056b47f75368ef\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1327,14 +1292,14 @@
     "diffusers": {
       "etag": "W/\"0bc50207d74fee4414331718fdb654effc7457ca627687f3d223d9005b2406df\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [],
       "discovered": 30,
       "verified": 30
     },
     "vllm": {
-      "etag": "W/\"7a4b27cb15b8942fdd1e986b95a9b8d47813ebaa64d4651a1c2d39552f2e21f0\"",
+      "etag": "W/\"119a3696252d28f416948eef0cd96945f5f7b3741937803d8f3dc22b00795527\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1343,7 +1308,7 @@
       "verified": 30
     },
     "ollama": {
-      "etag": "W/\"58c254b9522d115140a834fcfbb2d918adf966151cb258c9376dfa3c7bdf1988\"",
+      "etag": "W/\"33911bb55683ea156395dc17d09a5913bd424a8415da11d3a89a8dc7c468bde8\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1361,7 +1326,7 @@
       "verified": 0
     },
     "langchain": {
-      "etag": "W/\"b07fa1b605d5efc821d60bc7f5a8064bc735eb1543497d0ae4701713d00def28\"",
+      "etag": "W/\"ef7204c9579e423d887b388c73ef9a479ec328e35cb4133340f69ba9d783dd1b\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
@@ -1372,7 +1337,7 @@
     "langgraph": {
       "etag": "W/\"5ba140e5e885095b07a29a026a4fa5148d6c23f45d018b88964ed6c616c14d15\"",
       "modified": "",
-      "status": "unchanged",
+      "status": "ok",
       "error_code": "",
       "items": [],
       "discovered": 30,
@@ -1398,23 +1363,6 @@
           "time_basis": "publication",
           "collected_at": "2026-12-31T00:31:29.444052Z",
           "excerpt": "> [!TIP] > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch ## Verify this release ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c7d442de5e640f582529",
-          "source_id": "litellm",
-          "source_name": "LiteLLM Releases",
-          "group": "berriai",
-          "trust": "official",
-          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
-          "title": "LiteLLM Releases: v1.116.0",
-          "published_at": "2026-12-29T23:57:19Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2026-12-31T00:31:29.444052Z",
-          "excerpt": "## Verify Docker Image Signature ```bash cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.116.0 ``` ## What's Changed * fix(cost-map): add the 2026-12-16 removal date to the Meta Muse Spark Contributor rows by @devin-ai",
           "event_at": null,
           "supporting": []
         }
@@ -1459,8 +1407,8 @@
       "verified": 10
     },
     "mit-ai": {
-      "etag": "\"1798806334\"",
-      "modified": "Fri, 01 Jan 2027 12:25:34 GMT",
+      "etag": "\"1798848679\"",
+      "modified": "Sat, 02 Jan 2027 00:11:19 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
@@ -1476,7 +1424,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
           "event_at": null,
           "supporting": []
@@ -1486,11 +1434,28 @@
       "verified": 50
     },
     "techcrunch-ai": {
-      "etag": "W/\"5b1c1f73ec0bb596d3455fe918475e38\"",
-      "modified": "Fri, 01 Jan 2027 07:20:52 GMT",
+      "etag": "W/\"411a0030027c01805cf835d339a521ef\"",
+      "modified": "Fri, 01 Jan 2027 18:00:14 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "e6b9c48d9144cf0445ae",
+          "source_id": "techcrunch-ai",
+          "source_name": "TechCrunch AI",
+          "group": "techcrunch",
+          "trust": "media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "published_at": "2027-01-01T18:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "3e567ddae446f2b870d4",
           "source_id": "techcrunch-ai",
@@ -1503,7 +1468,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
           "event_at": null,
           "supporting": []
@@ -1520,7 +1485,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
           "event_at": null,
           "supporting": []
@@ -1537,93 +1502,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "6786eb116754e9ca5290",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-          "published_at": "2026-12-30T00:02:26Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "2db4cf3b9fa8c8377e10",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "published_at": "2026-12-29T23:23:56Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "aedbdae572fdea415c62",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "published_at": "2026-12-29T20:15:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "21022bb6a336fa501dc3",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "published_at": "2026-12-29T16:05:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "9029bbdd3760f7fef05a",
-          "source_id": "techcrunch-ai",
-          "source_name": "TechCrunch AI",
-          "group": "techcrunch",
-          "trust": "media",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "published_at": "2026-12-29T15:45:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
           "event_at": null,
           "supporting": []
         }
@@ -1641,11 +1521,96 @@
       "verified": 0
     },
     "ars": {
-      "etag": "\"73e827d530d80265af018c6111c96639\"",
-      "modified": "Fri, 01 Jan 2027 12:00:59 GMT",
+      "etag": "\"ee7749b7b97322446b1d2d2ea37b68bf\"",
+      "modified": "Fri, 01 Jan 2027 19:01:50 GMT",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "d69c4eb4108d94bdc43b",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "published_at": "2027-01-01T19:01:50Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "4f8e4f7bf4bd086e6e53",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+          "title": "Bacterial debris can reset cells' internal clocks",
+          "published_at": "2027-01-01T17:01:02Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "Different cells respond differently, and we don't know what mediates the effect.",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "8631616d2d3d0e846131",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "published_at": "2027-01-01T16:21:15Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "c661db02f408c7a173c8",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+          "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+          "published_at": "2027-01-01T14:11:07Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "64cff4f5d0de3b2e0b74",
+          "source_id": "ars",
+          "source_name": "Ars Technica",
+          "group": "conde-nast",
+          "trust": "media",
+          "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+          "title": "Strange prehistoric squid was the chunkiest of its kind",
+          "published_at": "2027-01-01T13:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "edf7b9567d1f17402936",
           "source_id": "ars",
@@ -1658,7 +1623,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
           "event_at": null,
           "supporting": []
@@ -1675,7 +1640,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
           "event_at": null,
           "supporting": []
@@ -1692,7 +1657,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "Here are the vehicles that pushed our buttons this year—in a good way.",
           "event_at": null,
           "supporting": []
@@ -1709,7 +1674,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
           "event_at": null,
           "supporting": []
@@ -1726,7 +1691,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "The administration's approach to science is even more confused than it needs to be.",
           "event_at": null,
           "supporting": []
@@ -1743,7 +1708,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "Op-ed: A fridge should keep food cold, even without the latest software.",
           "event_at": null,
           "supporting": []
@@ -1760,59 +1725,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "One court after another rejects claim that sports event contracts aren't gambling.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "27fc28df53624caf404e",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-          "title": "Politics overrules personal experience: partisanship and antidepressants",
-          "published_at": "2026-12-29T20:41:40Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "c72f9d0df8ea6cc2ebbc",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-          "published_at": "2026-12-29T18:10:01Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "37b7c787d55b20ed8bc6",
-          "source_id": "ars",
-          "source_name": "Ars Technica",
-          "group": "conde-nast",
-          "trust": "media",
-          "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-          "published_at": "2026-12-29T13:00:18Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
           "event_at": null,
           "supporting": []
         }
@@ -1821,11 +1735,62 @@
       "verified": 20
     },
     "theverge-ai": {
-      "etag": "W/\"2dcccc6504fedbe8c5757b30cd8d3285\"",
+      "etag": "W/\"de3d780434d881ca7544cb53b64fa521\"",
       "modified": "",
       "status": "ok",
       "error_code": "",
       "items": [
+        {
+          "id": "866a936d2cbc04786895",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "published_at": "2027-01-01T21:08:31Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "84992e71ae9fb1443ab5",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "published_at": "2027-01-01T16:56:47Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+          "event_at": null,
+          "supporting": []
+        },
+        {
+          "id": "739a2bee42024203329b",
+          "source_id": "theverge-ai",
+          "source_name": "The Verge AI",
+          "group": "vox",
+          "trust": "media",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "title": "Meet the new tech laws of 2027",
+          "published_at": "2027-01-01T13:00:00Z",
+          "time_precision": "exact",
+          "source_date": "",
+          "time_basis": "publication",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
+          "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+          "event_at": null,
+          "supporting": []
+        },
         {
           "id": "f1ae40b8f953705dd003",
           "source_id": "theverge-ai",
@@ -1838,7 +1803,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
           "event_at": null,
           "supporting": []
@@ -1855,7 +1820,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
           "event_at": null,
           "supporting": []
@@ -1872,7 +1837,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
           "event_at": null,
           "supporting": []
@@ -1889,7 +1854,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
           "event_at": null,
           "supporting": []
@@ -1906,76 +1871,8 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "1e753c59111cefed5683",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "published_at": "2026-12-29T22:44:41Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "410813efb31a7a331ce8",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "title": "PlayStation has been training AI on your personal data for months",
-          "published_at": "2026-12-29T13:57:14Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "b693adb911cd1e4fee1b",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-          "title": "Claude’s office suite is a logical step toward workplace slopification",
-          "published_at": "2026-12-29T13:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-          "event_at": null,
-          "supporting": []
-        },
-        {
-          "id": "4ba18e54e15e3f2b188d",
-          "source_id": "theverge-ai",
-          "source_name": "The Verge AI",
-          "group": "vox",
-          "trust": "media",
-          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-          "title": "A guide to Congress’ big plans for Big Tech",
-          "published_at": "2026-12-29T13:00:00Z",
-          "time_precision": "exact",
-          "source_date": "",
-          "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
-          "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
           "event_at": null,
           "supporting": []
         }
@@ -2001,7 +1898,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
           "event_at": null,
           "supporting": []
@@ -2018,7 +1915,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
           "event_at": null,
           "supporting": []
@@ -2035,7 +1932,7 @@
           "time_precision": "exact",
           "source_date": "",
           "time_basis": "publication",
-          "collected_at": "2027-01-01T12:31:30.209387Z",
+          "collected_at": "2027-01-02T00:31:49.790968Z",
           "excerpt": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
           "event_at": null,
           "supporting": []
@@ -2306,8 +2203,8 @@
     "decoder": {
       "etag": "\"08a53a12fb1ec85feb6fdda66e254246\"",
       "modified": "Fri, 01 Jan 2027 09:03:40 GMT",
-      "status": "ok",
-      "error_code": "",
+      "status": "error",
+      "error_code": "timeout",
       "items": [
         {
           "id": "5128e54891a1fd742157",
@@ -3478,6 +3375,11 @@
       "deployment": "ready",
       "email": "sent",
       "email_attempts": 1
+    },
+    "2027-01-02-am-r1": {
+      "deployment": "pending",
+      "email": "pending",
+      "email_attempts": 0
     }
   },
   "history": [
@@ -12304,6 +12206,32 @@
       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
       "urls": [
         "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+      ],
+      "entities": [
+        "anthropic"
+      ],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "866a936d2cbc04786895",
+      "issue": "2027-01-02-am",
+      "cutoff": "2027-01-02T00:30:00Z",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "urls": [
+        "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      ],
+      "entities": [],
+      "versions": [],
+      "event_type": "announcement"
+    },
+    {
+      "id": "84992e71ae9fb1443ab5",
+      "issue": "2027-01-02-am",
+      "cutoff": "2027-01-02T00:30:00Z",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
       ],
       "entities": [
         "anthropic"
